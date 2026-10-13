@@ -1,0 +1,23 @@
+[
+  "game/equipment-additions.json",
+  "game/historical-equipment.json",
+  "game/historical-registry.json",
+  "game/item-image-manifest.json",
+  "game/expansion-art.json",
+  "game/historical-art.json",
+  "docs/historical-expansion/weapon-image-provenance.json",
+  "docs/weapon-image-fix/asset-manifest.json",
+  "docs/weapon-image-fix/image-prompts.json",
+  "docs/weapon-image-fix/REPORT.md",
+  "public/weapon-image-credits.txt",
+  "public/art/item-mp443-grach-v3.jpg",
+  "public/art/item-gsh18-v3.jpg",
+  "public/art/item-sr1-vektor-v3.png",
+  "public/art/item-pm63-rak-v3.png",
+  "public/art/item-sks-v3.png",
+  "public/art/item-tt33-v3.png",
+  "public/art/item-nagant-m1895-v3.png",
+  "public/art/item-vz61-skorpion-v3.png",
+  "public/art/item-cz75-preb-v3.png",
+  "public/art/item-9a91-early-v3.png"
+]

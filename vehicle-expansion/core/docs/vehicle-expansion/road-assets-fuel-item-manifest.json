@@ -1,0 +1,22 @@
+[
+  {
+    "itemId": "fuel-diesel",
+    "name": "Diesel fuel · 1 L",
+    "path": "/art/item-fuel-diesel.png",
+    "exists": true,
+    "sha256": "a383a1027942da3c2c5d0512c417d31ddc1a769f2d4f1965d77ec1fb9f000923",
+    "source": "Original project / built-in generated artwork",
+    "sourceReference": "docs/vehicle-expansion/road-assets/references.json#soviet-metal-jerrycan",
+    "imageType": "Generated fuel commodity illustration; not an archival photograph",
+    "creator": "Project illustration via built-in image_gen",
+    "license": "Project-generated artwork; no third-party photo redistributed",
+    "licenseUrl": "",
+    "attribution": "Original generated game illustration",
+    "changes": "Illustrative metal jerrycan on olive canvas; unit remains1L, not container capacity",
+    "visualQA": "Complete stamped metal jerrycan, three handles, latched cap and reinforcing ribs on olive canvas, distinct from petrol bottle; no quantity text.",
+    "missing": false,
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2738559
+  }
+]

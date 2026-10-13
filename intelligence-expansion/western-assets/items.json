@@ -1,0 +1,360 @@
+[
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m16a2",
+    "name": "M16A2 · fixed-stock rifle",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.64,
+    "price": 13000,
+    "damage": 31,
+    "range": 400,
+    "precision": 0.79,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.92,
+    "introductionYear": 1983,
+    "mechanism": "Gas operated; rotating bolt; semi-auto / three-round burst",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Standard 20-inch rifle with integral A2 carry handle, round handguards and fixed A2 stock. Empty-magazine mass is included; carried ammunition adds weight separately.",
+    "aliases": [
+      "M16A2",
+      "Colt M16A2"
+    ],
+    "references": [
+      "https://asc.army.mil/docs/wsh2/1989-wsh.pdf",
+      "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=31489",
+      "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4"
+    ],
+    "image": "/art/item-m16a2.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m4a1",
+    "name": "M4A1 · early polymer-handguard carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.05,
+    "price": 14500,
+    "damage": 29,
+    "range": 300,
+    "precision": 0.76,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.99,
+    "introductionYear": 1994,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Early 14.5-inch configuration with detachable A2 carry handle, polymer handguards and narrow fiberlite telescoping stock. Does not depict later railed/SOPMOD accessories. Empty-magazine mass is included; cartridges remain separate.",
+    "aliases": [
+      "M4A1",
+      "Colt M4A1",
+      "early M4A1"
+    ],
+    "references": [
+      "https://www.army.mil/article/126553/beefier_carbines_en_route_to_soldiers",
+      "https://www.colt.com/timeline/",
+      "https://cpeground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M4A1-Carbine/"
+    ],
+    "image": "/art/item-m4a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "colt723",
+    "name": "Colt Model 723 · A1 field-sight carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 2.8,
+    "price": 15000,
+    "damage": 29,
+    "range": 250,
+    "precision": 0.74,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 1,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Selected late-1980s configuration: integral A1 field-sight carry handle, case-deflector upper, thin 14.5-inch barrel and narrow fiberlite stock. First-person issue evidence establishes existence by late 1988; exact introduction year and weight of this selected configuration remain approximate. Not an M4A1 or 727.",
+    "aliases": [
+      "Colt 723",
+      "RO723",
+      "Model 723",
+      "CAR-15 Model 723"
+    ],
+    "references": [
+      "https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine",
+      "https://www.youtube.com/watch?v=n6zfTYQ09Rs"
+    ],
+    "image": "/art/item-colt723.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m1911a1",
+    "name": "M1911A1 · WW2 USGI pattern",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "45acp",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "feed": 7,
+    "weight": 1.105,
+    "price": 6000,
+    "damage": 25,
+    "range": 40,
+    "precision": 0.71,
+    "reliability": 0.95,
+    "noise": 2,
+    "handling": 0.94,
+    "introductionYear": 1926,
+    "mechanism": "Short recoil; locked breech; single action",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. USGI M1911A1 pattern: short solid trigger, finger-relief frame cuts, arched mainspring housing and brown checkered plastic grips. No modern competition beavertail, skeletonized trigger or rail.",
+    "aliases": [
+      "M1911",
+      "M1911A1",
+      "1911",
+      "Colt M1911A1"
+    ],
+    "references": [
+      "https://www.history.navy.mil/our-collections/artifacts/arms-and-ordnance/small-arms/handguns/45-caliber-M1911A1-pistol-Moitoret.html",
+      "https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection",
+      "https://www.bicc.de/Pdf/2020/Events/SALW_Guide_2021_Edition.pdf"
+    ],
+    "image": "/art/item-m1911a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "p226",
+    "name": "SIG Sauer P226 · classic unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.855,
+    "price": 7500,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.97,
+    "introductionYear": 1984,
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic original folded-carbon-steel-slide 9 mm variant with two-piece grips and an unrailed aluminum frame. Weight is an approximate configuration value, not the heavier modern stainless-slide MK25 specification.",
+    "aliases": [
+      "P226",
+      "SIG P226",
+      "SIG Sauer P226"
+    ],
+    "references": [
+      "https://www.sigsauer.com/blog/sig-sauer-to-celebrate-the-40th-anniversary-of-the-p226-in-2024",
+      "https://www.sigsauer.com/media/sigsauer/resources/OPERATORS_MANUAL_CLASSIC_LINE_PISTOLS_ENGLISH_1204276-01_REV00_LR.pdf",
+      "https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg"
+    ],
+    "image": "/art/item-p226.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "beretta92fs",
+    "name": "Beretta 92FS · black unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.975,
+    "price": 6800,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.96,
+    "mechanism": "Short recoil; falling locking block; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic black 92FS with open slide, slide-mounted safety/decocker, aluminum frame and no accessory rail. The FS retention change is a late-1980s development; exact F-to-FS introduction timing is not asserted. Manufacturer mass figures differ by configuration (roughly 0.945–0.975 kg with empty magazine).",
+    "aliases": [
+      "Beretta 92",
+      "Beretta 92FS",
+      "92FS",
+      "92 FS"
+    ],
+    "references": [
+      "https://www.berettadefense.com/products/92fs-bdt/",
+      "https://www.beretta.com/content/dam/beretta-usa/user-manuals/90_Series_Manual.pdf"
+    ],
+    "image": "/art/item-beretta92fs.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "glock17",
+    "name": "Glock 17 · Generation 2",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 17,
+    "weight": 0.625,
+    "price": 7400,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.75,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 1,
+    "introductionYear": 1988,
+    "mechanism": "Short recoil; locked breech; striker fired",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Generation 2 (1988–1998 manufacture): no finger grooves, no accessory rail and rear-only slide serrations. No Russian specialist-unit issue is assumed. Empty-magazine mass is an approximate period value.",
+    "aliases": [
+      "Glock 17",
+      "G17",
+      "Glock 17 Gen2",
+      "Glock 17 Generation 2"
+    ],
+    "references": [
+      "https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17",
+      "https://eu.glock.com/en/Explore-GLOCK/GLOCK-masterpieces",
+      "https://salw-guide.bicc.de/en/weapon/view/2/glock-17"
+    ],
+    "image": "/art/item-glock17.png"
+  },
+  {
+    "id": "556x45",
+    "name": "5.56×45 mm NATO cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported ball ammunition, shared by M16A2, M4A1 and Model 723. One compatible caliber abstraction covers period ball loadings; no free ammunition or magazine inventory item is granted with weapons. Exact 1999 regional stock is unverified.",
+    "weight": 0.012,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-556x45.png",
+    "cartridge": "5.56×45 mm NATO",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "5.56 NATO",
+      "5.56×45",
+      "5.56x45",
+      "556x45",
+      "5.56 mm cartridges"
+    ],
+    "references": [
+      "https://fnherstal.com/en/defence/ammunition/556x45mm/",
+      "https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington"
+    ]
+  },
+  {
+    "id": "45acp",
+    "name": ".45 ACP · .45 Auto cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported .45 ACP ball ammunition for the M1911A1. Not .45 Auto Rim, .45 GAP or .45 Colt. Cartridges are consumed directly from reserve; purchased weapons remain empty. Exact 1999 regional stock is unverified.",
+    "weight": 0.021,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-45acp.png",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      ".45 ACP",
+      ".45 Auto",
+      "45ACP",
+      "11.43×23",
+      "11.43x23"
+    ],
+    "references": [
+      "https://salw-guide.bicc.de/en/ammunition/view/6/45-acp",
+      "https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g"
+    ]
+  }
+]

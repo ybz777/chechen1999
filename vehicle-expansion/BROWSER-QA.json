@@ -1,0 +1,77 @@
+{
+  "catalog": [
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4375
+      },
+      "src": "/art/item-vehicle-lada2106.png",
+      "w": 1536
+    },
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4479217529297
+      },
+      "src": "/art/item-vehicle-uaz469.png",
+      "w": 1536
+    },
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4375
+      },
+      "src": "/art/item-vehicle-gaz69.png",
+      "w": 1536
+    },
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4375
+      },
+      "src": "/art/item-vehicle-gaz66.png",
+      "w": 1536
+    },
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4479217529297
+      },
+      "src": "/art/item-vehicle-uaz452.png",
+      "w": 1536
+    },
+    {
+      "complete": true,
+      "fit": "contain",
+      "h": 1024,
+      "rect": {
+        "h": 180,
+        "w": 248.4375
+      },
+      "src": "/art/item-vehicle-btr80.png",
+      "w": 1536
+    }
+  ],
+  "purchase": "Lada price ₽22327; cash 80000→57673; actual owned record 45%, 5L, 50kg; arrival after elapsed clock only.",
+  "roadblock": "Pay ₽80 consumes ten decision minutes; fuel 78L, condition90%, remaining1h5m preserved.",
+  "breakdown": "Condition20%, fuel77.7L, road position1.5km preserved; walking4h19m; recovery keeps condition20% and blocks driving.",
+  "discovery": "Actual event choice produces offer23%,8L; securing creates a second record and keeps original journey vehicle selected.",
+  "capture": "Loot dialog exposes opportunity; this controlled seed successfully secures45%,3L record after15min.",
+  "ride": "Accepted paid NPC ride to Argun leaves former owned UAZ abandoned; shared journey51min paused; fare70 paid once.",
+  "mobile": "375px document and scroll width equal; vehicle images contain; shared ride progress visible."
+}

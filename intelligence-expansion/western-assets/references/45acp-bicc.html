@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>.45 ACP - SALW Guide</title>
+        <link rel="icon" href="/assets/styles/favicon.png" type="image/png">
+        <link rel="stylesheet" href="/assets/lib/bootstrap-select/css/bootstrap-select.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/c3/c3.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet/leaflet.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/DataTables/media/css/jquery.dataTables.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet.markercluster/dist/MarkerCluster.Default.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet.markercluster/dist/MarkerCluster.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/font-awesome/css/font-awesome.css">
+        
+        
+        <link rel="stylesheet" href="/assets/lib/bootstrap/css/bootswatch-flatly.css" media="all">
+        <link rel="stylesheet" href="/assets/styles/base.css"  media="all">
+        <link rel="stylesheet" href="/assets/styles/front.css"  media="all">
+        <link rel="stylesheet" href="/assets/styles/print.css"  media="print">
+        <link rel="stylesheet" href="/assets/styles/survey.css"  media="all">        
+        <script src="/assets/lib/require.js"></script>
+        <script src="/config/require.js"></script>
+    </head>
+
+    <body class="with-navbar ">
+        
+        <div class="navbar navbar-default navbar-fixed-top" role="navigation">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-admin">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="/en">SALW Guide</a>
+                </div>
+                
+                <div class="collapse navbar-collapse" id="navbar-collapse-admin">
+                
+                    <ul class="nav navbar-nav">
+                          <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/weapon/categories">Weapons</a>
+                  </li>
+                  <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/country">Countries</a>
+                  </li>
+                  <li class="menu-item active">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/ammunition/list">Ammunition</a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="dropdown-toggle" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="/en/methodology">Methodology <span class="caret"></span></a>
+                    <ul class="dropdown-menu has-children">
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/our-approach">Our approach</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/methods-and-definitions">Methods and definitions</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/tagging">Tagging system</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/contributors">Information and data sources</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="menu-item">
+                    <a class="dropdown-toggle" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="/en/further-infos">Further Information <span class="caret"></span></a>
+                    <ul class="dropdown-menu has-children">
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/other-db">Other databases</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/marking-methods">Marking methods</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/artisanal-weapons">Artisanal or crafted weapons</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/pdws">Personal defense weapons</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/transliteration">Transliteration guide</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/ammunition-proofing">Ammunition proofing</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about">About</a>
+                  </li>
+                
+                    </ul>
+                
+                    <ul class="nav navbar-nav navbar-right">
+                
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="" title="English" href="/en/ammunition/view/6/45-acp">EN</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="" title="French" href="/fr/ammunition/view/6/45-acp">FR</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="disabled" title="The Spanish version is currently under revision." >ES</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="disabled" title="The German version is currently under revision." >DE</a>                    
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-toggle" href="#login" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span class="glyphicon glyphicon-log-in"></span>
+                                Login
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <div class="nav-login">
+                                    <form class="login-form" method="post" action="/user/login" name="login">
+                                        <div class="form-group">
+                                            <label for="username">Username</label>
+                                            <input type="text" class="form-control" id="username" name="username" value="" />
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="password">Password</label>
+                                            <input type="password" class="form-control" id="password" name="password" />
+                                        </div>
+                                        <div class="form-group">
+                                            <button type="submit" class="btn btn-block btn-default">Login</button>
+                                        </div>
+                                    </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                
+                </div>
+                
+            </div>
+        </div>
+
+        <main class="container main">
+            <div class="feedback-button noprint">
+                <a class="feedback-trigger" href="#feedback"></a>
+            </div>            
+            <h1 class="page-header">.45 ACP</h1>
+
+<div class="row">
+    <div class="col-md-9 col-sm-12">
+<article>
+  <section>
+    <p>The data on ammunition is provided primarily by the BwVC, but also from national and regional focal points on SALW control; data published by <a href="/en/methodology/contributors" id="ref-CONSTRIBUTORS">think tanks, international organizations and experts</a>; and/or data provided by individual researchers on SALW. It is not exhaustive. If you would like to add to or amend the data, please click <a href="#feedback" title="">here</a>.</p>
+  </section>
+</article>    </div>
+</div>
+<br/>
+
+<div class="row">
+    <div class="col-md-6">
+        
+        <table class="table table-striped">
+            <tbody>
+
+                <tr>
+                    <td>Bullet diameter</td>
+                    <td>11.5 mm</td>
+                </tr>
+                <tr>
+                    <td>Case length</td>
+                    <td>22.8 mm</td>
+                </tr>
+                <tr>
+                    <td>Overall length</td>
+                    <td>32 mm</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    <div class="col-md-6">
+        <figure class="thumbnail">
+            <img style="max-width: 100%; max-height: 400px" src="/images/ammunition/006/q-01.png" alt="006/q-01.png" />
+        </figure>
+        <figure class="thumbnail">
+            <img style="max-width: 100%; max-height: 400px" src="/images/ammunition/006/q-02.png" alt="006/q-02.png" />
+        </figure>
+    </div>
+</div>
+
+
+<h2>Usage</h2>
+<h5>The following is a non-exhaustive overview of SALW using this type of ammunition.
+</h5>
+
+<table class="table table-striped table-bordered data-table">
+    <thead>
+        <tr>
+            <th>Weapon name</th>
+            <th>Category</th>
+            <th>Number of countries</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><a href="/en/weapon/view/7/colt-m1911" title="">Colt M1911</a></td>
+            <td>Self-Loading Pistols & Revolvers</td>
+            <td>47</td>
+        </tr>
+        <tr>
+            <td><a href="/en/weapon/view/95/hk-usp" title="">HK USP</a></td>
+            <td>Self-Loading Pistols & Revolvers</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td><a href="/en/weapon/view/93/thompson-m1928" title="">Thompson M1928</a></td>
+            <td>Submachine Guns</td>
+            <td>33</td>
+        </tr>
+    </tbody>
+</table>
+
+        </main>
+        
+        <footer class="container-fluid">
+            <div class="row">
+                <div class="col-md-12">
+                    <p>
+                        <strong>SALW Guide</strong> is developed and implemented by the
+            Bonn International Centre for Conflict Studies (BICC)
+             <br/>
+            © 2013-2026        </p>
+                    <ul class="footer-menu">
+                          <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about">About</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about#Contact">Contact</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/privacy-policy">Privacy Policy</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/imprint">Imprint</a>
+              </li>
+            
+                    </ul>
+                </div>
+            </div>
+                        
+        </footer>
+
+        <div id="feedback" class="modal fade noprint feedback-dialog" aria-hidden="false" role="dialog">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <form class="form-horizontal" id="feedback-form" action="/assets/lib/feedback/feedback.php?action=sendemail#feedback_response" method="get">
+                        
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+                            <h4 class="modal-title">Feedback</h4>
+                        </div>
+                        <div class="modal-body">
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_type">Subject</label> 
+                                <div class="col-md-10">
+                                    <select id="feedback_type" class="feedback_select form-control" name="type">
+                                        <option value="0">--- Please select ---</option>
+                                        <option value="1">General enquirie</option>
+                                        <option value="2">Technical problem</option>
+                                        <option value="3">Suggestions and critique</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_name">Name</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_name" class="feedback_text form-control" name="name" type="text">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_email" title="Email address">Emai</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_email" class="feedback_text form-control" name="email" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label" for="feedback_affiliation">Affiliation</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_affiliation" class="feedback_text form-control" name="affiliation" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label" for="feedback_affiliation">Country</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_country" class="feedback_text form-control" name="country" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_message">Message</label>
+                                <div class="col-md-10">                            
+                                    <textarea id="feedback_message" class="feedback_textarea form-control" rows="3" name="message"></textarea>
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-12 required">Please enter the characters shown in the image below</label>
+                                <div class="col-md-12">
+                                    <input id="feedback_captcha" class="feedback_text form-control" name="captcha" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <div class="col-md-6">
+                                    <img id="captcha" src="/assets/lib/feedback/securimage/securimage_show.php">
+                                </div>
+                                <div class="col-md-6">
+                                    <a class="reload btn btn-xs btn-default" href="#">
+                                        <span class="glyphicon glyphicon-refresh" aria-hidden="true"></span> Reload image
+                                    </a>
+                                </div>
+                            </div>
+        
+                            <div id="feedback-response" class="alert alert-success">x</div>
+                            <div id="feedback-error" class="alert alert-danger">x</div>
+                        </div>
+        
+                        <div class="modal-footer">
+                            <button class="btn btn-danger" type="button" data-dismiss="modal">Cancel</button>
+                            <input class="btn btn-primary" value="Submit feedback" type="submit">
+                        </div>                    
+                    </form>
+                </div>        
+            </div>
+        </div>
+        
+
+        <script type="text/javascript">
+            require(["jquery", "bootstrap", "holder", "app/mail", "feedback"], function ($) {
+                $('a[href="#feedback"]').on('click', function (ev) {
+                    ev.preventDefault();
+                    $('#feedback').modal('toggle');
+                });                
+            });
+        </script>
+        
+        <!-- Piwik -->
+        <script type="text/javascript">
+          var _paq = _paq || [];
+          _paq.push(["setDomains", ["*.salw-guide.bicc.de"]]);
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+            var u="//piwik.bicc.de/";
+            _paq.push(['setTrackerUrl', u+'piwik.php']);
+            _paq.push(['setSiteId', 2]);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+          })();
+        </script>
+        <noscript><p><img src="//piwik.bicc.de/piwik.php?idsite=2" style="border:0;" alt="" /></p></noscript>
+        <!-- End Piwik Code -->
+        
+
+    </body>
+</html>

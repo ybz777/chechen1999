@@ -1,0 +1,386 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "7702749": {
+        "pageid": 7702749,
+        "ns": 6,
+        "title": "File:Soviet PPSH-41 SMG.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5929760,
+            "width": 4288,
+            "height": 2848,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Soviet_PPSH-41_SMG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Soviet_PPSH-41_SMG.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7702749",
+            "sha1": "ff7d96e1ed70c87d19ee735b04be08fab20b51de",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-08-31 17:35:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Soviet PPSH-41 SMG",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|PPSh-41|License migration redundant|Self-published work|Collections of the Fort Lewis Military Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Soviet PPSH-41 submachine gun, Fort Lewis Military Museum, Fort Lewis, Washington, USA. Part of a display of the weapons of the Korean War.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-08-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Photo by <a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GFDL, CC-BY-SA-3.0 granted by photographer; photographer must be credited and license terms complied with.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "12044984": {
+        "pageid": 12044984,
+        "ns": 6,
+        "title": "File:Soviet PPSH-41 sub-machine gun.JPEG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1501599,
+            "width": 2990,
+            "height": 1970,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Soviet_PPSH-41_sub-machine_gun.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Soviet_PPSH-41_sub-machine_gun.JPEG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=12044984",
+            "sha1": "3bbc766e0f1f620626fa6b219aaff67f31b86569",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-11-13 20:54:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Soviet PPSH-41 sub-machine gun",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Military|PPSh-41",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A close-up view of a Soviet PPSH-41 sub-machine gun on display.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1988-07-11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.dodmedia.osd.mil\">http://www.dodmedia.osd.mil</a>; <a rel=\"nofollow\" class=\"external text\" href=\"http://www.dodmedia.osd.mil/DVIC_View/Still_Details.cfm?SDAN=DMST8901133&amp;JPGPath=/Assets/Still/1989/Marines/DM-ST-89-01133.JPG\">VIRIN: <b>DM-ST-89-01133</b></a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "CPL D.A. HAYNES",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<i>This file is a work of a <a href=\"https://en.wikipedia.org/wiki/United_States_armed_forces\" class=\"extiw\" title=\"w:United States armed forces\">U.S. military</a> or <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_Defense\" class=\"extiw\" title=\"w:United States Department of Defense\">Department of Defense</a> employee, taken or made as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, the file is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States.</i>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "32031952": {
+        "pageid": 32031952,
+        "ns": 6,
+        "title": "File:PPSh-41 from soviet.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 186470,
+            "width": 1514,
+            "height": 657,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/PPSh-41_from_soviet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:PPSh-41_from_soviet.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=32031952",
+            "sha1": "98e99ac9f898b8c7bcd7eedef50febacff24273d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-04-07 08:20:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "PPSh-41 from soviet",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PPSh-41|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Soviet army ppsh 41",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-07 16:19:43",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Lposka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lposka (page does not exist)\">Lposka</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "61573512": {
+        "pageid": 61573512,
+        "ns": 6,
+        "title": "File:PPSh-41 with box magazine 1942 001.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 75633,
+            "width": 1200,
+            "height": 416,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/PPSh-41_with_box_magazine_1942_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:PPSh-41_with_box_magazine_1942_001.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=61573512",
+            "sha1": "fce9b79f247cac1299d549a7fa4e864a668690cf",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-09 13:46:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "PPSh-41 with box magazine 1942 001",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PPSh-41|Attribution metadata from licensed image|Unknown date|Images from the Swedish Army Museum|Firearms in the Swedish Army Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Soviet made <b>PPSh-41</b> submachine gun with a box magazine. This particular weapon was manufactured in 1942. From the collections of the Swedish Army Museum.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://digitaltmuseum.se/011024260156\">https://digitaltmuseum.se/011024260156</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Swedish Army Museum",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "references": {
+    "armor": "https://www.rostec.ru/media/news/zashchita-dlya-zashchitnikov-prodolzhenie/",
+    "production": "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf",
+    "vss": "https://odin.t2com.army.mil/WEG/Asset/eea595ed5828ddddf717b560c224dd05",
+    "val": "https://odin.t2com.army.mil/WEG/Asset/947e79dfafb7c633d509b8dd12f50b89",
+    "gm94": "https://odin.t2com.army.mil/WEG/Asset/85dba89dacfa46d37c8febc29a6cdd86",
+    "pk": "https://odin.t2com.army.mil/WEG/Asset/aaa656eb84205eb36be31600e40ed7d3",
+    "rpg18": "https://odin.t2com.army.mil/WEG/Asset/78d5a66747174ac105645801d1f3589b",
+    "fagot": "https://odin.t2com.army.mil/WEG/Asset/9K111_Fagot_%28AT-4_Spigot%29_Russian_Anti-Tank_Guided_Missile_%28ATGM%29",
+    "pmn3": "https://odin.t2com.army.mil/WEG/Asset/710aa52d63d5825735cb80656057d943",
+    "mroa": "https://api.icj-cij.org/sites/default/files/case-related/166/166-20230310-WRI-01-02-EN.pdf",
+    "pistols": "https://www.saferworld-global.org/downloadfile.php?filepath=downloads%2Fpubdocs%2FSmall_arms_prdn_Russia_Russian.pdf",
+    "rpk": "https://odin.t2com.army.mil/WEG/Asset/RPK-74_Russian_5.45mm_Assault_Rifle",
+    "sv98": "https://rostec.ru/media/pressrelease/1761/",
+    "svu": "https://rostec.ru/media/news/bull-pap-preimushchestva-nedostatki-i-perspektivy-oruzheynoy-skhemy-chast-ii/?sphrase_id=7696440",
+    "btr82": "https://www.rosguard.gov.ru/page/index/bronetransporter-btr82a",
+    "tos1a": "https://www.rostec.ru/media/news/ognem-i-mechom-chast-iii/",
+    "urban": "https://www.armyupress.army.mil/Portals/7/Primer-on-Urban-Operation/Documents/Breaking-the-Mold.pdf",
+    "kpv": "https://odin.t2com.army.mil/WEG/Asset/c5e014534c8fe3def0ef6d81f491bfb7",
+    "rpoa": "https://odin.t2com.army.mil/WEG/Asset/24545d12ad1fc52e6f8294d37562d474",
+    "ags17": "https://roe.ru/pdfs/pdf_4597.pdf",
+    "ags30": "https://roe.ru/pdfs/pdf_6422.pdf",
+    "sani": "https://cgsc.contentdm.oclc.org/digital/api/collection/p4013coll11/id/2089/download",
+    "stahlhelm": "https://iavmuseum.org/why-does-that-helmet-look-so-familiar/"
+  },
+  "models": {
+    "6b7": {
+      "manufacturer": "NII Stali",
+      "development": "1990s Borit-M",
+      "adoption": 2000,
+      "rule": "No 1999 ordinary supply; composite shell, not later 6B7-1M.",
+      "refs": [
+        "https://www.rostec.ru/media/news/zashchita-dlya-zashchitnikov-prodolzhenie/"
+      ]
+    },
+    "altyn": {
+      "manufacturer": "NII Stali",
+      "development": "1980s–1990s specialist titanium helmet",
+      "rule": "Exact model date and protection unresolved; rare specialist only. No Altyn/K6-3 alias.",
+      "refs": [
+        "https://www.rostec.ru/media/news/zashchita-dlya-zashchitnikov-prodolzhenie/"
+      ]
+    },
+    "stahlhelm": {
+      "manufacturer": "German wartime industry",
+      "development": "M40, 1940",
+      "rule": "Collector trade only. No evidence supporting ordinary regional military issue.",
+      "refs": [
+        "https://iavmuseum.org/why-does-that-helmet-look-so-familiar/"
+      ]
+    },
+    "pso1": {
+      "manufacturer": "Soviet optical industry",
+      "development": "1960s",
+      "rule": "SVD-family side-mount optic. Compatibility is narrow in the game, not an accessory modification system.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/eea595ed5828ddddf717b560c224dd05"
+      ]
+    },
+    "mp443": {
+      "manufacturer": "Izhevsk Mechanical Plant",
+      "development": "1990s Grach trials",
+      "adoption": 2003,
+      "rule": "Ordinary supply from 2003; trials do not imply ordinary 1999 issue.",
+      "refs": [
+        "https://www.saferworld-global.org/downloadfile.php?filepath=downloads%2Fpubdocs%2FSmall_arms_prdn_Russia_Russian.pdf",
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "gsh18": {
+      "manufacturer": "KBP, Tula",
+      "development": "late 1990s",
+      "adoption": 2003,
+      "rule": "Conservative 2003 army supply; some sources describe earlier limited agency use. No routine 1999 stock.",
+      "refs": [
+        "https://www.saferworld-global.org/downloadfile.php?filepath=downloads%2Fpubdocs%2FSmall_arms_prdn_Russia_Russian.pdf",
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "bizon": {
+      "manufacturer": "Izhmash",
+      "development": "1990s",
+      "rule": "Original Bizon-2 9×18 version only, rare police/specialist. Not PP-19-01 Vityaz.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "ks23": {
+      "manufacturer": "TsNIITochMash / TOZ",
+      "development": "Soviet 1970s–1980s",
+      "rule": "Original full-stock KS-23, not KS-23M. 23×75 cartridge.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "as-val": {
+      "manufacturer": "TsNIITochMash / TOZ",
+      "development": "1980s",
+      "adoption": 1987,
+      "rule": "Restricted specialist; original AS Val, not ASM.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/947e79dfafb7c633d509b8dd12f50b89",
+        "https://odin.t2com.army.mil/WEG/Asset/eea595ed5828ddddf717b560c224dd05"
+      ]
+    },
+    "aek971": {
+      "manufacturer": "Kovrov Mechanical Plant",
+      "development": "1980s Abakan trial program",
+      "rule": "Small batches rather than broad issue. Conservative limited specialist supply from 2000; exact Chechnya deployment is uncertain.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "sv98": {
+      "manufacturer": "Izhmash",
+      "development": "late 1990s",
+      "rule": "Original laminate-stock SV-98. Conservative limited supply from 2000; later aluminum-stock modernization excluded.",
+      "refs": [
+        "https://rostec.ru/media/pressrelease/1761/",
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "svu": {
+      "manufacturer": "TsKIB SOO, Tula",
+      "development": "1970s design / 1990s specialist issue",
+      "rule": "OTs-03 semiautomatic SVU, not automatic SVU-AS.",
+      "refs": [
+        "https://rostec.ru/media/news/bull-pap-preimushchestva-nedostatki-i-perspektivy-oruzheynoy-skhemy-chast-ii/?sphrase_id=7696440"
+      ]
+    },
+    "vsk94": {
+      "manufacturer": "KBP, Tula",
+      "development": "1990s",
+      "rule": "Restricted specialist 9×39 rifle; exact regional unit issue remains uncertain.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "vss": {
+      "manufacturer": "TsNIITochMash / TOZ",
+      "development": "1980s",
+      "adoption": 1987,
+      "rule": "Original VSS, game precision role uses single aimed shots although the real platform has automatic capability.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/eea595ed5828ddddf717b560c224dd05",
+        "https://odin.t2com.army.mil/WEG/Asset/947e79dfafb7c633d509b8dd12f50b89"
+      ]
+    },
+    "asvk": {
+      "manufacturer": "Degtyarev Plant, Kovrov",
+      "development": "Earlier SVN/KSVK development is distinct",
+      "adoption": 2013,
+      "rule": "Adopted ASVK/6S8 explicitly 2013; no 1999 generation. Exact manufacturer chronology still requires stronger archived evidence.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "rpk74m": {
+      "manufacturer": "Molot",
+      "development": "1990s modernization; detailed chronology inconsistent in ODIN variant text",
+      "rule": "Rare 1999 specialist/federal modernization; exact unit distribution uncertain.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/RPK-74_Russian_5.45mm_Assault_Rifle"
+      ]
+    },
+    "pk": {
+      "manufacturer": "Soviet arms industry",
+      "adoption": 1961,
+      "rule": "Original heavier PK distinct from 1969 PKM.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/aaa656eb84205eb36be31600e40ed7d3"
+      ]
+    },
+    "pkp": {
+      "manufacturer": "TsNIITochMash / Degtyarev Plant",
+      "adoption": 2001,
+      "rule": "Conservative 2001 supply, not common 1999. Cooling-sleeve barrel distinct from PKM.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/aaa656eb84205eb36be31600e40ed7d3"
+      ]
+    },
+    "gp34": {
+      "manufacturer": "Izhmash",
+      "rule": "Later model, conservative 2009 gate pending stronger exact adoption documentation. No 1999 supply.",
+      "refs": [
+        "https://www.files.ethz.ch/isn/39525/Small_arms_prdn_Russia_English.pdf"
+      ]
+    },
+    "gm94": {
+      "manufacturer": "KBP",
+      "adoption": 2005,
+      "rule": "MVD 2005; military derivative 2007 and FSB 2008. Restricted agency/specialist supply, 43mm VGM-93.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/85dba89dacfa46d37c8febc29a6cdd86"
+      ]
+    },
+    "rpg18": {
+      "manufacturer": "Soviet arms industry",
+      "adoption": 1972,
+      "rule": "Single-use launcher and munition allocation both consumed; separation is inventory accounting only.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/78d5a66747174ac105645801d1f3589b"
+      ]
+    },
+    "fagot": {
+      "manufacturer": "KBP",
+      "adoption": 1970,
+      "rule": "9P135 reusable control/launcher assembly and separate 9M111 container, crew abstraction.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/9K111_Fagot_%28AT-4_Spigot%29_Russian_Anti-Tank_Guided_Missile_%28ATGM%29"
+      ]
+    },
+    "pmn3": {
+      "manufacturer": "Soviet / Russian industry",
+      "rule": "Documented model by 1993. Exact Chechen regional use not established here; rare specialist. Anti-personnel, no armored vehicle guarantee.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/710aa52d63d5825735cb80656057d943"
+      ]
+    },
+    "mroa": {
+      "manufacturer": "Russian industry",
+      "adoption": 2002,
+      "rule": "2002 availability, separate inventory tube/munition accounting. Legal filing is a attributed historical exhibit, not independent certification.",
+      "refs": [
+        "https://api.icj-cij.org/sites/default/files/case-related/166/166-20230310-WRI-01-02-EN.pdf"
+      ]
+    },
+    "kpv": {
+      "manufacturer": "Soviet arms industry",
+      "adoption": 1949,
+      "rule": "Original KPV feed modeled as 40 rounds; KPVT vehicle variant 50-round belt is distinct. Mount burden remains abstract.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/c5e014534c8fe3def0ef6d81f491bfb7"
+      ]
+    },
+    "rpoa": {
+      "manufacturer": "Soviet arms industry",
+      "development": "late 1980s",
+      "rule": "Original RPO-A Shmel, single use; not later Shmel-M. Tube and munition allocation are inventory accounting, both consumed.",
+      "refs": [
+        "https://odin.t2com.army.mil/WEG/Asset/24545d12ad1fc52e6f8294d37562d474"
+      ]
+    },
+    "ags17": {
+      "manufacturer": "Soviet arms industry",
+      "rule": "Original AGS-17 using VOG-17 ammunition; 18 kg personal burden is a crew abstraction, not complete system weight.",
+      "refs": [
+        "https://roe.ru/pdfs/pdf_4597.pdf"
+      ]
+    },
+    "ags30": {
+      "manufacturer": "KBP",
+      "rule": "Original AGS-30 16.5 kg mounted system reference. Manufacturer brochure proves model specifications, not regional fielding in 1999.",
+      "refs": [
+        "https://roe.ru/pdfs/pdf_6422.pdf"
+      ]
+    },
+    "sani": {
+      "manufacturer": null,
+      "development": "early 1980s system; precise variant chronology remains partial",
+      "rule": "2S12 system with 2B11 mortar. 210 kg firing configuration reference; 12 kg inventory token is explicitly a crew/transport abstraction. Archive PDF access was incomplete; no claim of precise regional deployment.",
+      "refs": [
+        "https://cgsc.contentdm.oclc.org/digital/api/collection/p4013coll11/id/2089/download"
+      ]
+    }
+  },
+  "ambiguous": [
+    {
+      "candidate": "Press vest / ballistic press vest",
+      "status": "No identifiable model or alias in active/legacy catalogs; not created. A press marking alone does not establish ballistic performance."
+    }
+  ],
+  "vehicleLimits": [
+    {
+      "id": "bmp3",
+      "year": 1999,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "btr82a",
+      "year": 2013,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "2s7",
+      "year": 1999,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "2s7m",
+      "year": 1999,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "bm27",
+      "year": 1999,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "bm30",
+      "year": 1999,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    },
+    {
+      "id": "tos1a",
+      "year": 2003,
+      "reason": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence."
+    }
+  ]
+}

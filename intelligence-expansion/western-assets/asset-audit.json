@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-10-13",
+  "weaponCount": 7,
+  "ammoCount": 2,
+  "idsUnique": true,
+  "imageHashesUnique": true,
+  "allPNG1536x1024": true,
+  "activeCatalogDuplicates": [],
+  "existing9x19Reused": true,
+  "weaponSlotsCorrect": true,
+  "westernProfilesCorrect": true,
+  "noMagazineItems": true,
+  "visualChecks": {
+    "m16a2": "Full M16A2: fixed A2 stock, long round handguard, integral A2 handle, 20-inch barrel and 30-round metal magazine. No modern rail or accessory.",
+    "m4a1": "Full early M4A1: detachable A2 handle with two mounting screws, stepped 14.5-inch barrel, polymer handguard and corrected narrow fiberlite stock.",
+    "colt723": "Full Model 723: integral A1 field-sight handle without A2 elevation drum or mounting screws, thin 14.5-inch barrel and narrow fiberlite stock.",
+    "m1911a1": "Full WW2 USGI M1911A1: short solid trigger, frame relief cuts, arched backstrap, brown screw-held grips and GI sights. No modern rail or beavertail.",
+    "p226": "Full classic unrailed P226: folded-slide profile, rear slanted serrations, separate takedown/decocker/slide-stop controls and two-piece screw-held grips.",
+    "beretta92fs": "Full black unrailed 92FS: open slide, exposed barrel, slide-mounted decocker/safety and checkered grip panels. Malformed emblem removed.",
+    "glock17": "Full Glock 17 Gen2: no accessory rail, no finger grooves, no thumb recess, rear-only slide serrations and flush magazine base.",
+    "556x45": "Five complete rimless bottleneck 5.56×45 brass ball cartridges; narrow copper projectiles. No dated packaging or headstamp claim.",
+    "45acp": "Five complete .45 ACP straight-wall cartridges with round-nose FMJ bullets and rimless extractor-groove bases. No .45 Colt or Auto Rim silhouette."
+  },
+  "productionIntegrationStatus": "Pending parent integration; no build/test/browser-pass claim from this bounded stage."
+}

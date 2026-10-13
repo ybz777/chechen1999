@@ -1,0 +1,93 @@
+{
+  "origin": "http://127.0.0.1:3000",
+  "assets": [
+    {
+      "id": "mp443",
+      "path": "/art/item-mp443-grach-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "4679460dfe3c175c267d04dc3e764479ec20072c39febbc41157310a224274fb",
+      "bytes": 3560683
+    },
+    {
+      "id": "gsh18",
+      "path": "/art/item-gsh18-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "96da43fd45e03e14b616dbd7e1137759ae829591daac8558f00ef20325e8e288",
+      "bytes": 3781084
+    },
+    {
+      "id": "sr1",
+      "path": "/art/item-sr1-vektor-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "511cede62cb4484cece0aa16b88f2ca4f02e3ef3fd1f9340c54543dc62cfd709",
+      "bytes": 3584762
+    },
+    {
+      "id": "pm63",
+      "path": "/art/item-pm63-rak-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "72d153207c4f8115beb643669cf1beedaa2cfb6ea2e48ac9ea426b9ed81e60cf",
+      "bytes": 4198092
+    },
+    {
+      "id": "sks",
+      "path": "/art/item-sks-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "471987f45eda11ce9480c58e78765604884e477e57a207bfa2218b520b682637",
+      "bytes": 3890030
+    },
+    {
+      "id": "tt33",
+      "path": "/art/item-tt33-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "424c3d67c92127967975f52859490dc1fbb16d57b97d069704ed54eea27368c6",
+      "bytes": 3598538
+    },
+    {
+      "id": "nagant1895",
+      "path": "/art/item-nagant-m1895-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "a2e2f6e4a608cbde7765c266d2d0d2922a2c1c886cb8e8d21611b8c3d3196486",
+      "bytes": 3818976
+    },
+    {
+      "id": "skorpion",
+      "path": "/art/item-vz61-skorpion-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "937b0c843918201776ccd92729c0e5113551f84dcad7ffad1c5fdba27d78e34e",
+      "bytes": 4029083
+    },
+    {
+      "id": "cz75",
+      "path": "/art/item-cz75-preb-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "36c644fcdbd0ed98a8b13a8efa4df8429a78c9558c6fff83b1be794e4b0557fd",
+      "bytes": 3430170
+    },
+    {
+      "id": "9a91",
+      "path": "/art/item-9a91-early-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "38fca0647c9f9a09d441c0421fe9f48e99b8085f0c3dca9fc937749af214f2fe",
+      "bytes": 4554597
+    },
+    {
+      "id": "bizon",
+      "path": "/art/item-pp19-bizon2-olive-v4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "29c54d7795348fd36a0389e48babc5df5574c7ae8eb8f55e1163198a10eb448e",
+      "bytes": 4002510
+    }
+  ]
+}

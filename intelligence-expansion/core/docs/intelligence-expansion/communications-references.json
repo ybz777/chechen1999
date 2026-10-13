@@ -1,0 +1,87 @@
+{
+  "verifiedAt": "2026-10-13",
+  "devices": [
+    {
+      "itemId": "nokia-5110",
+      "model": "Nokia 5110, original GSM 900",
+      "introduction": "Museum records announcement on 12 April 1998.",
+      "physical": "170 g per museum; charcoal replaceable cover, stub antenna, five-line monochrome screen and distinctive Navi-key.",
+      "network": "GSM 900 voice phone; no satellite or two-way radio capabilities.",
+      "availability": "Pre-1999 existence verified. Local Chechen ownership is unverified; city civilian resale is a game-design inference.",
+      "sources": [
+        {
+          "url": "https://www.mobilephonemuseum.com/phone-detail/nokia-5110",
+          "type": "Museum artifact photographs and collection record",
+          "supports": "1998 announcement, 170 g, physical design"
+        },
+        {
+          "url": "https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf",
+          "type": "Nokia manufacturer user guide mirror",
+          "supports": "GSM phone, voice calls, no guaranteed connection"
+        }
+      ],
+      "referenceImages": [
+        "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/218be20a-1790-4dca-a8c2-6b70f00de01c_large.png",
+        "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/8a02044f-191c-45e1-b86f-99f9eb984623_large.png"
+      ],
+      "visualQA": "Complete antenna/body, charcoal cover, circular earpiece, power button, LCD, C/Navi/up/down controls and 12-key grid."
+    },
+    {
+      "itemId": "startac-80",
+      "model": "Motorola StarTAC 80, 1997 GSM 900 variant",
+      "introduction": "Museum records 1997; distinguished from US analog StarTAC.",
+      "physical": "112 g per museum. Acoustic upper lid, dot-matrix LCD in lower body, four/three extra function-key rows, side controls.",
+      "network": "Single-band GSM 900 voice phone; the DCS 1800 version is not selected.",
+      "availability": "European period variant verified. Specific Chechen ownership or combatant issue unverified; imported secondhand civilian trade is inferred.",
+      "sources": [
+        {
+          "url": "https://www.mobilephonemuseum.com/phone-detail/startac-80",
+          "type": "Museum artifact photographs and collection record",
+          "supports": "1997, GSM 900, 112 g, physical layout, 1FF SIM"
+        }
+      ],
+      "referenceImages": [
+        "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/8e36249c-8f69-4e21-8c19-b3357a05659d_large.png",
+        "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/83e93d7f-7b9e-405e-be5b-c397a4471953_large.png",
+        "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/61342f8d-809a-41fa-b4f3-27d739f99e8e_large.png"
+      ],
+      "visualQA": "Complete open clamshell, acoustic upper lid, lower LCD, numeric keys, RCL/STO/CLR/SND and PWR/FCN/END rows, side controls and antenna."
+    },
+    {
+      "itemId": "gp300-vhf",
+      "model": "Motorola Radius GP300, VHF 146–174 MHz, 16-channel, no display/keypad",
+      "introduction": "Government type acceptance lists a Radius GP300 VHF approval on 19 November 1991. Motorola service manual is March 1994. 1991 is an evidence-of-existence year, not a precisely established launch date.",
+      "physical": "Manufacturer brochure: 140 × 59 × 42 mm, 509 g with specified battery; weight varies by battery. Original housing, long VHF antenna, two top knobs, front grille and side PTT.",
+      "network": "Commercial analog VHF, 16 programmed channels, dealer-programmable scan. Cannot guarantee reception of encrypted/digital/frequency-hopping/different-band military traffic. No GSM calls.",
+      "availability": "Plausible imported professional/surplus acquisition; no claim of standard combatant issue.",
+      "sources": [
+        {
+          "url": "https://www.omnific.com.au/attached_files/gp300sheet.pdf",
+          "type": "Motorola product sheet mirror",
+          "supports": "P93YPC, VHF bands, channels, scan, weight and dimensions"
+        },
+        {
+          "url": "https://www.manualslib.com/manual/3985718/Motorola-Gp300.html",
+          "type": "March 1994 Motorola service manual mirror",
+          "supports": "Pre-1999 existence and model construction"
+        },
+        {
+          "url": "https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf",
+          "type": "Motorola parts catalog mirror",
+          "supports": "Housing, knobs and channel variants"
+        },
+        {
+          "url": "https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf",
+          "type": "Philippine NTC government type acceptance list",
+          "supports": "19 November 1991 Radius GP300 VHF approval; direct PDF returned403, search indexed government record was reviewed"
+        }
+      ],
+      "referenceImages": [
+        "https://qualityandprice.co/cdn/shop/files/s-l1600_1_aead2099-e24a-4470-9d88-387f59a21cf0.png?v=1737987367&width=4224"
+      ],
+      "referencePhotoPage": "https://qualityandprice.co/products/motorola-gp300",
+      "visualQA": "Complete no-display/no-keypad GP300, long antenna, two knobs, perforated grille and side PTT. Targeted correction removed invented front LEDs."
+    }
+  ],
+  "referenceRights": "Museum/reseller reference photographs have no stated reusable license. They were used for research and visual guidance only. Do not package references/ in public assets. All final assets are generated illustrations, not reused source photographs."
+}

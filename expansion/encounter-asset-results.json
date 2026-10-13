@@ -1,0 +1,227 @@
+[
+  {
+    "id": "traffic-family-car",
+    "path": "/art/traffic-family-car-v2.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-29b80fc6-6cad-424e-aeeb-4fbb74120b46.png"
+  },
+  {
+    "id": "traffic-single-traveler",
+    "path": "/art/traffic-single-traveler.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-87375715-45a2-44e7-8630-5d70272aa4c8.png"
+  },
+  {
+    "id": "traffic-civilian-group",
+    "path": "/art/traffic-civilian-group-v2.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-5c973c7c-16ca-437f-9f05-8721d98a7418.png"
+  },
+  {
+    "id": "traffic-refugee-vehicle",
+    "path": "/art/traffic-refugee-vehicle.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-67245576-b665-4bdf-a4b6-190359ea04be.png"
+  },
+  {
+    "id": "traffic-shelter-family",
+    "path": "/art/traffic-shelter-family.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-7c358a80-205a-4095-924c-007c7e3de8fb.png"
+  },
+  {
+    "id": "traffic-civilian-van",
+    "path": "/art/traffic-civilian-van.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-4c0c3b69-9196-4a11-8df0-1943daed4050.png"
+  },
+  {
+    "id": "traffic-workers",
+    "path": "/art/traffic-workers.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-ca1979fb-e758-461f-8ed1-18ed78a30368.png"
+  },
+  {
+    "id": "traffic-messenger",
+    "path": "/art/traffic-messenger.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-36cec046-9da7-4d5f-adfd-ee6e41df4902.png"
+  },
+  {
+    "id": "traffic-wounded-traveler",
+    "path": "/art/traffic-wounded-traveler.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-5eec85a7-7bba-4a8a-8a87-52c92ed68921.png"
+  },
+  {
+    "id": "traffic-foot-trader",
+    "path": "/art/traffic-foot-trader.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-0cf11fc6-1177-49e7-a1dd-8c4bd462d13b.png"
+  },
+  {
+    "id": "traffic-displaced-group",
+    "path": "/art/traffic-displaced-group.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-c9d7d98a-d3ec-47f6-9a67-47649943b00f.png"
+  },
+  {
+    "id": "traffic-ammo-transport",
+    "path": "/art/traffic-ammo-transport.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-8bb1e113-31bb-4018-82fd-16f8efc220bf.png"
+  },
+  {
+    "id": "traffic-infantry-large",
+    "path": "/art/traffic-infantry-large.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-723fccaa-f6db-4c38-93b9-dde0d47ae018.png"
+  },
+  {
+    "id": "traffic-military-medical",
+    "path": "/art/traffic-military-medical.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-3d8fd3e2-9db4-4e9d-912a-d0f38b62f711.png"
+  },
+  {
+    "id": "traffic-checkpoint-group",
+    "path": "/art/traffic-checkpoint-group.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-85c975ca-b6e2-4e02-97a5-cce088db600a.png"
+  },
+  {
+    "id": "traffic-military-escort",
+    "path": "/art/traffic-military-escort.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-861a2d99-124b-4d57-bba8-9d7798c4e3f4.png"
+  },
+  {
+    "id": "traffic-light-armed",
+    "path": "/art/traffic-light-armed.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-3066cb6c-2c60-4ea0-80c3-4588654d3386.png"
+  },
+  {
+    "id": "traffic-recon-patrol",
+    "path": "/art/traffic-recon-patrol.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-ca0321cd-abfc-4c27-9ba9-b5add7244112.png"
+  },
+  {
+    "id": "traffic-federal-section",
+    "path": "/art/traffic-federal-section.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-8aa7525d-827a-4450-bc09-3f16ae817a5a.png"
+  },
+  {
+    "id": "traffic-irregular-group",
+    "path": "/art/traffic-irregular-group.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-c8922318-a045-401f-928d-99411d71eb6e.png"
+  },
+  {
+    "id": "traffic-mtlb",
+    "path": "/art/traffic-mtlb.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-8af2bc18-7897-487f-90d2-c02a504d2487.png"
+  },
+  {
+    "id": "traffic-bmp1",
+    "path": "/art/traffic-bmp1.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-20638607-a967-4f3b-b611-f5596854b582.png"
+  },
+  {
+    "id": "traffic-btr60",
+    "path": "/art/traffic-btr60.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-1d65060b-369f-4492-b398-f7c564988407.png"
+  },
+  {
+    "id": "traffic-bmp2",
+    "path": "/art/traffic-bmp2.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-2dcc7818-0e91-4716-8e6d-f2cda6169651.png"
+  },
+  {
+    "id": "traffic-btr80",
+    "path": "/art/traffic-btr80.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-4a2565a5-c198-44ae-a194-87dd5d3fbd87.png"
+  },
+  {
+    "id": "traffic-btr80a",
+    "path": "/art/traffic-btr80a.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-c8a1e574-23de-46e7-b959-8fa3788da038.png"
+  },
+  {
+    "id": "traffic-bmp3",
+    "path": "/art/traffic-bmp3.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-fca0ee63-978d-4460-9aea-d115253a2bb7.png"
+  },
+  {
+    "id": "traffic-btr82a",
+    "path": "/art/traffic-btr82a.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-d7a82cd7-44c8-40f2-8cc3-b6f876316a41.png"
+  },
+  {
+    "id": "traffic-2s4",
+    "path": "/art/traffic-2s4.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-26379a8a-2fb2-4abf-a0f4-aa6fedec791f.png"
+  },
+  {
+    "id": "traffic-2s3",
+    "path": "/art/traffic-2s3.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-aae89f3c-e464-421b-83ef-cea02f9169f7.png"
+  },
+  {
+    "id": "traffic-2s19",
+    "path": "/art/traffic-2s19.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-610eb153-5eed-4b4a-a0e4-85e27595e3bc.png"
+  },
+  {
+    "id": "traffic-2s1",
+    "path": "/art/traffic-2s1.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-175fa1ca-f54f-46b9-abdc-bf63f1a322c2.png"
+  },
+  {
+    "id": "traffic-2s7",
+    "path": "/art/traffic-2s7-v2.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-d395ef0d-2e20-4a8e-a2d2-8370948cabfa.png"
+  },
+  {
+    "id": "traffic-2s7m",
+    "path": "/art/traffic-2s7m.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-2b664a33-c2a3-4abb-b302-a66f93904afe.png"
+  },
+  {
+    "id": "traffic-bm27",
+    "path": "/art/traffic-bm27.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-cda7e56b-42a6-46b5-b088-7fee2e123de3.png"
+  },
+  {
+    "id": "traffic-bm21",
+    "path": "/art/traffic-bm21.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-410251ed-c12a-4c38-bafe-7924e36722a1.png"
+  },
+  {
+    "id": "traffic-bm30",
+    "path": "/art/traffic-bm30.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-ad95c72d-7661-47c8-8f39-dcd550194e85.png"
+  },
+  {
+    "id": "traffic-tos1a",
+    "path": "/art/traffic-tos1a.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-44090799-9862-47e2-aac5-611d43ffb879.png"
+  },
+  {
+    "id": "traffic-shilka",
+    "path": "/art/traffic-shilka.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-8eab585d-adb9-476a-b9aa-7fd99ec7bf2b.png"
+  },
+  {
+    "id": "traffic-abandoned-bmp",
+    "path": "/art/traffic-abandoned-bmp.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-89ab7aa3-e6cc-48e9-825e-204d8d2b2f64.png"
+  },
+  {
+    "id": "traffic-kamaz-supply",
+    "path": "/art/traffic-kamaz-supply.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-1afc30f4-ec58-464c-b318-fe0695e54367.png"
+  },
+  {
+    "id": "trader-boris",
+    "path": "/art/trader-boris.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-eccd42e7-44b7-4686-8b6e-17c795020b40.png"
+  },
+  {
+    "id": "traffic-command-uaz",
+    "path": "/art/traffic-command-uaz.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-b3798bd9-f743-43c4-af77-a5532cb6e1db.png"
+  },
+  {
+    "id": "trader-zaira",
+    "path": "/art/trader-zaira.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-74cbefac-6ffd-4530-8ed1-b8688d9df42b.png"
+  },
+  {
+    "id": "trader-musa",
+    "path": "/art/trader-musa.png",
+    "file": "C:\\Users\\aaron\\.codex\\generated_images\\01a12df4-d6b3-75e3-9585-46cd0d4c400f\\exec-a98b8d31-d8f5-4a8d-b270-69c66d880d91.png"
+  }
+]

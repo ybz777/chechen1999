@@ -1,0 +1,108 @@
+[
+  {
+    "id": "nokia-5110",
+    "name": "Nokia 5110 · GSM 900",
+    "category": "Communications",
+    "description": "Consumer GSM 900 handset introduced in 1998, with monochrome display and replaceable cover. Calls need working cellular infrastructure; ownership does not guarantee a connection in damaged or remote areas. Regional 1999 circulation is a plausible civilian-trade inference, not a documented combatant-issue claim.",
+    "weight": 0.17,
+    "price": 700,
+    "rarity": 2,
+    "year": 1999,
+    "introductionYear": 1998,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-nokia-5110.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Nokia5110",
+      "Nokia 5110",
+      "5110"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/nokia-5110",
+      "https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf"
+    ]
+  },
+  {
+    "id": "startac-80",
+    "name": "Motorola StarTAC 80 · GSM 900",
+    "category": "Communications",
+    "description": "1997 single-band GSM 900 clamshell phone with a monochrome dot-matrix display in the lower body. This is the European GSM variant, not a US analog AMPS phone. Imported secondhand civilian stock is plausible but local conflict use is unverified. Calls depend on functioning network infrastructure.",
+    "weight": 0.112,
+    "price": 1100,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1997,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-startac-80.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Motorola StarTAC",
+      "StarTAC80",
+      "StarTAC 80 GSM900"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/startac-80"
+    ]
+  },
+  {
+    "id": "gp300-vhf",
+    "name": "Motorola Radius GP300 · VHF 16-channel",
+    "category": "Communications",
+    "description": "Early 1990s commercial analog VHF radio, selected 146–174 MHz sixteen-channel configuration without a display or keypad. Motorola documentation predates 1999. It monitors programmed compatible local analog channels; it cannot make GSM calls, decode encrypted signals, or receive arbitrary military frequencies. Imported professional/surplus acquisition is plausible, while unit-specific conflict deployment is unverified.",
+    "weight": 0.509,
+    "price": 900,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1991,
+    "sources": [
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "handheld-radio",
+    "communicationType": "radio",
+    "communicationCapabilities": [
+      "scan",
+      "local-radio"
+    ],
+    "communicationNetwork": "Analog VHF 146–174 MHz; 16 programmed channels",
+    "acquisitionProfile": "professional-communications",
+    "image": "/art/item-gp300-vhf.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "GP300",
+      "MotorolaGP300",
+      "Radius GP300 VHF"
+    ],
+    "references": [
+      "https://www.omnific.com.au/attached_files/gp300sheet.pdf",
+      "https://www.manualslib.com/manual/3985718/Motorola-Gp300.html",
+      "https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf",
+      "https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf"
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "verifiedAt": "2026-10-13T05:03:36.071Z",
+  "count": 15,
+  "uniquePaths": 15,
+  "uniqueHashes": 15,
+  "photos": 9,
+  "illustrations": 6,
+  "totalBytes": 29225455,
+  "brokenPaths": 0,
+  "checks": [
+    {
+      "id": "walther-p38",
+      "path": "/art/item-walther-p38.jpg",
+      "valid": true
+    },
+    {
+      "id": "borz",
+      "path": "/art/item-borz.png",
+      "valid": true
+    },
+    {
+      "id": "ppsh41",
+      "path": "/art/item-ppsh41.jpg",
+      "valid": true
+    },
+    {
+      "id": "tt33",
+      "path": "/art/item-tt33.jpg",
+      "valid": true
+    },
+    {
+      "id": "nagant1895",
+      "path": "/art/item-nagant1895.jpg",
+      "valid": true
+    },
+    {
+      "id": "sks",
+      "path": "/art/item-sks.jpg",
+      "valid": true
+    },
+    {
+      "id": "ots14",
+      "path": "/art/item-ots14.png",
+      "valid": true
+    },
+    {
+      "id": "skorpion",
+      "path": "/art/item-skorpion.jpg",
+      "valid": true
+    },
+    {
+      "id": "cz75",
+      "path": "/art/item-cz75.png",
+      "valid": true
+    },
+    {
+      "id": "pm63",
+      "path": "/art/item-pm63.png",
+      "valid": true
+    },
+    {
+      "id": "kedr",
+      "path": "/art/item-kedr.jpg",
+      "valid": true
+    },
+    {
+      "id": "klin",
+      "path": "/art/item-klin.png",
+      "valid": true
+    },
+    {
+      "id": "sr1",
+      "path": "/art/item-sr1.png",
+      "valid": true
+    },
+    {
+      "id": "sr2",
+      "path": "/art/item-sr2.png",
+      "valid": true
+    },
+    {
+      "id": "9a91",
+      "path": "/art/item-9a91.jpg",
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "id": "tsh4m-l",
+    "name": "TSh-4M-L summer tank-crew communications helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 0.95,
+    "price": 550,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 85,
+    "mobility": 0.02,
+    "subtype": "crew-headwear",
+    "description": "Black cotton-canvas summer padded tank-crew helmet with earphone pockets, forehead and crown cushioning, fastening flaps and wired vehicle-intercom headset. Padding reduces knocks against a vehicle interior; it is not ballistic armor and gives no bullet protection. The headset requires a compatible powered vehicle/intercom and is not a standalone radio. Approximate 0.95 kg summer-set burden; exact production introduction is not verified.",
+    "availabilityNote": "Late-Soviet/Russian crew equipment; plausible 1999 vehicle stores or specialist surplus. Exact TSh-4M-L subvariant introduction is unresolved; the 1999 game gate is not a claimed adoption date.",
+    "image": "/art/item-tsh4m-l.png",
+    "aliases": [
+      "TSh-4M-L",
+      "TSH-4M-L",
+      "ТШ-4М-Л"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://luchost.n4.biz/products",
+      "https://unicont.com/marine_electronics/assets/components/devices/TPA-1007/TPA-1007_manual_tech_2_ru.pdf",
+      "https://www.epicmilitaria.com/original-soviet-tanker-summer-helmet.html"
+    ],
+    "acquisitionProfile": "tank-crew-headwear"
+  },
+  {
+    "id": "sssh94-sfera-s",
+    "name": "SSSh-94 SFERA-S steel protective helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 3.4,
+    "price": 2600,
+    "rarity": 5,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.34,
+    "armorTier": 2,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 105,
+    "mobility": 0.1,
+    "subtype": "protection",
+    "description": "Steel SFERA-S helmet: segmented steel protective elements carried in a padded fabric assembly, with adjustable lacing and a chin cup. This is SSSh-94, not the lighter titanium STSh-81. Model dates to the mid-1990s; reported assembled weights vary roughly 3.2–3.5 kg. Pistol/fragment threat protection is represented by the existing abstract game tier, not a rifle-proof rating; the face remains uncovered.",
+    "availabilityNote": "Scarce specialist/MVD equipment in the 1999 campaign. References differ between 1994 design and 1995 production, and report differing measured weights. Game tier 2 is not a GOST certification.",
+    "image": "/art/item-sssh94-sfera-s.png",
+    "aliases": [
+      "SSSh-94",
+      "SSSh-94 Sfera-S",
+      "SFERA-S steel helmet",
+      "ССШ-94 СФЕРА-С"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://www.world-war-helmets.com/fiche/Casque-Russe-SSsh-94",
+      "https://nordicdefencereview.com/when-weight-equals-survival-inside-russias-heavy-assault-helmets/",
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://neva-target.ru/50262-shlem-zashchitnyy-sssh-94-sfera-s.html"
+    ],
+    "acquisitionProfile": "steel-specialist-headwear"
+  },
+  {
+    "id": "kiver-m",
+    "name": "FORT Kiver-M ballistic helmet · availability unverified",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.6,
+    "price": 2400,
+    "rarity": 6,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.2,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 95,
+    "mobility": 0.03,
+    "subtype": "protection",
+    "acquisitionProfile": "historical-unverified",
+    "description": "Specific FORT Kiver-M full-coverage composite law-enforcement helmet with deep ear/nape coverage, fabric cover and period visor mounting hardware. Shown without the optional face shield. A real security reference lists about 1.6 kg and Twaron construction; exact certified rating and campaign-period introduction could not be independently verified. Conservative game tier 1 is an explicit gameplay abstraction, not a certification or rifle-protection claim.",
+    "availabilityNote": "Catalog reference only: no verified campaign-period availability. Excluded from generated merchants, loot and starting kits. 1999 is catalog visibility only, not an invented introduction year.",
+    "image": "/art/item-kiver-m.png",
+    "aliases": [
+      "FORT Kiver-M",
+      "Kiver-M",
+      "ФОРТ Кивер-М"
+    ],
+    "lootEligible": false,
+    "startEligible": false,
+    "references": [
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://www.fort.ru/"
+    ]
+  },
+  {
+    "id": "pilotka-olive",
+    "name": "Olive cotton pilotka · Soviet surplus service cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.12,
+    "price": 65,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 70,
+    "subtype": "headwear",
+    "description": "Compact cotton-twill wedge side cap with folded side panels and a recessed crown crease. A plain used Soviet-surplus service cap with the detachable badge removed; not a helmet. Approximate garment weight and warmth are gameplay estimates. No ballistic protection.",
+    "availabilityNote": "Soviet surplus was retained and circulated after 1991. This item represents an unbadged older cotton cap, not a claim that every Russian unit wore this exact variant in 1999.",
+    "image": "/art/item-pilotka-olive.png",
+    "aliases": [
+      "Olive pilotka",
+      "Cotton pilotka",
+      "Soviet surplus service cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://servicebattalion.ca/museum-artifact/cap-wedge-military-russian-pilotka/",
+      "https://ar.culture.ru/en/subject/pilotka-5",
+      "https://www.russianwarrior.com/1994_uni_index_army.htm"
+    ]
+  },
+  {
+    "id": "cap-flora",
+    "name": "Russian Flora cotton field cap · 1998 pattern",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.16,
+    "price": 115,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "camouflage": 0.04,
+    "durability": 75,
+    "subtype": "headwear",
+    "description": "Original-pattern cotton field cap in horizontal organic Flora camouflage, with a short curved visor, side ventilation eyelets and fold-down ear/neck flap secured over the crown. Badge absent on this surplus example. Approximate garment burden and insulation only; no ballistic protection. Headwear camouflage is descriptive because the existing combat concealment calculation uses the clothing slot.",
+    "availabilityNote": "Flora pattern entered circulation around 1998; plausible mixed supply in 1999, without implying immediate universal issue. Excludes later digital EMR/VKPO patterns.",
+    "introductionYear": 1998,
+    "image": "/art/item-cap-flora.png",
+    "aliases": [
+      "Flora field cap",
+      "VSR-98 field cap",
+      "Russian Flora cotton field cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://www.russianwarrior.com/1998_Uniform_Eachday_summer.htm",
+      "https://www.armysurplus.sk/ciapka-polna-flora-vsr-98-rusko-original/"
+    ]
+  },
+  {
+    "id": "ushanka-military-grey",
+    "name": "Grey military ushanka · enlisted wool-pile surplus",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.35,
+    "price": 135,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 4,
+    "durability": 80,
+    "subtype": "headwear",
+    "description": "Structured enlisted winter ushanka: grey wool-cloth crown, woven wool-pile artificial fur, insulated lining and ear flaps held with cloth ties. This plain surplus example has its removable insignia removed. Different construction from the existing civilian ushanka; approximate garment weight and insulation are gameplay estimates. Warmth only, no ballistic protection.",
+    "availabilityNote": "Soviet GOST 1076-86 construction retained as late-Soviet/Russian surplus. No modern VKPO camouflage model is represented as Chechen-war issue.",
+    "image": "/art/item-ushanka-military-grey.png",
+    "aliases": [
+      "Grey military ushanka",
+      "GOST enlisted ushanka",
+      "Military winter ushanka"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://allgosts.ru/61/040/gost_1076-86",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/",
+      "https://ushanka.com/product/soviet-soldier-winter-hat/"
+    ]
+  },
+  {
+    "id": "beanie-charcoal",
+    "name": "Charcoal cuffed wool-blend beanie",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.13,
+    "price": 70,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 3,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Ordinary civilian heavy rib-knit wool-blend hat with a thick turned-up cuff and a shaped closed crown. Charcoal grey, unbranded and moderately worn. Plausible everyday late-1990s winter clothing; no named military-issue claim. Approximate garment weight and insulation only, with no ballistic protection.",
+    "availabilityNote": "Generic civilian garment reconstruction. The modern IWM shop photograph is a knit-construction reference, not evidence of this exact product's presence in Chechnya.",
+    "image": "/art/item-beanie-charcoal.png",
+    "aliases": [
+      "Charcoal beanie",
+      "Cuffed wool beanie"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast"
+    ]
+  },
+  {
+    "id": "beanie-surplus-olive",
+    "name": "Olive fine-knit surplus-style liner cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.08,
+    "price": 60,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 2,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Light unbranded wool-blend skull cap with fine stockinette knitting, a narrow ribbed lower edge and no folded cuff. A practical surplus-style garment distinct from the heavy civilian beanie. This is not a claimed official Russian model or a later VKPO fleece cap. Approximate garment burden and warmth only; no ballistic protection.",
+    "availabilityNote": "Generic period-compatible utility knitwear reconstruction, without an asserted issue date or unit affiliation. Reference supports knit construction rather than exact historical provenance.",
+    "image": "/art/item-beanie-surplus-olive.png",
+    "aliases": [
+      "Olive knit cap",
+      "Surplus-style liner cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/"
+    ]
+  }
+]

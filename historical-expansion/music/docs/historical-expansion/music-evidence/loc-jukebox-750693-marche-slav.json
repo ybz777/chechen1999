@@ -1,0 +1,138 @@
+{
+  "created": 1791867113,
+  "d1": "ia600902.us.archive.org",
+  "d2": "ia800902.us.archive.org",
+  "dir": "/18/items/loc-jukebox-750693-marche-slav",
+  "files": [
+    {
+      "name": "README.txt",
+      "source": "original",
+      "mtime": "1791842137",
+      "size": "736",
+      "md5": "59eb23fa9f6c92ecab0899b9f02e0d85",
+      "crc32": "2d5a1f68",
+      "sha1": "5a9d94b699fa251ce8bc36a9e2bb8b0d341cf46e",
+      "format": "Text",
+      "viruscheck": "1791842614"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1791842257",
+      "size": "12729",
+      "md5": "df6162ce8f830885e4c5fd05b2db77f1",
+      "crc32": "8b27b3b9",
+      "sha1": "a808dddfe742d2e8843278450c1c2be354294753",
+      "format": "Item Tile"
+    },
+    {
+      "name": "jukebox-750693_label.jpg",
+      "source": "original",
+      "mtime": "1791842132",
+      "size": "1688369",
+      "md5": "584753d3cf97d5ffd01da6b2d53a6575",
+      "crc32": "112cb5a1",
+      "sha1": "61dfb278f64709086a7e739594616e4b741a472b",
+      "format": "JPEG"
+    },
+    {
+      "name": "jukebox-750693_marche-slav.mp3",
+      "source": "original",
+      "mtime": "1791842107",
+      "size": "8251573",
+      "md5": "ba2ea5218b6b1ad181b5a19536d14e4d",
+      "crc32": "f6fda6bb",
+      "sha1": "4053f4e4e911958dcf7dd0235d1f9fbcf4bb4159",
+      "format": "VBR MP3",
+      "length": "257.83"
+    },
+    {
+      "name": "loc-jukebox-750693-marche-slav_archive.torrent",
+      "source": "metadata",
+      "btih": "adb5e991a04bfe69e92e581fba1aa6add5a7af7c",
+      "mtime": "1791842618",
+      "size": "2719",
+      "md5": "fa1e9650ee911776f2211b8cd1f8b120",
+      "crc32": "c443d38d",
+      "sha1": "a5edadfc85fff20f4ad53aca259aa46ac89e856c",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "loc-jukebox-750693-marche-slav_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "7ccd9bb9dbf654a4bb2e2d2d7a30a515",
+      "summation": "md5"
+    },
+    {
+      "name": "loc-jukebox-750693-marche-slav_meta.sqlite",
+      "source": "original",
+      "mtime": "1791842222",
+      "size": "40960",
+      "md5": "3796278c55efd312d9a86594d5ef8b63",
+      "crc32": "312f5f24",
+      "sha1": "cacc9e452a1017c00039b5dc4b624509f01e8def",
+      "format": "Metadata"
+    },
+    {
+      "name": "loc-jukebox-750693-marche-slav_meta.xml",
+      "source": "original",
+      "mtime": "1791842615",
+      "size": "2771",
+      "md5": "841a134534a72bbd5760efe71d9532bd",
+      "crc32": "c19f4dac",
+      "sha1": "98a538b25fd17f7fddf86f65b1c2f931d0e5643a",
+      "format": "Metadata"
+    }
+  ],
+  "files_count": 8,
+  "item_last_updated": 1791842618,
+  "item_size": 9999857,
+  "metadata": {
+    "identifier": "loc-jukebox-750693-marche-slav",
+    "collection": "opensource_audio",
+    "contributor": "Hessel Digital Library",
+    "creator": "tchaikovsky, peter ilich ; prince's band ; prince's grand concert band",
+    "credits": "Courtesy of Sony Music Entertainment or EMI Music; digitized by the Library of Congress Packard Campus.",
+    "date": "1912-12-02",
+    "description": "Marche slav — sound recording, 1912-12-02.\n\nABOUT\nSound recording digitized by the Library of Congress Packard Campus for\nAudio Visual Conservation and made available through the National\nJukebox. Discs in the Jukebox come from the recorded-sound collections\nof Sony Music Entertainment and UMG.\n\nPERFORMERS/PARTICIPANTS: tchaikovsky, peter ilich ; prince's band ; prince's grand concert band\nMATRIX/TAKE: 36500/1.\nGENRE/LANGUAGE: instrumental; columbia ; \n\nSOURCE (original)\nhttps://www.loc.gov/item/jukebox-750693/\n\nRIGHTS\nPublic domain. Sound recording first published 1912; under the Music\nModernization Act (17 U.S.C. sec. 1401) recordings first published in\n1912 entered the public domain 100 years after publication.\nInclusion in the National Jukebox courtesy of Sony Music Entertainment\nor EMI Music; digitized by the Library of Congress.\n\nPROVENANCE (this copy)\nMirrored from the Library of Congress National Jukebox (tile.loc.gov,\nfetched 2026-09-30). Bit-exact copy of the LOC-served MP3; no processing.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+    "external-identifier": "jukebox-750693",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "mediatype": "audio",
+    "possible-copyright-status": "Not in copyright. Pre-1972 sound recording first published 1912; protection expired under 17 U.S.C. sec. 1401.",
+    "publisher": "Library of Congress National Jukebox",
+    "rights": "Public domain. Sound recording first published 1912; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition).",
+    "subject": [
+      "instrumental",
+      "columbia",
+      "78rpm",
+      "disc recording",
+      "National Jukebox",
+      "Library of Congress",
+      "acoustic recording",
+      "digital preservation"
+    ],
+    "title": "Marche slav",
+    "uploader": "indexinglibrarian@gmail.com",
+    "publicdate": "2026-10-12 21:56:02",
+    "addeddate": "2026-10-12 21:56:02",
+    "curation": "[curator]validator@archive.org[/curator][date]20261012220334[/date][comment]checked for malware[/comment]"
+  },
+  "pending_tasks": true,
+  "server": "ia600902.us.archive.org",
+  "servers_unavailable": true,
+  "tasks": [
+    {
+      "task_id": 5702250743,
+      "cmd": "derive.php",
+      "priority": -6,
+      "wait_admin": 0,
+      "color": "green",
+      "status": "queued"
+    }
+  ],
+  "uniq": 1337027715,
+  "workable_servers": [
+    "ia600902.us.archive.org"
+  ]
+}

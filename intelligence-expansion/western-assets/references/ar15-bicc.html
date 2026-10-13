@@ -1,0 +1,2722 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AR 15 (M16/M4) - SALW Guide</title>
+        <link rel="icon" href="/assets/styles/favicon.png" type="image/png">
+        <link rel="stylesheet" href="/assets/lib/bootstrap-select/css/bootstrap-select.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/c3/c3.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet/leaflet.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/DataTables/media/css/jquery.dataTables.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet.markercluster/dist/MarkerCluster.Default.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/leaflet.markercluster/dist/MarkerCluster.css" media="all">
+        <link rel="stylesheet" href="/assets/lib/font-awesome/css/font-awesome.css">
+        
+        
+        <link rel="stylesheet" href="/assets/lib/bootstrap/css/bootswatch-flatly.css" media="all">
+        <link rel="stylesheet" href="/assets/styles/base.css"  media="all">
+        <link rel="stylesheet" href="/assets/styles/front.css"  media="all">
+        <link rel="stylesheet" href="/assets/styles/print.css"  media="print">
+        <link rel="stylesheet" href="/assets/styles/survey.css"  media="all">        
+        <script src="/assets/lib/require.js"></script>
+        <script src="/config/require.js"></script>
+    </head>
+
+    <body class="with-navbar ">
+        
+        <div class="navbar navbar-default navbar-fixed-top" role="navigation">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-admin">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="/en">SALW Guide</a>
+                </div>
+                
+                <div class="collapse navbar-collapse" id="navbar-collapse-admin">
+                
+                    <ul class="nav navbar-nav">
+                          <li class="menu-item active">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/weapon/categories">Weapons</a>
+                  </li>
+                  <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/country">Countries</a>
+                  </li>
+                  <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/ammunition/list">Ammunition</a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="dropdown-toggle" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="/en/methodology">Methodology <span class="caret"></span></a>
+                    <ul class="dropdown-menu has-children">
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/our-approach">Our approach</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/methods-and-definitions">Methods and definitions</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/tagging">Tagging system</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/methodology/contributors">Information and data sources</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="menu-item">
+                    <a class="dropdown-toggle" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="/en/further-infos">Further Information <span class="caret"></span></a>
+                    <ul class="dropdown-menu has-children">
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/other-db">Other databases</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/marking-methods">Marking methods</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/artisanal-weapons">Artisanal or crafted weapons</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/pdws">Personal defense weapons</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/transliteration">Transliteration guide</a>
+                      </li>
+                      <li class="menu-item">
+                        <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/further-infos/ammunition-proofing">Ammunition proofing</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="menu-item">
+                    <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about">About</a>
+                  </li>
+                
+                    </ul>
+                
+                    <ul class="nav navbar-nav navbar-right">
+                
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="" title="English" href="/en/weapon/view/27/ar-15-m16-m4">EN</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="" title="French" href="/fr/weapon/view/27/ar-15-m16-m4">FR</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="disabled" title="The Spanish version is currently under revision." >ES</a>                    
+                        </li>
+                        <li class="lang-switch" role="presentation">                    
+                            <a class="disabled" title="The German version is currently under revision." >DE</a>                    
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-toggle" href="#login" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span class="glyphicon glyphicon-log-in"></span>
+                                Login
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <div class="nav-login">
+                                    <form class="login-form" method="post" action="/user/login" name="login">
+                                        <div class="form-group">
+                                            <label for="username">Username</label>
+                                            <input type="text" class="form-control" id="username" name="username" value="" />
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="password">Password</label>
+                                            <input type="password" class="form-control" id="password" name="password" />
+                                        </div>
+                                        <div class="form-group">
+                                            <button type="submit" class="btn btn-block btn-default">Login</button>
+                                        </div>
+                                    </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                
+                </div>
+                
+            </div>
+        </div>
+
+        <main class="container main">
+            <div class="feedback-button noprint">
+                <a class="feedback-trigger" href="#feedback"></a>
+            </div>            
+            <div class="sub-header">
+    <div class="actions pull-right">
+        <div class="dropdown" style="display: inline-block">
+            <button class="btn btn-sm btn-primary btn-print dropdown-toggle" id="download-sheet"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                <span class="glyphicon glyphicon-download-alt"></span> Download factsheet
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="download-sheet">
+                <li><a href="/en/weapon/print/27/ar-15-m16-m4?ver=std">Including weapon photos</a></li>
+                <li><a href="/en/weapon/print/27/ar-15-m16-m4?ver=min">Without weapon photos</a></li>
+            </ul>
+        </div>
+        <a class="btn btn-sm btn-default" href="/en/weapon/categories" title="Back to weapons overview page">
+            <span class="glyphicon glyphicon-arrow-left"></span> SALW
+        </a>
+    </div>
+    <h1 class="title">
+        AR 15 (M16/M4)
+    </h1>
+</div>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <h3>
+            Silhouette
+            <small>(<a href="#images">Visual Identification</a>)</small>
+        </h3>
+        <div class="properties">
+            
+            <div class="thumbnail" style="max-width: 400px">
+                <a href="#images"><img src="/images/weapon/027/sil-01-300w.png" alt="AR 15 (M16/M4)"/></a>
+            </div>
+            <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+                
+                <div class="panel panel-default">
+                    <div class="panel-heading" role="tab" id="properties-heading">
+                      <h4 class="panel-title">
+                        <a role="button" data-toggle="collapse" data-parent-diabled="#accordion" href="#properties" aria-expanded="true" aria-controls="properties">
+                          Technical Specifications
+                        </a>
+                      </h4>
+                    </div>
+                    <div id="properties" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="properties-heading">
+                        <div class="panel-fluid">
+                            <table class="table table-striped">
+                                <tbody>
+                                    <tr>
+                                        <th class="prop-name">Category</th>
+                                        <td class="prop-value"><em>Assault Rifles</em></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="prop-name">Operating system</th>
+                                        <td class="prop-value">Gas operated, rotating bolt</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="prop-name">Cartridge</th>
+                                        <td class="prop-value">
+                                            <ul class="inline-list">
+                                                <li><a class="ammo" href="/en/ammunition/view/4">5.56 x 45mm / .223 Remington</a></li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th class="prop-name">Length</th>
+                                        <td class="prop-value">986 <span class="unit">mm</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="prop-name">Feeding</th>
+                                        <td class="prop-value">Box magazine</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>            
+                </div>
+        
+                <div class="panel panel-default">
+                    <div class="panel-heading" role="tab" id="description-heading">
+                      <h4 class="panel-title">
+                        <a role="button" data-toggle="collapse" data-parent-disabled="#accordion" href="#description" aria-expanded="true" aria-controls="description">
+                          Description
+                        </a>
+                      </h4>
+                    </div>
+                    <div id="description" class="panel-collapse collapse" role="tabpanel" aria-labelledby="description-heading">
+                        <div class="panel-body">
+                            <div class="description">
+                                <article>
+          <section>
+            <p>The heart of the Colt AR-15 is the direct gas system. This system uses no
+        conventional gas piston and rod to propel bolt group back after the shot is fired. Instead, the
+        hot powder gases are fed from the barrel and down to the stainless steel tube into the
+        receiver. Inside the receiver, the rear end of the gas tube enters into the "gas key", a small
+        attachment on the top of the bolt carrier. The hot gases, through the gas key, enter the hollow
+        cavity inside the bolt carrier, and expands there, acting against the bolt carrier and the collar
+        around the bolt body. The pressure of the gases causes the bolt carrier to move back against
+        initially stationary bolt. The M16 clone CQ/Terab has been observed in South Sudan used by
+        some rebel groups.The CQ is a variant of the AR-15 rifle manufactured by the Chinese arms company, NORINCO. The "Terab" rifle is a clone of the Norinco CQ manufactured by the MIC (Military Industry Corporation) of Sudan. The "Armada" rifle is a clone of the Norinco CQ manufactured by S.A.M. - Shooter's Arms Manufacturing, a.k.a. Shooter's Arms Guns &amp; Ammo Corporation, in the Philippines. The CQ/Terab has been observed in South Sudan used by some rebel groups in 2013.</p>
+          </section>
+        </article>
+                            </div>
+                        </div>
+                    </div>            
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+
+    <div class="col-md-8">
+        <h3>Global distribution map</h3>
+        <div class="map">
+            <div id="map" class="world-map" style="height: 450px"></div>
+            <div class="legend">
+                <div class="categories">
+                    <span class="item common">
+                        <span style="display: inline-block; width: 18px; height: 18px; border: 1px solid gray; background: #EBE3C1;"></span>
+                        <span class="info">Weapon prevalence</span>
+                    </span>
+                    <span class="item production collapse">
+                        <img alt="origin" src="/assets/styles/images/origin-18.png" />
+                        <span class="info">Country of origin</span>
+                    </span>
+                    <span class="item production collapse">
+                        <img alt="licensed" src="/assets/styles/images/producer-18.png" />
+                        <span class="info">Licensed production</span>
+                    </span>
+                    <span class="item production collapse">
+                        <img alt="unauthorized" src="/assets/styles/images/non-licensed-18.png" />
+                        <span class="info">Production without a license</span>
+                    </span>
+                </div>
+                <div class="categories">
+                    <div class="item production collapse">
+                        <div class="marker-cluster marker-cluster-small"><div><span>X</span></div></div>
+                        <span title="zoom in to disentangle">Scale dependend aggregation of production sites</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <br/>
+        <div title="based on data from our guide">
+            The <strong>AR 15 (M16/M4)</strong> is found in <strong>98</strong> 
+countries <a href="#statement" data-toggle="collapse" aria-expanded="false" aria-controls="statement">
+according to our data.</a>
+
+        </div>
+        <div id="statement" class="collapse" style="margin-top: .5em">
+<article>
+  <section>
+    <p>This map is a reflection of data on global distribution and production 
+provided primarily by the
+<abbr title="Bundeswehr Verification Center">BwVC</abbr>.
+It is not exhaustive. If you would like to add to or amend the data,
+please click <a href="#feedback" title="">here</a>.</p>
+  </section>
+</article>        </div
+    </div>
+
+</div>
+
+<hr/>
+
+<div class="row">
+    <div class="col-md-12">
+        <h3 id="global-spread">Global distribution list</h3>
+
+<article>
+  <section>
+    <p>The data on global distribution and production is provided primarily by the <abbr title="Bundeswehr Verification Center">BwVC</abbr>, but also from national and regional focal points on SALW control; data published by think tanks, <a href="/en/methodology/contributors" id="ref-CONSTRIBUTORS">international organizations and experts</a>; and/or data provided by individual researchers on SALW. It is not exhaustive. If you would like to add to or amend the data, please click <a href="#feedback" title="">here</a>.</p>
+  </section>
+</article>        <div class="distrib-legend">
+            <h4>
+                <a title="Click to open/close" href="#distrib-legend" data-toggle="collapse" aria-expanded="false">
+                    Symbol legend
+                </a>
+            </h4>
+            <div id="distrib-legend" class="collapse">
+                <div class="legend">
+                    <div class="row">
+                        <div class="col-md-4 col-sm-4 col-xs-4">
+                            <table class="table table-condensed table-striped tags">
+                                <tbody>
+                                    <tr>
+                                        <td><img class="indi" alt="Origin" src="/assets/styles/images/origin-22.png" /></td>
+                                        <td>Country of origin</td>
+                                    </tr>
+                                    <tr>
+                                        <td><img class="indi" alt="Production" src="/assets/styles/images/producer-22.png" /></td>
+                                        <td>Licensed production</td>
+                                    </tr>
+                                    <tr>
+                                        <td><img class="indi" alt="Non-Licensed Production" src="/assets/styles/images/non-licensed-22.png" /></td>
+                                        <td>Production without a licence</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="col-md-8 col-sm-8 col-xs-8">
+                            <table class="table table-condensed table-striped tags">
+                                <tbody>
+                                    <tr>
+                                        <td><span class="tag gov gov-fill">G</span></td>
+                                        <td><em>Government</em>: Sources indicate that this type of weapon is held by Governmental agencies.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="tag nongov nongov-fill">N</span></td>
+                                        <td><em>Non-Government</em>: Sources indicate that this type of weapon is held by non-Governmental
+                armed groups.
+                </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="tag unspec unspec-fill">U</span></td>
+                                        <td><em>Unspecified</em>: Sources indicate that this type of weapon is found in the country, but do not
+                specify whether it is held by Governmental agencies or non-Governmental armed groups.
+                </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12 col-xs-12">
+                            <p></p>
+                            <div class="note">
+                <article>
+                  <section>
+                    <p>It is entirely possible to have a combination of tags beside each country. For example, if country X is tagged with a G and a U, it means that at least one source of data identifies Governmental agencies as holders of weapon type Y, and at least one other source confirms the presence of the weapon in country X without specifying who holds it.</p>
+                  </section>
+                </article>            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+                
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-3 col-sm-6">
+        <div class="distro-compact">
+        <table class="table table-condensed table-bordered">
+            <tbody class="tags">
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/2?focus=27">Afghanistan</a>
+                            <span class="">(AFG)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/6?focus=27">Albania</a>
+                            <span class="">(ALB)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/14?focus=27">Antigua and Barbuda</a>
+                            <span class="">(ATG)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="producer licensed">
+                    <td class="col-main">
+                        <div class="head" title="Licensed production">
+                            <a href="/en/country/view/15?focus=27">Australia</a>
+                            <span class="">(AUS)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Licensed production" src="/assets/styles/images/producer-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written); secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written); secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/25?focus=27">Bahrain</a>
+                            <span class="">(BHR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/23?focus=27">Bangladesh</a>
+                            <span class="">(BGD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/34?focus=27">Barbados</a>
+                            <span class="">(BRB)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/30?focus=27">Belize</a>
+                            <span class="">(BLZ)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/32?focus=27">Bolivia</a>
+                            <span class="">(BOL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/27?focus=27">Bosnia and Herzegovina</a>
+                            <span class="">(BIH)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/33?focus=27">Brazil</a>
+                            <span class="">(BRA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/35?focus=27">Brunei</a>
+                            <span class="">(BRN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/120?focus=27">Cambodia</a>
+                            <span class="">(KHM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/46?focus=27">Cameroon</a>
+                            <span class="">(CMR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="producer licensed">
+                    <td class="col-main">
+                        <div class="head" title="Licensed production">
+                            <a href="/en/country/view/40?focus=27">Canada</a>
+                            <span class="">(CAN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Licensed production" src="/assets/styles/images/producer-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/39?focus=27">Central African Republic</a>
+                            <span class="">(CAF)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/217?focus=27">Chad</a>
+                            <span class="">(TCD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/43?focus=27">Chile</a>
+                            <span class="">(CHL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/50?focus=27">Colombia</a>
+                            <span class="">(COL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/53?focus=27">Costa Rica</a>
+                            <span class="">(CRI)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/45?focus=27">Côte d’Ivoire</a>
+                            <span class="">(CIV)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/100?focus=27">Croatia</a>
+                            <span class="">(HRV)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/59?focus=27">Czech Republic</a>
+                            <span class="">(CZE)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/47?focus=27">Democratic Republic of the Congo</a>
+                            <span class="">(COD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                            <div class="tag nongov nongov-fill" title="Non-Government: primary (written); secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/63?focus=27">Denmark</a>
+                            <span class="">(DNK)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="distro-compact">
+        <table class="table table-condensed table-bordered">
+            <tbody class="tags">
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/61?focus=27">Djibouti</a>
+                            <span class="">(DJI)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/64?focus=27">Dominican Republic</a>
+                            <span class="">(DOM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/66?focus=27">Ecuador</a>
+                            <span class="">(ECU)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/67?focus=27">Egypt</a>
+                            <span class="">(EGY)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/201?focus=27">El Salvador</a>
+                            <span class="">(SLV)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/74?focus=27">Fiji</a>
+                            <span class="">(FJI)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/145?focus=27">Former Yugoslav Republic of Macedonia</a>
+                            <span class="">(MKD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/79?focus=27">Gabon</a>
+                            <span class="">(GAB)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/81?focus=27">Georgia</a>
+                            <span class="">(GEO)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/83?focus=27">Ghana</a>
+                            <span class="">(GHA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/90?focus=27">Greece</a>
+                            <span class="">(GRC)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/91?focus=27">Grenada</a>
+                            <span class="">(GRD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/93?focus=27">Guatemala</a>
+                            <span class="">(GTM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/101?focus=27">Haiti</a>
+                            <span class="">(HTI)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/99?focus=27">Honduras</a>
+                            <span class="">(HND)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/102?focus=27">Hungary</a>
+                            <span class="">(HUN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/105?focus=27">India</a>
+                            <span class="">(IND)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/103?focus=27">Indonesia</a>
+                            <span class="">(IDN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/109?focus=27">Iraq</a>
+                            <span class="">(IRQ)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                            <div class="tag nongov nongov-fill" title="Non-Government: primary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/111?focus=27">Israel</a>
+                            <span class="">(ISR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/112?focus=27">Italy</a>
+                            <span class="">(ITA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/113?focus=27">Jamaica</a>
+                            <span class="">(JAM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/116?focus=27">Japan</a>
+                            <span class="">(JPN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/115?focus=27">Jordan</a>
+                            <span class="">(JOR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/118?focus=27">Kenya</a>
+                            <span class="">(KEN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="distro-compact">
+        <table class="table table-condensed table-bordered">
+            <tbody class="tags">
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/124?focus=27">Kuwait</a>
+                            <span class="">(KWT)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/126?focus=27">Lebanon</a>
+                            <span class="">(LBN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/132?focus=27">Lesotho</a>
+                            <span class="">(LSO)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/127?focus=27">Liberia</a>
+                            <span class="">(LBR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/128?focus=27">Libya</a>
+                            <span class="">(LBY)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/158?focus=27">Malaysia</a>
+                            <span class="">(MYS)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/142?focus=27">Maldives</a>
+                            <span class="">(MDV)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/143?focus=27">Mexico</a>
+                            <span class="">(MEX)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/150?focus=27">Mongolia</a>
+                            <span class="">(MNG)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/138?focus=27">Morocco</a>
+                            <span class="">(MAR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/148?focus=27">Myanmar/Burma</a>
+                            <span class="">(MMR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/169?focus=27">Nepal</a>
+                            <span class="">(NPL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                            <div class="tag nongov nongov-fill" title="Non-Government: secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/167?focus=27">Netherlands</a>
+                            <span class="">(NLD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/171?focus=27">New Zealand</a>
+                            <span class="">(NZL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/165?focus=27">Nicaragua</a>
+                            <span class="">(NIC)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/164?focus=27">Nigeria</a>
+                            <span class="">(NGA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/172?focus=27">Oman</a>
+                            <span class="">(OMN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/173?focus=27">Pakistan</a>
+                            <span class="">(PAK)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/174?focus=27">Panama</a>
+                            <span class="">(PAN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/176?focus=27">Peru</a>
+                            <span class="">(PER)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="producer licensed">
+                    <td class="col-main">
+                        <div class="head" title="Licensed production">
+                            <a href="/en/country/view/177?focus=27">Philippines</a>
+                            <span class="">(PHL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Licensed production" src="/assets/styles/images/producer-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written); secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written); secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/180?focus=27">Poland</a>
+                            <span class="">(POL)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/183?focus=27">Portugal</a>
+                            <span class="">(PRT)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/187?focus=27">Qatar</a>
+                            <span class="">(QAT)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+        <div class="distro-compact">
+        <table class="table table-condensed table-bordered">
+            <tbody class="tags">
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/189?focus=27">Romania</a>
+                            <span class="">(ROU)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/238?focus=27">Saint Vincent and the Grenadines</a>
+                            <span class="">(VCT)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/205?focus=27">Serbia</a>
+                            <span class="">(SRB)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="producer licensed">
+                    <td class="col-main">
+                        <div class="head" title="Licensed production">
+                            <a href="/en/country/view/195?focus=27">Singapore</a>
+                            <span class="">(SGP)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Licensed production" src="/assets/styles/images/producer-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/203?focus=27">Somalia</a>
+                            <span class="">(SOM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/247?focus=27">South Africa</a>
+                            <span class="">(ZAF)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="producer licensed">
+                    <td class="col-main">
+                        <div class="head" title="Licensed production">
+                            <a href="/en/country/view/123?focus=27">South Korea</a>
+                            <span class="">(KOR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Licensed production" src="/assets/styles/images/producer-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/206?focus=27">South Sudan</a>
+                            <span class="">(SSD)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag nongov nongov-fill" title="Non-Government: primary (written, visual); secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/131?focus=27">Sri Lanka</a>
+                            <span class="">(LKA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/193?focus=27">Sudan</a>
+                            <span class="">(SDN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written, visual)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written, visual)">G</div>
+                            <div class="tag nongov nongov-fill" title="Non-Government: secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/208?focus=27">Suriname</a>
+                            <span class="">(SUR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/215?focus=27">Syria</a>
+                            <span class="">(SYR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag nongov nongov-fill" title="Non-Government: primary (written, visual); secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/229?focus=27">Taiwan</a>
+                            <span class="">(TWN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/219?focus=27">Thailand</a>
+                            <span class="">(THA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/224?focus=27">Tonga</a>
+                            <span class="">(TON)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/225?focus=27">Trinidad and Tobago</a>
+                            <span class="">(TTO)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="primary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: primary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/226?focus=27">Tunisia</a>
+                            <span class="">(TUN)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/227?focus=27">Turkey</a>
+                            <span class="">(TUR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/8?focus=27">United Arab Emirates</a>
+                            <span class="">(ARE)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/80?focus=27">United Kingdom</a>
+                            <span class="">(GBR)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="origin">
+                    <td class="col-main">
+                        <div class="head" title="Country of origin">
+                            <a href="/en/country/view/235?focus=27">United States</a>
+                            <span class="">(USA)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                            <img class="indi" alt="O" title="Country of origin" src="/assets/styles/images/origin-18.png" />
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                            <div class="tag nongov nongov-fill" title="Non-Government: secondary (written)">N</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/234?focus=27">Uruguay</a>
+                            <span class="">(URY)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written); secondary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/242?focus=27">Vietnam</a>
+                            <span class="">(VNM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <div class="tag unspec unspec-fill" title="Unspecified: primary (written)">U</div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="licensed">
+                    <td class="col-main">
+                        <div class="head" title="">
+                            <a href="/en/country/view/246?focus=27">Yemen</a>
+                            <span class="">(YEM)</span>
+                        </div>
+                    </td>
+                    <td class="col-prod">
+                    </td>
+                    <td class="col-tags">
+                        <div class="console">
+                            <!-- <a class="tag gov gov-fill x-hints" title="Government" data-content="secondary (written)" data-toggle="popover" data-trigger="focus" role="button" tabindex="0">G</a> -->
+                            <div class="tag gov gov-fill" title="Government: secondary (written)">G</div>
+                        </div>
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+        </div>
+    </div>
+</div>
+
+
+<hr/>
+
+
+<h2 id="images">Visual Identification <small>(<a href="#top">Silhouette</a>)</small></h2>
+
+<ul class="list-inline image-legend">
+    <li class="noprint">
+        <div class="frame active"></div> Selected
+    </li>
+    <li>
+        <div class="frame traits"></div> Characteristics
+    </li>
+    <li>
+        <div class="frame markings"></div> Markings
+    </li>
+</ul>
+
+<div class="images">
+    <div class="row">        
+        <div class="col-md-6 thumbs">
+            <div class="col-head">
+                <h3>
+                    <em class="name">AR 15 (M16/M4)</em>
+                    <small class="text-muted" title="Number of images">(8)</small>
+                </h3>                
+            </div>
+            <button class="btn btn-scroll scroll-up">
+                <span class="glyphicon glyphicon-chevron-up"></span>
+                <span class="sr-only">Up</span>
+            </button>
+            <!-- +++++++++++ -->
+            <div class="thumbs-frame">
+                <div class="thumbs-panel" data-offset="0">
+                    <div class="row">
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail active" id="fig-0">
+                                <a href="/images/weapon/027/lv-01-600w.png" data-offset="0">
+                                    <img src="/images/weapon/027/lv-01-300w.png" alt="027/lv-01-300w.png" title="Type: M 4" />
+                                </a>
+                            </figure>
+                        </div>
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-1">
+                                <a href="/images/weapon/027/rv-01-600w.png" data-offset="1">
+                                    <img src="/images/weapon/027/rv-01-300w.png" alt="027/rv-01-300w.png" title="AR 15 (M16/M4)" />
+                                </a>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-2">
+                                <a href="/images/weapon/027/rv-02-600w.png" data-offset="2">
+                                    <img src="/images/weapon/027/rv-02-300w.png" alt="027/rv-02-300w.png" title="Type: M 16A2" />
+                                </a>
+                            </figure>
+                        </div>
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-3">
+                                <a href="/images/weapon/027/rv-03-600w.png" data-offset="3">
+                                    <img src="/images/weapon/027/rv-03-300w.png" alt="027/rv-03-300w.png" title="Type: M 4 A1" />
+                                </a>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-4">
+                                <a href="/images/weapon/027/rv-04-600w.png" data-offset="4">
+                                    <img src="/images/weapon/027/rv-04-300w.png" alt="027/rv-04-300w.png" title="Type: NORINCO CQ (CHN)" />
+                                </a>
+                            </figure>
+                        </div>
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-5">
+                                <a href="/images/weapon/027/md-01-600w.png" data-offset="5">
+                                    <img src="/images/weapon/027/md-01-300w.png" alt="027/md-01-300w.png" title="AR 15 (M16/M4)" />
+                                </a>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-6">
+                                <a href="/images/weapon/027/md-02-600w.png" data-offset="6">
+                                    <img src="/images/weapon/027/md-02-300w.png" alt="027/md-02-300w.png" title="AR 15 (M16/M4)" />
+                                </a>
+                            </figure>
+                        </div>
+                        <div class="col-xs-12 col-md-6">
+                            <figure class="thumbnail " id="fig-7">
+                                <a href="/images/weapon/027/mrv-01-600w.png" data-offset="7">
+                                    <img src="/images/weapon/027/mrv-01-300w.png" alt="027/mrv-01-300w.png" title="M 16A1, M 16A2, M 4, M 16A4 (from top to bottom)" />
+                                </a>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- +++++++++++ -->
+            <button class="btn btn-scroll scroll-down">
+                <span class="glyphicon glyphicon-chevron-down"></span>
+                <span class="sr-only">Up</span>
+            </button>
+        </div>
+        <!-- || -->
+        <div class="col-md-6 focus">
+            <div class="col-head"></div>
+            <div class="focus-title"></div>
+            <div id="image-focus" class="carousel slide image-focus" data-ride="carousel" data-interval="false">
+                <div class="carousel-inner" role="listbox">
+                    <div class="item active" data-offset="0">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/lv-01-600w.png" alt="027/lv-01-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">1/8</h3>
+                                    </div>
+                                    <div class="title"><h4>Type: M 4</h4></div>
+                                    <div class="caption">left view</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="1">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/rv-01-600w.png" alt="027/rv-01-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">2/8</h3>
+                                    </div>
+                                    <div class="title"><h4>AR 15 (M16/M4)</h4></div>
+                                    <div class="caption">right view</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="2">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/rv-02-600w.png" alt="027/rv-02-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">3/8</h3>
+                                    </div>
+                                    <div class="title"><h4>Type: M 16A2</h4></div>
+                                    <div class="caption">right view</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="3">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/rv-03-600w.png" alt="027/rv-03-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">4/8</h3>
+                                    </div>
+                                    <div class="title"><h4>Type: M 4 A1</h4></div>
+                                    <div class="caption">right view</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="4">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/rv-04-600w.png" alt="027/rv-04-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">5/8</h3>
+                                    </div>
+                                    <div class="title"><h4>Type: NORINCO CQ (CHN)</h4></div>
+                                    <div class="caption">right view. The TERAB rifle is a clone of the Norinco CQ manufactured by the MIC  (Military Industry Corporation) of Sudan.  The ARMADA rifle is a clone of the Norinco CQ manufactured by S.A.M. –  Shooter's Arms Manufacturing, a.k.a. Shooter's Arms Guns &amp; Ammo Corporation, in the Philippines.</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="5">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/md-01-600w.png" alt="027/md-01-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">6/8</h3>
+                                    </div>
+                                    <div class="title"><h4>AR 15 (M16/M4)</h4></div>
+                                    <div class="caption">marking details</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="6">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/md-02-600w.png" alt="027/md-02-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">7/8</h3>
+                                    </div>
+                                    <div class="title"><h4>AR 15 (M16/M4)</h4></div>
+                                    <div class="caption">marking details</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item " data-offset="7">
+                        <div class="block">
+                            <div class="cell">
+                                <div class="image-stack">
+                                    <img class="base" src="/images/weapon/027/mrv-01-600w.png" alt="027/mrv-01-600w.png"  />
+                                    <span class="attribution">&copy; BwVC</span>
+                                </div>
+                                <div class="hidden">
+                                    <div class="position">
+                                        <h3 class="text-right">8/8</h3>
+                                    </div>
+                                    <div class="title"><h4>M 16A1, M 16A2, M 4, M 16A4 (from top to bottom)</h4></div>
+                                    <div class="caption">comparison between different models</div>                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                <a class="left carousel-control" href="#image-focus" role="button" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="#image-focus" role="button" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>                
+            </div>
+            <div class="focus-caption"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    require(["jquery"], function ($) {
+        
+        var slider_scroll = function (item) {
+            var view = $('.thumbs-frame');
+            $('.thumbs-frame').animate({
+                scrollTop: item.offset().top - view.offset().top + view.scrollTop()
+            });            
+        };
+        
+        var update_meta = function (item) {
+            var focus = $('.focus');
+            var head  = $('.col-head', focus);
+            var title = $('.focus-title', focus);
+            var caption = $('.focus-caption', focus);
+            head.empty().append($('.position', item).clone());
+            title.empty().append($('.title', item).clone());
+            caption.empty().append($('.caption', item).clone());
+        };
+        
+        var slider_select = function (index, notify) {            
+            var list = $('.thumbs-panel');
+            var item = $("#fig-" + index);
+            var prev = $("#fig-" + list.attr('data-offset'));
+            var thumbs = $('.thumbnail', list);
+            if (index < 0 || index >= thumbs.length) {
+                return null;
+            }
+            prev.removeClass("active");
+            item.addClass("active");
+            list.attr('data-offset', index);
+            slider_scroll(item);
+            if (notify) {
+                item.trigger({type: 'selected.thumbs', offset: parseInt(index)});
+            }
+        };
+                
+        var slider_offset = function () {
+            var list = $('.thumbs-panel');
+            return parseInt(list.attr('data-offset'));
+        };
+
+        // [INIT]
+        $(document).ready(function () {
+            slider_select(0);
+            update_meta($('.carousel .item:first'));
+        });
+
+        $(".images .thumbnail").on("selected.thumbs", function (ev) {
+            $('.carousel').carousel(ev.offset);
+        });
+        
+        $(".images .carousel").on("slide.bs.carousel", function (ev) {
+            var offset = $(ev.relatedTarget).attr('data-offset');
+            slider_select(offset, false);
+        });
+        
+        $(".images .carousel").on("slid.bs.carousel", function (ev) {
+            update_meta($(ev.relatedTarget));
+        });
+
+        $(".thumbs-panel a").on("click", function (ev) {
+            ev.preventDefault();
+            slider_select($(this).attr('data-offset'), true);
+        });
+        
+        $('.scroll-up').on("click", function () {
+            var offset = slider_offset();
+            slider_select(offset - 1, true);            
+        });
+
+        $('.scroll-down').on("click", function () {
+            var offset = slider_offset();
+            slider_select(offset + 1, true);
+        });
+        
+    });
+</script>
+
+<hr/>
+
+
+<script type="text/javascript">
+
+    require(["map/factory", "jquery", "leaflet", "leaflet.markercluster", "leaflet.hash"], function (factory, $, L) {
+        
+        var map = factory("map");
+        // new L.hash(map);
+
+        // Add the base layer
+        L.tileLayer("//salw-guide.bicc.de/geodata/tiles/world/{z}/{x}/{y}.png", {
+            attribution: 'Mapdata &copy; by <a href="https://www.bicc.de" target="_blank">BICC</a>',            
+            noWrap: true
+        }).addTo(map);
+
+        // Add the distribution layer
+        L.tileLayer.wms("//salw-guide.bicc.de/geodata/wms", {
+            layers: "distribution",
+            format: "image/png",
+            weapon: "27",
+            transparent: true,
+            noWrap: true
+        }).addTo(map);
+
+        // Add the labels
+        var labels = L.tileLayer("//salw-guide.bicc.de/geodata/tiles/labels-en/{z}/{x}/{y}.png", {
+            noWrap: true
+        }).addTo(map);                
+
+        $.get("/map/data/controls", null, function (data) {
+            var invisible = {opacity: 0, fillOpacity: 0};
+            var highlight = {fillOpacity: .5, fillColor: "#18BC9C"};
+            
+            // Callback
+            var update_features = function (props, popup) {
+                var params = { weapon: "27", country: props.country_id, partial: 1};
+                var url = "/weapon/en/in-country";
+                var spinner = '<i class="fa fa-spinner fa-spin fa-3x fa-fw">';
+                var loading = '</i><span class="sr-only">Loading...</span>';
+                popup.setContent(spinner + loading).update();
+                $.get(url, params, function (content) {
+                    popup.setContent(content).update();
+                });
+            };
+            
+            L.geoJson(data, {
+                style: invisible,
+                onEachFeature: function (feature, layer) {
+                    var props = feature.properties;
+                    var popup = L.popup().setContent(props.admin);
+                    layer.bindPopup(popup);
+                    layer.on('click', function (ev) {
+                        var t = ev.target;
+                        // map.fitBounds(t.getBounds());
+                        update_features(t.feature.properties, popup);
+                    });                    
+                }
+            }).addTo(map);            
+        });
+
+        var production_icon = L.icon({
+            iconUrl: "/assets/styles/images/producer-22.png",
+            iconRetinaUrl: "/assets/styles/images/producer-26.png",
+            iconSize: [26, 26],
+            iconAnchor: [0, 26],
+            popupAnchor: [0, 0],
+            shadowUrl: "/assets/styles/images/production-shadow-26.png",
+            shadowSize: [32, 27],
+            shadowAnchor: [0, 27]
+        });
+        var origin_icon = L.icon({
+            iconUrl: "/assets/styles/images/origin-22.png",
+            iconRetinaUrl: "/assets/styles/images/origin-26.png",
+            iconSize: [26, 26],
+            iconAnchor: [0, 26],
+            popupAnchor: [0, 0],
+            shadowUrl: "/assets/styles/images/production-shadow-26.png",
+            shadowSize: [32, 27],
+            shadowAnchor: [0, 27]
+        });
+        var nonlicensed_icon = L.icon({
+            iconUrl: "/assets/styles/images/non-licensed-22.png",
+            iconRetinaUrl: "/assets/styles/images/non-licensed-26.png",
+            iconSize: [26, 26],
+            iconAnchor: [0, 26],
+            popupAnchor: [0, 0],
+            shadowUrl: "/assets/styles/images/production-shadow-26.png",
+            shadowSize: [32, 27],
+            shadowAnchor: [0, 27]
+        });
+
+        var cluster = L.markerClusterGroup({
+            maxClusterRadius: 40
+        });
+        cluster.id = "production";
+        $.get("/map/data/production?weapon=27", null, function (data) {
+            var geojson = L.geoJson(data, {
+                pointToLayer: function (feature, coord) {
+                    var props = feature.properties;
+                    var options = {};
+                    if (props.c_origin) {
+                        options.icon = origin_icon;
+                    } else if (props.c_producer && !props.c_licensed) {
+                        options.icon = nonlicensed_icon;
+                    } else if (props.c_producer) {
+                        options.icon = production_icon;
+                    }
+                    var marker = L.marker(coord, options);
+                    cluster.addLayer(marker);
+                    return marker;
+                },
+                filter: function (feature, layer) {
+                    var props = feature.properties;
+                    return props && (props.c_origin || props.c_producer);
+                }
+            });
+            cluster.addLayer(geojson);
+        });
+        // map.addLayer(cluster);
+
+        L.control.layers({}, {
+            "Country names": labels,
+            "Weapon production": cluster
+        }).addTo(map);
+
+
+        map.on('overlayadd', function (ev) {
+            var layer = ev.layer;
+            if (layer.id === 'production') {
+                $('.map .legend .production').collapse('show');
+            }
+        });
+        map.on('overlayremove', function (ev) {
+            var layer = ev.layer;
+            if (layer.id === 'production') {
+                $('.map .legend .production').collapse('hide');
+            }            
+        });
+    
+        return map;
+    });
+
+</script>
+
+
+<script type="text/javascript">
+    
+    require(["jquery", "bootstrap"], function ($) {
+        $('a.x-hints').popover({
+            placement: "auto",
+            html: false
+        });
+    });
+    
+</script>
+
+        </main>
+        
+        <footer class="container-fluid">
+            <div class="row">
+                <div class="col-md-12">
+                    <p>
+                        <strong>SALW Guide</strong> is developed and implemented by the
+            Bonn International Centre for Conflict Studies (BICC)
+             <br/>
+            © 2013-2026        </p>
+                    <ul class="footer-menu">
+                          <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about">About</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/about#Contact">Contact</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/privacy-policy">Privacy Policy</a>
+              </li>
+              <li class="menu-item">
+                <a role="button" aria-haspopup="true" aria-expanded="false" href="/en/imprint">Imprint</a>
+              </li>
+            
+                    </ul>
+                </div>
+            </div>
+                        
+        </footer>
+
+        <div id="feedback" class="modal fade noprint feedback-dialog" aria-hidden="false" role="dialog">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <form class="form-horizontal" id="feedback-form" action="/assets/lib/feedback/feedback.php?action=sendemail#feedback_response" method="get">
+                        
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+                            <h4 class="modal-title">Feedback</h4>
+                        </div>
+                        <div class="modal-body">
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_type">Subject</label> 
+                                <div class="col-md-10">
+                                    <select id="feedback_type" class="feedback_select form-control" name="type">
+                                        <option value="0">--- Please select ---</option>
+                                        <option value="1">General enquirie</option>
+                                        <option value="2">Technical problem</option>
+                                        <option value="3">Suggestions and critique</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_name">Name</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_name" class="feedback_text form-control" name="name" type="text">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_email" title="Email address">Emai</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_email" class="feedback_text form-control" name="email" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label" for="feedback_affiliation">Affiliation</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_affiliation" class="feedback_text form-control" name="affiliation" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label" for="feedback_affiliation">Country</label>
+                                <div class="col-md-10">
+                                    <input id="feedback_country" class="feedback_text form-control" name="country" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-2 control-label required" for="feedback_message">Message</label>
+                                <div class="col-md-10">                            
+                                    <textarea id="feedback_message" class="feedback_textarea form-control" rows="3" name="message"></textarea>
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <label class="col-md-12 required">Please enter the characters shown in the image below</label>
+                                <div class="col-md-12">
+                                    <input id="feedback_captcha" class="feedback_text form-control" name="captcha" type="text">
+                                </div>
+                            </div>
+        
+                            <div class="form-group">
+                                <div class="col-md-6">
+                                    <img id="captcha" src="/assets/lib/feedback/securimage/securimage_show.php">
+                                </div>
+                                <div class="col-md-6">
+                                    <a class="reload btn btn-xs btn-default" href="#">
+                                        <span class="glyphicon glyphicon-refresh" aria-hidden="true"></span> Reload image
+                                    </a>
+                                </div>
+                            </div>
+        
+                            <div id="feedback-response" class="alert alert-success">x</div>
+                            <div id="feedback-error" class="alert alert-danger">x</div>
+                        </div>
+        
+                        <div class="modal-footer">
+                            <button class="btn btn-danger" type="button" data-dismiss="modal">Cancel</button>
+                            <input class="btn btn-primary" value="Submit feedback" type="submit">
+                        </div>                    
+                    </form>
+                </div>        
+            </div>
+        </div>
+        
+
+        <script type="text/javascript">
+            require(["jquery", "bootstrap", "holder", "app/mail", "feedback"], function ($) {
+                $('a[href="#feedback"]').on('click', function (ev) {
+                    ev.preventDefault();
+                    $('#feedback').modal('toggle');
+                });                
+            });
+        </script>
+        
+        <!-- Piwik -->
+        <script type="text/javascript">
+          var _paq = _paq || [];
+          _paq.push(["setDomains", ["*.salw-guide.bicc.de"]]);
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+            var u="//piwik.bicc.de/";
+            _paq.push(['setTrackerUrl', u+'piwik.php']);
+            _paq.push(['setSiteId', 2]);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+          })();
+        </script>
+        <noscript><p><img src="//piwik.bicc.de/piwik.php?idsite=2" style="border:0;" alt="" /></p></noscript>
+        <!-- End Piwik Code -->
+        
+
+    </body>
+</html>

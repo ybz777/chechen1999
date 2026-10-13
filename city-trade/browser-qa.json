@@ -1,0 +1,76 @@
+{
+  "productionUrl": "http://127.0.0.1:3002/",
+  "productionWarningsAndErrors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "method": "Supported UI save import, actual UI actions and read-only rendered DOM checks; no hidden-state injection",
+  "checks": {
+    "purchaseTwo": {
+      "playerCash": 344,
+      "traderCash": 1856,
+      "stock": 4
+    },
+    "failedStockRequest": {
+      "qty": 30,
+      "playerCash": 344,
+      "traderCash": 1856
+    },
+    "saleAndBarter": {
+      "playerCash": 368,
+      "traderCash": 1832
+    },
+    "productionDoubleClick": {
+      "quantityPurchased": 1,
+      "playerCash": 372,
+      "traderCash": 1828
+    },
+    "apartment": {
+      "unusedMinutes": 85,
+      "decisionMinutes": 30,
+      "cancelledSearchMinutes": 35
+    },
+    "naturalFarmTrader": {
+      "arrivalAfterMinutes": 40,
+      "unusedMinutes": 80,
+      "acceptedAndDeclined": true
+    },
+    "emptySearch": {
+      "minutes": 120,
+      "truthfulFeedback": true,
+      "actualLocalSellerAction": true
+    },
+    "ambush": {
+      "firstTargetAfterMinutes": 60,
+      "firstUnusedMinutes": 120,
+      "restoredPatrolUnusedMinutes": 51,
+      "ordinaryPopups": 0,
+      "roamingPopups": 0
+    },
+    "cashDemand": {
+      "targetFunds": 120,
+      "transferred": 72,
+      "playerCash": 472,
+      "secondLootAvailable": false
+    },
+    "cargo": {
+      "ammo545": 240,
+      "ammo762r": 60,
+      "magazines": 6,
+      "sharedWeightAfterCollection": 8.96
+    },
+    "mobile": {
+      "tradePaneWidthsMatchScrollWidths": true,
+      "eventWidthMatchesScrollWidth": true,
+      "imagesLoadedAndContained": true
+    }
+  },
+  "limitations": "Fixture-based targeted checks; naturally generated Farm Store action; complete branch, capacity and outcome behavior covered by regression tests."
+}

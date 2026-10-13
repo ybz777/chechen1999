@@ -1,0 +1,23 @@
+{
+  "existingRadio": {
+    "id": "radio",
+    "action": "Retain the existing Portable receiver and image; use receive-only scan metadata.",
+    "communicationType": "receiver",
+    "communicationCapabilities": [
+      "scan"
+    ],
+    "limits": "Unspecified band. Do not treat as GSM phone, transceiver or universal military scanner."
+  },
+  "schema": {
+    "communicationType": "'phone'|'radio'|'receiver'",
+    "communicationCapabilities": "string[]",
+    "communicationNetwork": "string"
+  },
+  "equipment": "Existing utility slot for all three devices. No battery, charging, repair or extra durability simulation.",
+  "merchantRecommendations": "Phones: selected city general/electronics/specialist stock. GP300: professional equipment, selected surplus and specialist stock. Keep quantity one, weighted rarity, no guaranteed staples and no inclusion at every merchant.",
+  "lootRecommendations": "Low-probability contextual communications or repair-premises finds; no universal soldier radios or phones.",
+  "capabilityLimits": "GSM phones need functioning local infrastructure. GP300 monitors programmed compatible analog VHF transmissions; military-category results must be compatible local traffic or relayed reports, never decrypted or arbitrary-band interception.",
+  "dates": "Pre-1999 existence verified. All game-gated to 1999. GP300 1991 is verified existence by type acceptance, not precise launch date.",
+  "prices": "700/1100/900 rubles and rarities 2/3/3 are game balance choices.",
+  "images": "Copy final public/art files only, preserve contain and aspect ratio. Do not package research-only references/ photographs."
+}

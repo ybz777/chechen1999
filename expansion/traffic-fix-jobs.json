@@ -1,0 +1,20 @@
+[
+  {
+    "id": "traffic-family-car",
+    "category": "traffic",
+    "path": "/art/traffic-family-car-v2.png",
+    "prompt": "Original detailed survival game encounter illustration, fictional reconstruction NOT archival photography. A civilian family of four in ordinary wool coats beside a white late-1980s Lada 2105 sedan with bedding tied securely on the roof, household travel scene. No soldiers, camouflage uniforms, guards or weapons anywhere. Entire car including wheels and bumpers visible. North Caucasus outskirts in November1999, subdued realistic painterly detail, overcast olive and charcoal palette, periodarchitecture, no labels, readabletext, watermarkor insignia. Faithfulcomplete silhouettes, unobstructed three-quarter view."
+  },
+  {
+    "id": "traffic-civilian-group",
+    "category": "traffic",
+    "path": "/art/traffic-civilian-group-v2.png",
+    "prompt": "Original detailed survival game encounter illustration, fictional reconstruction NOT archival photography. Three ordinary adult civilian neighbors in wool winter coats walking together with grocery bags on a village road. No camouflage uniforms, soldiers, military vehicles, weapons or armed background figures anywhere. Entire people visible. North Caucasus outskirts in November1999, subdued realistic painterly detail, overcast olive and charcoal palette, periodarchitecture, no labels, readabletext, watermarkor insignia. Faithfulcomplete silhouettes, unobstructed three-quarter view."
+  },
+  {
+    "id": "traffic-2s7",
+    "category": "traffic",
+    "path": "/art/traffic-2s7-v2.png",
+    "prompt": "Original detailed survival game encounter illustration, fictional reconstruction NOT archival photography. A complete original 2S7 Pion open tracked artillery vehicle parked in transit, long 203 mm gun stowed forward, entire barrel including muzzle tip, entire long tracked chassis, rear spade and all extremities visible within a very wide composition. Leave at least 15 percent empty margin beyond the muzzle and rear vehicle. No firing or injuries; no enclosed howitzer turret. North Caucasus outskirts in November1999, subdued realistic painterly detail, overcast olive and charcoal palette, periodarchitecture, no labels, readabletext, watermarkor insignia. Faithfulcomplete silhouettes, unobstructed three-quarter view."
+  }
+]

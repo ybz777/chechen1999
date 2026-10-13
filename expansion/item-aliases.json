@@ -1,0 +1,108 @@
+{
+  "pm": [
+    "Makarov pistol",
+    "Makarov PM",
+    "PM"
+  ],
+  "aps": [
+    "Stechkin APS"
+  ],
+  "flora": [
+    "Flora camouflage uniform"
+  ],
+  "ssh68": [
+    "SSh-68",
+    "SSh 68"
+  ],
+  "rpg7": [
+    "RPG-7"
+  ],
+  "akm": [
+    "AKM"
+  ],
+  "akms": [
+    "AKMS"
+  ],
+  "ak74": [
+    "AK-74"
+  ],
+  "ak74m": [
+    "AK-74M"
+  ],
+  "aks74u": [
+    "AKS-74U"
+  ],
+  "svd": [
+    "Dragunov SVD"
+  ],
+  "rpk74": [
+    "RPK-74"
+  ],
+  "pkm": [
+    "PKM"
+  ],
+  "rgd5": [
+    "RGD-5"
+  ],
+  "gp25": [
+    "GP-25"
+  ],
+  "pg7": [
+    "PG-7"
+  ],
+  "mp443": [
+    "MP-443",
+    "Grach",
+    "PYa"
+  ],
+  "gsh18": [
+    "GSh-18"
+  ],
+  "bizon": [
+    "PP-19",
+    "PP-19 Bizon",
+    "Bizon-2"
+  ],
+  "dshk": [
+    "DSHK",
+    "DShK",
+    "DShK heavy machine gun"
+  ],
+  "sani": [
+    "2S12",
+    "2S12 Sani"
+  ],
+  "fagot": [
+    "9K111",
+    "9K111 Fagot",
+    "AT-4 Spigot"
+  ],
+  "pso1": [
+    "PSO-1"
+  ],
+  "rpoa": [
+    "RPO-A",
+    "Shmel"
+  ],
+  "mroa": [
+    "MRO-A"
+  ],
+  "ks23": [
+    "KS-23"
+  ],
+  "vss": [
+    "VSS Vintorez"
+  ],
+  "svu": [
+    "Dragunov SVU",
+    "OTs-03"
+  ],
+  "asvk": [
+    "ASVK",
+    "6S8"
+  ],
+  "stahlhelm": [
+    "Stahlhelm",
+    "M40 Stahlhelm"
+  ]
+}

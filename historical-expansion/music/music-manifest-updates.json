@@ -1,0 +1,26 @@
+[
+  {
+    "id": "volga-1902",
+    "displayTitle": "Song of the Volga Boatmen",
+    "category": "Russian folk",
+    "recordingPeriod": "1902 archival recording",
+    "periodLabel": "1902 recording",
+    "recordingRights": "Published 1902 sound recording: pre-1923 recording protection ended in the U.S. on 31 December 2021 under 17 USC 1401. Commons separately documents source-country PD-RusEmpire status.",
+    "compositionRights": "Traditional Russian work song with no known individual composer; the underlying traditional work is separately public domain.",
+    "arrangementRights": "Historical arrangement embodied in the 1902 published recording, not a modern cover.",
+    "attributionRequirements": "No attribution required by stated public-domain status; retain Feodor Chaliapin and Commons / Sovmusic digitization attribution.",
+    "changes": "Existing bundled Ogg recording retained without alteration."
+  },
+  {
+    "id": "kalinka-1910",
+    "displayTitle": "Kalinka",
+    "category": "Russian folk",
+    "recordingPeriod": "4 November 1910, Camden, New Jersey (LOC catalog)",
+    "periodLabel": "1910 recording",
+    "recordingRights": "LOC identifies Victor 63152 / matrix B-2825 take 5, recorded 4 November 1910. This pre-1923 U.S. published recording entered the U.S. public domain on 1 January 2022 under 17 USC 1401. Existing Great 78 / Commons archival copy retained.",
+    "compositionRights": "Ivan Larionov composed Kalinka in 1860 and died 1889; underlying composition expired separately in the U.S. and source country.",
+    "arrangementRights": "Period Victor orchestral arrangement fixed and published in the 1910 disc; no modern copyrighted cover is introduced.",
+    "attributionRequirements": "No attribution required by stated public-domain status; retain Albert Janpolski, Victor Records and Great 78 / Commons digitization attribution.",
+    "changes": "Existing bundled Commons Ogg transcoding retained without alteration."
+  }
+]

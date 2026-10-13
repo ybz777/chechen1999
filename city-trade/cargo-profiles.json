@@ -1,0 +1,915 @@
+[
+  {
+    "id": "ammunition",
+    "name": "Ammunition crates",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ],
+          [
+            "mag-ak74",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "mag-akm",
+            5
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ],
+          [
+            "mag-svd",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "mag-ak74",
+            4
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "mag-akm",
+            3
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "field-food",
+    "name": "Field ration delivery",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clothing",
+    "name": "Clothing and field equipment",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medical",
+    "name": "Medical delivery",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-military",
+    "name": "Mixed field logistics",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "mag-akm",
+            3
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "mag-ak74",
+            3
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commercial",
+    "name": "Civilian household stock",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "commercial-0",
+        "name": "Civilian household stock · load 1",
+        "goods": [
+          [
+            "tin",
+            10
+          ],
+          [
+            "soap",
+            12
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "commercial-1",
+        "name": "Civilian household stock · load 2",
+        "goods": [
+          [
+            "bread",
+            12
+          ],
+          [
+            "water",
+            8
+          ],
+          [
+            "blanket",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "commercial-2",
+        "name": "Civilian household stock · load 3",
+        "goods": [
+          [
+            "coat",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "commercial-3",
+        "name": "Civilian household stock · load 4",
+        "goods": [
+          [
+            "sugar",
+            8
+          ],
+          [
+            "rice",
+            8
+          ],
+          [
+            "tea",
+            6
+          ],
+          [
+            "matches",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "commercial-4",
+        "name": "Civilian household stock · load 5",
+        "goods": [
+          [
+            "tin",
+            8
+          ],
+          [
+            "soap",
+            8
+          ],
+          [
+            "rope",
+            3
+          ],
+          [
+            "scarf",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "name": "Tools and vehicle supplies",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "tools-0",
+        "name": "Tools and vehicle supplies · load 1",
+        "goods": [
+          [
+            "toolkit",
+            2
+          ],
+          [
+            "spares",
+            6
+          ],
+          [
+            "wire",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "tools-1",
+        "name": "Tools and vehicle supplies · load 2",
+        "goods": [
+          [
+            "scrap",
+            14
+          ],
+          [
+            "rope",
+            4
+          ],
+          [
+            "fuel",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "tools-2",
+        "name": "Tools and vehicle supplies · load 3",
+        "goods": [
+          [
+            "spares",
+            8
+          ],
+          [
+            "wire",
+            10
+          ],
+          [
+            "cloth",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "tools-3",
+        "name": "Tools and vehicle supplies · load 4",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "fuel",
+            8
+          ],
+          [
+            "battery",
+            6
+          ],
+          [
+            "spares",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "tools-4",
+        "name": "Tools and vehicle supplies · load 5",
+        "goods": [
+          [
+            "scrap",
+            10
+          ],
+          [
+            "spares",
+            5
+          ],
+          [
+            "rope",
+            3
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fuel",
+    "name": "Fuel and transport supplies",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "fuel-0",
+        "name": "Fuel and transport supplies · load 1",
+        "goods": [
+          [
+            "fuel",
+            22
+          ],
+          [
+            "spares",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "fuel-1",
+        "name": "Fuel and transport supplies · load 2",
+        "goods": [
+          [
+            "fuel",
+            16
+          ],
+          [
+            "cloth",
+            8
+          ],
+          [
+            "wire",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "fuel-2",
+        "name": "Fuel and transport supplies · load 3",
+        "goods": [
+          [
+            "fuel",
+            28
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "fuel-3",
+        "name": "Fuel and transport supplies · load 4",
+        "goods": [
+          [
+            "fuel",
+            18
+          ],
+          [
+            "battery",
+            5
+          ],
+          [
+            "rope",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "fuel-4",
+        "name": "Fuel and transport supplies · load 5",
+        "goods": [
+          [
+            "fuel",
+            24
+          ],
+          [
+            "soap",
+            4
+          ],
+          [
+            "cloth",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "produce",
+    "name": "Market produce",
+    "year": 1999,
+    "variants": [
+      {
+        "id": "produce-0",
+        "name": "Market produce · load 1",
+        "goods": [
+          [
+            "potatoes",
+            12
+          ],
+          [
+            "cabbage",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-1",
+        "name": "Market produce · load 2",
+        "goods": [
+          [
+            "carrots",
+            12
+          ],
+          [
+            "onions",
+            10
+          ],
+          [
+            "potatoes",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-2",
+        "name": "Market produce · load 3",
+        "goods": [
+          [
+            "cabbage",
+            8
+          ],
+          [
+            "onions",
+            12
+          ],
+          [
+            "rice",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "produce-3",
+        "name": "Market produce · load 4",
+        "goods": [
+          [
+            "potatoes",
+            10
+          ],
+          [
+            "carrots",
+            8
+          ],
+          [
+            "bread",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-4",
+        "name": "Market produce · load 5",
+        "goods": [
+          [
+            "onions",
+            10
+          ],
+          [
+            "cabbage",
+            5
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      }
+    ]
+  }
+]

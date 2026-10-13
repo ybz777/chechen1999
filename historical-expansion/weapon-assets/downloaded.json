@@ -1,0 +1,62 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "walther-p38",
+      "size": 42290,
+      "sha256": "3235d414d151e108b0499a364477eb7f1e1c4379b1b10133b8fb6624bcaac972",
+      "file": "public/art/item-walther-p38.jpg"
+    }
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "nagant1895",
+      "size": 5385724,
+      "sha256": "538823fdeb7709fed43138dd427c76b632d180d354779f73325b439325177279",
+      "file": "public/art/item-nagant1895.jpg"
+    }
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "skorpion",
+      "size": 605652,
+      "sha256": "59c283fbb30b93c9af7dcb82a2ddf69ba69754e648e5b784e8fb2499fdabc38b",
+      "file": "public/art/item-skorpion.jpg"
+    }
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "rejected",
+    "reason": {}
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "9a91",
+      "size": 260733,
+      "sha256": "382bf61f5e8142b65bd734fceee960bd65cd748b1876f505dc18eda65ed9993d",
+      "file": "public/art/item-9a91.jpg"
+    }
+  }
+]

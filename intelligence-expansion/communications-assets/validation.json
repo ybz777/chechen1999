@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-13",
+  "itemCount": 3,
+  "uniqueCanonicalIds": true,
+  "uniqueImagePaths": true,
+  "uniqueFinalHashes": true,
+  "all1536x1024": true,
+  "allFilesNonempty": true,
+  "allSlotsUtility": true,
+  "phoneRadioCapabilitiesDistinct": true,
+  "noStartingGrant": true,
+  "actualSourceEdits": 0,
+  "visualReview": "All four final outputs inspected; complete, distinct and period design. Invented GP300 front LEDs corrected.",
+  "notVerifiedHere": [
+    "Merchant/loot distribution",
+    "Catalog/inventory/trading UI",
+    "Intelligence mechanics",
+    "Build and full suite"
+  ]
+}

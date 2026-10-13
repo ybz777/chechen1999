@@ -1,0 +1,45 @@
+{
+  "toolMode": "built-in image_gen",
+  "background": "military olive woven canvas",
+  "requestedSize": "1536x1024",
+  "prompts": [
+    {
+      "id": "nokia-5110",
+      "file": "item-nokia-5110.png",
+      "referenceFiles": [
+        "nokia-5110-front.png"
+      ],
+      "prompt": "Use case: product-mockup. Generate a new photorealistic catalog product photograph of the exact 1998 Nokia 5110 GSM900 handset depicted in the supplied museum reference, preserving every physical identifying detail. 1536x1024 landscape 3:2 image. Single device laid flat on muted military olive woven canvas, seen almost front-on from a slight high three-quarter angle. Whole handset including the short upper-right black stub antenna fully visible, generously clear 12 percent margins, item occupies 78 percent of image height. Faithful chunky blue-charcoal Xpress-on front cover, rounded top with circular shallow speaker recess and seven small earpiece perforations, separate circular power button at upper right, black glossy tapered trapezoid screen surround and plain dim olive monochrome LCD. Keep exact button layout: C cancel left, white large central Navi-key with short blue horizontal line, vertically stacked triangular up/down keys on right, then four rows of three off-white oval numeric keys 1 2 3,4 5 6,7 8 9,* 0 # with small correct legends. Dense textured plastic case and gray battery thickness visible at side, no damage or extra controls. Do not use Nokia3210,6110,5130,modern smartphone shape. Screen can be blank so no fabricated cellular connection. Soft even overhead studio illumination, crisp realistic material texture, modest contact shadow. No hands, people, props, chargers, text overlay, watermark, invented logos or extra labels. Keep only authentic small Nokia brand mark where shown in reference, otherwise no new markings. This is an original generated reference-style illustration rather than an archival photograph."
+    },
+    {
+      "id": "startac-80",
+      "file": "item-startac-80.png",
+      "referenceFiles": [
+        "startac-80-detail0.png",
+        "startac-80-front.png",
+        "startac-80-detail1.png"
+      ],
+      "prompt": "Use case: product-mockup. Generate a new photorealistic catalog product photograph of the exact Motorola StarTAC 80 GSM900 1997 handset in the supplied museum reference. Use the open handset reference as the principal identity guide; closed front and side are supporting construction references. 1536x1024 landscape 3:2 image. Single phone lies open to about165 degrees on muted military olive woven canvas, near-front view at a very slight high three-quarter angle. Entire device and complete retracted black antenna visible with 12percent free margins. Exact black-charcoal rough matte plastic clamshell, top lid slender long panel with broad oval recessed acoustic earpiece at top and tiny perforations, authentic small Motorola emblem centered low on lid. Hinge runs across device. LCD is BELOW hinge on lower body, square olive monochrome dotmatrix display with a black surround, blank display except subtle fixed small period icons. Never put screen in upper lid. Below LCD four rows of three small gray elongated oval numeric buttons 1 2 3,4 5 6,7 8 9,* 0 #. Below these keep the extra functionkey layout: RCL,STO,CLR,SND then PWR,FCN,END following exactly the photo (RCL/STO/CLR/SND four keys first function row; PWR/FCN/END three keys final row). SND has green legend, FCN yellow, END orange. Lower body rounded at bottom with shallow curved rim, three side-mounted oval smart/scroll buttons and tiny side connector. Single telescoping antenna on upper corner of body with short black tip, not modern dual antennas. Preserve real proportionalwidth/batterybulk. Soft even studio lighting crisp textures subtle shadow. No person,hands,props,charger,screen imagery,text overlays,watermarks,inventedbranding. Do not depict analog StarTAC LED, RAZR, smartphone or later dualband variants. Original generated illustration, no claim to archival origin."
+    },
+    {
+      "id": "gp300-vhf",
+      "file": "item-gp300-vhf.png",
+      "referenceFiles": [
+        "gp300-photo.png"
+      ],
+      "prompt": "Use case: product-mockup. Generate an original photorealistic catalog product image of an authentic early1990s Motorola Radius GP300 VHF16-channel analog handheld radio, in its exact original no-display/no-keypad housing shown in the supplied photograph. 1536x1024 landscape3:2. Single radio lies on muted military olive woven canvas and is viewed from an almost top-down slight front-left three-quarter angle. Entire radio including complete long straight black flexible VHF antenna and battery bottom is visible with generous12percent margins; avoid cropping antenna. Correct radio proportions: roughly140mm tall rectangular black plastic body excluding antenna,59mm wide,42mm deep with battery; antenna about bodyheight long at top left. Coarsely textured front upperhousing, neat small original black Motorola Radius GP300 nameplate, dense rounded-diagonal staggered perforations of upper-front speaker grille tapering slightly, plain lower battery panel with shallow horizontalseam. Two different small rotary control knobs on top beside antenna (channel selector taller, volume smaller), tiny statusLED. Substantial long textured push-to-talk button on left side, vertically ribbed black batterycase along right side, no modern touchscreen, no LCD, no keypad, no yellow button, no extra antenna. Match reference original housing, no generic Baofeng/substitute. Realistic molded plastic and rubber with slight archivalwear only, no heavy damage. Soft diffused studio illumination, crisp material detail, subtlecontactshadow. No hands,people,prop,charger,watermark,text overlay or inventedlogos. Authentic tiny nameplate allowed only if referenceaccurate. Original generated historical productillustration rather than a reused photograph."
+    }
+  ],
+  "revisions": [
+    {
+      "itemId": "gp300-vhf",
+      "prompt": "Correct the supplied GP300 product illustration with one precise change: remove both tiny green front-facing indicator dots above the nameplate and restore uninterrupted textured black plastic in those two spots. The authentic GP300 status LED is on the top control panel; retain at most one small unlit indicator on that top surface if visible. Keep the exact antenna, both rotary knobs, housing dimensions, Motorola Radius GP300 nameplate, speaker grille, PTT button, battery, perspective, 1536x1024 aspect, full-device margins, lighting and olive woven canvas background completely unchanged. No other changes, no text overlay, no new hardware.",
+      "resultFile": "public/art/item-gp300-vhf.png"
+    }
+  ],
+  "encounter": {
+    "id": "traffic-foreign-volunteers",
+    "file": "public/art/traffic-foreign-volunteers.png",
+    "prompt": "Use case: historical-scene. Original fictional realistic cinematic survival-game artwork for Chechnya in late autumn 1999, 1536x1024 landscape 3:2. A cautious roadside discussion with a small group of three adult foreign volunteer irregular fighters beside a narrow muddy forest road in the foothills near Vedeno/Shatoy. Quiet overcast cold morning, bare birch and dense muted evergreen trees, misty low Caucasus slopes in distance. No battle or celebration. The group has individually varied faces and ordinary practical late-1990s surplus wool coats, one faded Russian woodland field jacket, one dark knit beanie, one worn plain civilian cap, one plain wrapped dark scarf; practical weathered canvas shoulder bags and simple webbing. Two clearly period AKM-type rifles with wooden handguards and curved steel magazines are slung safely muzzle-down, hands resting away from triggers; the third person's hands make a restrained conversational gesture. Relaxed but cautious natural posture; no aiming, firing, threats, tactical diagram or detailed combat instructions. Eye-level environmental composition, complete people standing with adequate head/foot margins, broader wooded setting visible. Faces dignified ordinary individuals, no heroic propaganda or sinister caricature. Muted olive, charcoal and weathered brown palette with soft cold light, photographic painterly realism matching existing game encounter artwork. No flags, faction insignia, emblems, readable text, religious banner, slogans, Western firearms, futuristic gear, vehicle, watermark, blood or injuries. This is a fictional encounter illustration, not a recreation of particular named people or an archival photograph."
+  }
+}

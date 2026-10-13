@@ -1,0 +1,5 @@
+import {itemById} from './data';
+import type {Campaign} from './campaign';
+import * as core from './engine';
+export function enforceRules(s:Campaign){if(!s.debug)return s;s.cash=100000;s.health=100;s.hunger=100;s.thirst=100;s.fatigue=100;s.bleeding=0;s.injuries=[];s.dead=false;for(const p of s.party){p.health=100;p.injuries=[];}return s;}
+export function advanceWorld(s:Campaign,minutes:number){enforceRules(s);core.advance(s,minutes);if(['Snow','Cold wind'].includes(s.weather)&&s.activity?.kind!=='rest'&&!/clinic|hospital|shelter|room|workshop|garage/i.test(s.site)){const warmth=Object.values(s.party[0].equipment).reduce((n,uid)=>{const x=s.party[0].inventory.find(x=>x.uid===uid);return n+(x?itemById[x.id].warmth||0:0);},0);if(warmth<3)s.fatigue=Math.max(0,s.fatigue-minutes*.01);}enforceRules(s);}

@@ -1,0 +1,183 @@
+[
+  {
+    "duration": 215.695964,
+    "label": "State Anthem of the Russian Federation — post-2000, three verses · Presidential Orchestra of the Russian Federation · 2000–2001 recording · current anthem",
+    "paused": false,
+    "src": "/audio/russia-current-vocal.ogg",
+    "time": 0.004604
+  },
+  {
+    "duration": 67.500408,
+    "label": "State Anthem of the Russian Federation — post-2000 instrumental · United States Navy Band · c. September 2001 · instrumental",
+    "paused": false,
+    "src": "/audio/russia-navy-2001.wav",
+    "time": 0.010348
+  },
+  {
+    "duration": 266.618707,
+    "label": "The Internationale — early Soviet revolutionary recording · Soviet Record choir (Хор «Советской пластинки») · 31 May 1919 recording",
+    "paused": false,
+    "src": "/audio/internationale-1919.ogg",
+    "time": 0.02189
+  },
+  {
+    "duration": 116.056236,
+    "label": "God Save the Tsar — imperial historical archive · Chorus and orchestra of St. Petersburg Philharmonic Society · 1915 recording · imperial anthem",
+    "paused": false,
+    "src": "/audio/imperial-1915.ogg",
+    "time": 0
+  },
+  {
+    "duration": 257.79161,
+    "label": "Marche slav — Russian patriotic military march · Prince’s Grand Concert Band · 2 December 1912 recording",
+    "paused": false,
+    "src": "/audio/marche-slav-1912.mp3",
+    "time": 0
+  },
+  {
+    "duration": 277.341,
+    "label": "Nana — traditional Chechen song · Zhandar Zakaev, Masza and Jadzia Natanson, Tomasz Kozdraj and ensemble · released 2015 · modern traditional performance",
+    "paused": false,
+    "src": "/audio/chechen-nana.webm",
+    "time": 0
+  },
+  {
+    "duration": 330.301,
+    "label": "My Beloved Girlfriend — traditional Chechen song · Kemran Shakhidoov, Zhandar Zakaev, Tomasz Kozdraj and ensemble · released 2014 · modern traditional performance",
+    "paused": false,
+    "src": "/audio/chechen-beloved.webm",
+    "time": 0
+  },
+  {
+    "clips": [
+      {
+        "category": "pistol",
+        "cue": "1",
+        "duration": null,
+        "paused": false,
+        "src": "/audio/combat/pistol-9mm.wav",
+        "status": "starting",
+        "time": 0
+      }
+    ],
+    "musicPaused": true,
+    "round": "Narrated confrontation · round 2"
+  },
+  {
+    "clips": [
+      {
+        "category": "pistol",
+        "cue": "2",
+        "duration": 1.35,
+        "paused": false,
+        "status": "playing",
+        "time": 0.28728
+      }
+    ],
+    "round": "Narrated confrontation · round 3",
+    "weapon": "Health100Energy100Weapon: TT-33 Tokarev · 6 loaded rounds · bleeding 0"
+  },
+  {
+    "id": "borz",
+    "clips": [
+      {
+        "category": "smg",
+        "duration": 1.45,
+        "paused": false,
+        "src": "/audio/combat/ppsh-burst.wav",
+        "status": "starting",
+        "time": 0
+      }
+    ],
+    "music": {
+      "paused": false,
+      "src": "/audio/glinka-army-1994.mp3",
+      "time": 0
+    },
+    "round": "Narrated confrontation · round 1",
+    "weapon": "Health100Energy100Weapon: Borz · Chechen K6-92-pattern · 9×18 · 27 loaded rounds · bleeding 0"
+  },
+  {
+    "id": "akm",
+    "clips": [
+      {
+        "category": "rifle",
+        "duration": 1.35,
+        "paused": false,
+        "src": "/audio/combat/ak47-shot.wav",
+        "status": "playing",
+        "time": 0.007877
+      }
+    ],
+    "music": {
+      "paused": false,
+      "src": "/audio/glinka-army-1994.mp3",
+      "time": 0.512123
+    },
+    "round": "Narrated confrontation · round 1",
+    "weapon": "Health100Energy100Weapon: AKM · 29 loaded rounds · bleeding 0"
+  },
+  {
+    "id": "pkm",
+    "clips": [
+      {
+        "category": "machine-gun",
+        "duration": 1.45,
+        "paused": false,
+        "src": "/audio/combat/heavy-mg-burst.wav",
+        "status": "playing",
+        "time": 0.016388
+      }
+    ],
+    "musicPaused": false,
+    "musicTime": 0.488737,
+    "weapon": "Health100Energy100Weapon: PKM · 96 loaded rounds · bleeding 0"
+  },
+  {
+    "id": "shotgun",
+    "clips": [
+      {
+        "category": "shotgun",
+        "duration": 1.160479,
+        "paused": false,
+        "src": "/audio/combat/shotgun-shot.wav",
+        "status": "playing",
+        "time": 0.233794
+      }
+    ],
+    "musicPaused": false,
+    "musicTime": 0.52261,
+    "weapon": "Health100Energy100Weapon: Double-barrel hunting shotgun · 1 loaded rounds · bleeding 0"
+  },
+  {
+    "clips": [
+      {
+        "category": "smg",
+        "duration": 1.45,
+        "paused": false,
+        "status": "playing",
+        "time": 0.081205
+      }
+    ],
+    "musicPaused": false
+  },
+  {
+    "muted": true,
+    "activeGunshots": 0,
+    "musicPaused": true,
+    "round": "Narrated confrontation · round 1",
+    "weapon": "Health100Energy100Weapon: Borz · Chechen K6-92-pattern · 9×18 · 27 loaded rounds · bleeding 0"
+  },
+  {
+    "muted": true,
+    "audioBottom": 168.5,
+    "audioTop": 12,
+    "client": 375,
+    "combatTop": 230,
+    "gunshots": 0,
+    "musicPaused": false,
+    "musicTime": 0.847011,
+    "round": "Narrated confrontation · round 1",
+    "scroll": 375
+  }
+]

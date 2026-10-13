@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2005-06-15T09:14:58Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": {
+      "187481": {
+        "pageid": 187481,
+        "ns": 6,
+        "title": "File:Submachine gun wz63.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 55989,
+            "width": 609,
+            "height": 281,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Submachine_gun_wz63.jpg/330px-Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 330,
+            "thumbheight": 152,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Submachine_gun_wz63.jpg/330px-Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 330,
+              "height": 152,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Submachine_gun_wz63.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=187481"
+          }
+        ]
+      }
+    }
+  }
+}

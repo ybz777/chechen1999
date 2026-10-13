@@ -1,0 +1,122 @@
+[
+  {
+    "id": "item-walther-p38",
+    "category": "item",
+    "path": "/art/item-walther-p38.jpg",
+    "prompt": "Licensed reference photograph: Walther P38 · steel frame; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-borz",
+    "category": "item",
+    "path": "/art/item-borz.png",
+    "prompt": "Generated illustration; not archival photography: Borz · Chechen K6-92-pattern · 9×18; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-ppsh41",
+    "category": "item",
+    "path": "/art/item-ppsh41.jpg",
+    "prompt": "Licensed reference photograph: PPSh-41 · 71-round drum; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-tt33",
+    "category": "item",
+    "path": "/art/item-tt33.jpg",
+    "prompt": "Licensed reference photograph: TT-33 Tokarev; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-nagant1895",
+    "category": "item",
+    "path": "/art/item-nagant1895.jpg",
+    "prompt": "Licensed reference photograph: Nagant M1895 revolver; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-sks",
+    "category": "item",
+    "path": "/art/item-sks.jpg",
+    "prompt": "Licensed reference photograph: SKS · Soviet fixed magazine; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-ots14",
+    "category": "item",
+    "path": "/art/item-ots14.png",
+    "prompt": "Generated illustration; not archival photography: OTs-14 Groza-4 · 9×39; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-skorpion",
+    "category": "item",
+    "path": "/art/item-skorpion.jpg",
+    "prompt": "Licensed reference photograph: vz. 61 Škorpion · 7.65 mm; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-cz75",
+    "category": "item",
+    "path": "/art/item-cz75.png",
+    "prompt": "Licensed reference photograph: CZ 75 · original pre-B; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-pm63",
+    "category": "item",
+    "path": "/art/item-pm63.png",
+    "prompt": "Generated illustration; not archival photography: PM-63 RAK · 9×18; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-kedr",
+    "category": "item",
+    "path": "/art/item-kedr.jpg",
+    "prompt": "Licensed reference photograph: PP-91 Kedr; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-klin",
+    "category": "item",
+    "path": "/art/item-klin.png",
+    "prompt": "Generated illustration; not archival photography: PP-9 Klin · PMM configuration; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-sr1",
+    "category": "item",
+    "path": "/art/item-sr1.png",
+    "prompt": "Generated illustration; not archival photography: SR-1 Vektor · original 9×21; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-sr2",
+    "category": "item",
+    "path": "/art/item-sr2.png",
+    "prompt": "Generated illustration; not archival photography: SR-2 Veresk · original; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9a91",
+    "category": "item",
+    "path": "/art/item-9a91.jpg",
+    "prompt": "Licensed reference photograph: 9A-91 · 9×39; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-762x25",
+    "category": "item",
+    "path": "/art/item-762x25.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.62×25 mm Tokarev cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-762x38r",
+    "category": "item",
+    "path": "/art/item-762x38r.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.62×38 mmR Nagant cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-765x17",
+    "category": "item",
+    "path": "/art/item-765x17.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.65×17 mm Browning · .32 ACP; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9x21",
+    "category": "item",
+    "path": "/art/item-9x21.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 9×21 mm Russian Gyurza cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9x18pmm",
+    "category": "item",
+    "path": "/art/item-9x18pmm.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 9×18 mm PMM cartridges; use this exact local asset and retain its documented attribution."
+  }
+]

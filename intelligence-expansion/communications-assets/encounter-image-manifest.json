@@ -1,0 +1,18 @@
+[
+  {
+    "id": "traffic-foreign-volunteers",
+    "category": "traffic",
+    "path": "/art/traffic-foreign-volunteers.png",
+    "status": "installed",
+    "sha256": "70323fe08f7f1ba4b1beec068fb3eb3186ff266bde98631837d55f2df270591e",
+    "bytes": 3349036,
+    "width": 1536,
+    "height": 1024,
+    "provenance": "Original built-in image generation; fictional game artwork",
+    "source": "https://www.hrw.org/reports/2000/russia_chechnya2/Rusch004-02.htm",
+    "license": "Project-generated artwork; no third-party photo redistributed",
+    "prompt": "Use case: historical-scene. Original fictional realistic cinematic survival-game artwork for Chechnya in late autumn 1999, 1536x1024 landscape 3:2. A cautious roadside discussion with a small group of three adult foreign volunteer irregular fighters beside a narrow muddy forest road in the foothills near Vedeno/Shatoy. Quiet overcast cold morning, bare birch and dense muted evergreen trees, misty low Caucasus slopes in distance. No battle or celebration. The group has individually varied faces and ordinary practical late-1990s surplus wool coats, one faded Russian woodland field jacket, one dark knit beanie, one worn plain civilian cap, one plain wrapped dark scarf; practical weathered canvas shoulder bags and simple webbing. Two clearly period AKM-type rifles with wooden handguards and curved steel magazines are slung safely muzzle-down, hands resting away from triggers; the third person's hands make a restrained conversational gesture. Relaxed but cautious natural posture; no aiming, firing, threats, tactical diagram or detailed combat instructions. Eye-level environmental composition, complete people standing with adequate head/foot margins, broader wooded setting visible. Faces dignified ordinary individuals, no heroic propaganda or sinister caricature. Muted olive, charcoal and weathered brown palette with soft cold light, photographic painterly realism matching existing game encounter artwork. No flags, faction insignia, emblems, readable text, religious banner, slogans, Western firearms, futuristic gear, vehicle, watermark, blood or injuries. This is a fictional encounter illustration, not a recreation of particular named people or an archival photograph.",
+    "visualQA": "Three complete adults in practical period coats/caps with two slung wooden AKM-type rifles; cautious conversation, forest road, no combat, injuries, flags, insignia or Western arms.",
+    "historicalNote": "HRW eyewitness accounts establish foreign/non-Chechen fighters at Alkhan-Yurt in late November1999. This forested Vedeno/Shatoy scene and its individuals are fictional setting inferences, not documented recreations."
+  }
+]

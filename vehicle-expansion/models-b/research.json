@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-10-13",
+  "scope": "Three delegated vehicle models only. Runtime ownership, acquisition, travel, fuel, cargo, NPC rides and UI integration remain with the parent implementation.",
+  "seatingConvention": "vehicleSpec.passengers is total occupied seats including the driver and other crew. Capacity left for guests must subtract the player, crew and existing occupants.",
+  "models": [
+    {
+      "itemId": "vehicle-gaz66",
+      "selectedVariant": "GAZ-66-01, standard canvas-covered cargo bed, no front winch",
+      "period": {
+        "familyIntroductionYear": 1964,
+        "selectedConfiguration": "Documented in the 1982 GAZ factory operation manual",
+        "localAvailability": "Soviet/Russian military cargo vehicle, plausible pre-1999 surplus or specifically sourced military provenance; no universal civilian availability asserted."
+      },
+      "documented": {
+        "fuel": "A-76 gasoline",
+        "fuelCapacityLitres": 210,
+        "tanks": 2,
+        "maximumRoadSpeedKmh": 90,
+        "controlConsumptionL100km": 24,
+        "controlConditions": "Constant 60 km/h on a good level summer road. The factory manual explicitly states that this control value is not an operating norm.",
+        "curbKg": 3470,
+        "winchVariantCurbKgExcluded": 3640,
+        "cargoKg": 2000,
+        "lengthMm": 5805,
+        "widthMm": 2322,
+        "heightCabMm": 2440,
+        "heightCanvasMm": 2520,
+        "totalSeats": 2
+      },
+      "gameChoices": {
+        "roadSpeedKmh": 32,
+        "litresPerKm": 0.34,
+        "price": 24000,
+        "rarity": 4,
+        "terrain": {
+          "urban": 0.8,
+          "plain": 1,
+          "village": 0.85,
+          "camp": 0.65,
+          "forest": 0.6,
+          "mountain": 0.35
+        },
+        "source": "mechanic or specialist listing for the specific vehicle ownership system"
+      },
+      "sourceEvidence": [
+        {
+          "url": "https://djvu.online/file/vbsoIioNmarDp",
+          "title": "GAZ-66 and modifications, factory operation manual, 31st edition, Gorky 1982",
+          "section": "Printed technical table, page 8; engine and fuel/tank tables",
+          "authority": "Manufacturer primary document hosted by a scan mirror",
+          "verified": "Printed specification scan visually inspected, not OCR alone"
+        },
+        {
+          "url": "https://museum.gaz.ru/history/gaz-history/",
+          "title": "GAZ manufacturer museum history",
+          "supports": "1964 family introduction",
+          "access": "Search-indexed manufacturer material; direct page returned an access restriction"
+        }
+      ],
+      "uncertainties": [
+        "Other variants and publications list different overall lengths or consumption figures. This record consistently uses the selected 1982 manual configuration.",
+        "No cargo-body troop benches are assumed; only two documented cab seats are enabled.",
+        "Average speed, operating fuel allowance, terrain factors, price and rarity are gameplay values, not historical certifications."
+      ]
+    },
+    {
+      "itemId": "vehicle-uaz452",
+      "selectedVariant": "UAZ-452V gasoline passenger minibus in its early 1970s form",
+      "period": {
+        "introduction": "Late 1960s; no exact year asserted",
+        "yearConflict": "UAZ factory newspaper says late 1967; the 1973 technical book says bus production was mastered in 1969. A contemporaneous August 1967 article already describes the UAZ-452V.",
+        "localAvailability": "Period passenger van is plausible through mechanic ownership sales or repairs; no modern EFI UAZ-2206 variant substituted."
+      },
+      "documented": {
+        "fuel": "Carbureted gasoline",
+        "fuelCapacityLitres": 86,
+        "tanksLitres": [
+          56,
+          30
+        ],
+        "maximumRoadSpeedKmh": 95,
+        "curbKg": 1870,
+        "fullMassKg": 2695,
+        "lengthMm": 4360,
+        "widthMm": 1940,
+        "heightMm": 2090,
+        "wheelbaseMm": 2300,
+        "totalSeats": 11,
+        "driverSeats": 1,
+        "passengerSeats": 10,
+        "periodAdministrativeFuelNormL100km": 17
+      },
+      "gameChoices": {
+        "roadSpeedKmh": 34,
+        "litresPerKm": 0.2,
+        "cargoKg": 50,
+        "price": 16500,
+        "rarity": 3,
+        "terrain": {
+          "urban": 0.9,
+          "plain": 1,
+          "village": 0.9,
+          "camp": 0.75,
+          "forest": 0.65,
+          "mountain": 0.45
+        },
+        "cargoExplanation": "Conservative luggage allowance at full seating. It is not an independent manufacturer payload rating; 2695 minus 1870 leaves 825 kg for occupants and luggage."
+      },
+      "sourceEvidence": [
+        {
+          "url": "https://ru.djvu.online/file/1aDKay7XQkTqc",
+          "title": "UAZ-451M, UAZ-452 and modifications, edited by Z. I. Stilbans and E. N. Orlov, Mashinostroenie, 1973",
+          "section": "Technical tables, printed pages 6–10; photograph Fig. 3; introductory production account",
+          "authority": "Contemporary technical book about factory models",
+          "verified": "Physical table and exact UAZ-452V photo visually inspected"
+        },
+        {
+          "url": "https://www.zr.ru/archive/zr/1967/08/rodinie-k-iubilieiu",
+          "title": "Za Rulem, August 1967, UAZ vehicle report",
+          "supports": "Contemporaneous UAZ-452V existence and eleven-seat layout",
+          "authority": "Contemporaneous primary report"
+        },
+        {
+          "url": "https://life.uaz.ru/upload/iblock/223/223e6f927e2dfaa7b8f0eb279295455d.pdf",
+          "title": "UAZ factory newspaper, 2017 historical account",
+          "supports": "Late-1967 UAZ-452V production account",
+          "authority": "Manufacturer publication"
+        },
+        {
+          "url": "https://base.garant.ru/182900/f7ee959fd36b5699076b35abf4f52c5c/",
+          "title": "Russian MVD order No. 314, 25 May 1998, fuel norms annex",
+          "supports": "17 L/100 km administrative norm for listed UAZ-452A/AS/V/220601 family vehicles",
+          "authority": "Primary government order reproduced by legal archive",
+          "access": "Search-indexed table; direct page restricted access. This is an administrative operating norm, not a manufacturer control test."
+        },
+        {
+          "url": "https://www.uaz.ru/blog/classic-uaz-family",
+          "title": "UAZ manufacturer classic-family history",
+          "supports": "Family context only, not exact UAZ-452V introduction date"
+        }
+      ],
+      "uncertainties": [
+        "Do not present 1958 UAZ-450 family introduction as the date of the specific UAZ-452V.",
+        "Exact 1967 versus 1969 production milestone is unresolved; all evidence places the selected configuration well before 1999.",
+        "The 50 kg game cargo allowance assumes full seating. No seat removal or conversion to a cargo van is included.",
+        "Game average speed, fuel allowance, terrain factors, price and rarity remain estimates for play."
+      ]
+    },
+    {
+      "itemId": "vehicle-btr80",
+      "selectedVariant": "Standard BTR-80 diesel eight-wheel APC, original small BPU-1 turret",
+      "period": {
+        "introducedBefore": 1987,
+        "evidence": "U.S. Army Intelligence Agency photograph dated 7 November 1987",
+        "exactIntroductionYear": "Not asserted from an unverified mirror date",
+        "localAvailability": "Extremely rare secured military provenance only. Specialist ownership listing must check provenance and location; no routine civilian/standard mechanic stock."
+      },
+      "documented": {
+        "fuel": "Diesel",
+        "fuelCapacityLitres": 300,
+        "tanksLitres": [
+          150,
+          150
+        ],
+        "maximumRoadSpeedKmh": 80,
+        "dirtRoadAverageKmh": [
+          20,
+          40
+        ],
+        "highwayConsumptionL100km": 48,
+        "dirtRoadConsumptionL100km": [
+          60,
+          130
+        ],
+        "highwayRangeKm": 600,
+        "fullCombatMassKg": 13600,
+        "fullMassTolerancePercent": 3,
+        "lengthMm": 7700,
+        "widthMm": 2900,
+        "heightAtFullMassMm": 2410,
+        "heightWithoutOccupantsMm": 2520,
+        "totalSeats": 10,
+        "crew": 3,
+        "dismounts": 7
+      },
+      "gameChoices": {
+        "roadSpeedKmh": 30,
+        "litresPerKm": 0.55,
+        "cargoKg": 250,
+        "curbKg": 12600,
+        "curbKgStatus": "Unverified unloaded gameplay estimate; never display as manufacturer curb specification",
+        "price": 180000,
+        "rarity": 6,
+        "terrain": {
+          "urban": 0.65,
+          "plain": 1,
+          "village": 0.7,
+          "camp": 0.45,
+          "forest": 0.45,
+          "mountain": 0.25
+        }
+      },
+      "sourceEvidence": [
+        {
+          "url": "https://djvu.online/file/y9h2kHtzmqE3v",
+          "title": "BTR-80 technical description 5903-0000010 TO, sixth edition",
+          "section": "Section 2 technical data: mass, dimensions, capacities, speed, range and consumption",
+          "authority": "Primary technical document hosted by scan mirror",
+          "verified": "Technical text inspected; mirror listing year is not treated as the edition date"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BTR-80_DA-ST-89-06586.JPEG",
+          "title": "U.S. Army Intelligence Agency BTR-80 photograph, 7 November 1987",
+          "supports": "Period existence and standard front/turret geometry",
+          "authority": "Dated primary historical photograph"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Moscow_OMON_BTR-80_(1).jpg",
+          "title": "Vitaly V. Kuzmin, standard Moscow OMON BTR-80 exterior",
+          "supports": "Standard vehicle identification, eight-wheel chassis and side egress geometry",
+          "authority": "Identified original photographer material"
+        }
+      ],
+      "uncertainties": [
+        "13,600 kg is full/combat mass, not curb mass. A reliable unloaded curb specification was not found; 12,600 kg is a labeled gameplay estimate.",
+        "Do not date the sixth-edition technical manual to 1985 merely because its mirror lists that year; later radio equipment appears in its contents.",
+        "No operable turret, weapon looting or amphibious travel is added. The static turret exists solely to identify the standard vehicle.",
+        "The 250 kg baggage allowance, terrain factors, price, rarity and effective travel consumption are gameplay choices."
+      ]
+    }
+  ],
+  "integrationRequirements": [
+    "Canonical IDs must appear once. Vehicles remain nonportable world ownership records despite catalog weight zero.",
+    "Gasoline vehicles reuse fuel; BTR-80 requires fuel-diesel and cannot accept gasoline.",
+    "lootEligible=false and startEligible=false prevent normal item pools and starting inventory. Vehicle purchase/acquisition must use the dedicated parent-owned vehicle channel.",
+    "Maximum speeds are reference specifications. roadSpeed is an effective baseline for travel modifiers.",
+    "No routine acquisition, universal vehicle inventories, mounted-weapons mechanics or unrelated combat edits are part of this staged assignment."
+  ]
+}

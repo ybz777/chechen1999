@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-13",
+  "baselineSourceFiles": 430,
+  "changedSourceFiles": [
+    "game/art-jobs.json",
+    "game/equipment-additions.json",
+    "game/expansion-art.json",
+    "game/historical-art.json",
+    "game/historical-equipment.json",
+    "game/historical-registry.json",
+    "game/item-image-manifest.json"
+  ],
+  "unexpectedChanges": [],
+  "nonImageCatalogFieldsUnchanged": true,
+  "uiSourceAndCssUnchanged": true,
+  "allScriptsUnchanged": true,
+  "uniqueReplacementPaths": 11,
+  "uniqueReplacementHashes": 11,
+  "generatedAssets": 11,
+  "presentation": "Military olive woven canvas"
+}

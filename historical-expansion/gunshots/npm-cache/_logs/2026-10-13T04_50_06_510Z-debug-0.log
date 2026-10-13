@@ -1,0 +1,57 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\aaron\OneDrive\Desktop\chechenwar new\historical-expansion\gunshots\tools\.npmrc
+5 silly config load:file:C:\Users\aaron\.npmrc
+6 silly config load:file:C:\Users\aaron\OneDrive\Desktop\chechenwar new\historical-expansion\gunshots\tools\etc\npmrc
+7 verbose title npm install mpg123-decoder
+8 verbose argv "install" "--prefix" ".\\historical-expansion\\gunshots\\tools" "mpg123-decoder" "--offline" "false" "--cache" ".\\historical-expansion\\gunshots\\npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:C:\Users\aaron\OneDrive\Desktop\chechenwar new\historical-expansion\gunshots\npm-cache\_logs\2026-10-13T04_50_06_510Z-
+10 verbose logfile C:\Users\aaron\OneDrive\Desktop\chechenwar new\historical-expansion\gunshots\npm-cache\_logs\2026-10-13T04_50_06_510Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest mpg123-decoder@*
+15 silly packumentCache full:https://registry.npmjs.org/mpg123-decoder cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/mpg123-decoder 232ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/mpg123-decoder set size:undefined disposed:false
+18 silly placeDep ROOT mpg123-decoder@1.0.3 OK for:  want: *
+19 silly fetch manifest @wasm-audio-decoders/common@9.0.7
+20 silly packumentCache full:https://registry.npmjs.org/@wasm-audio-decoders%2fcommon cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@wasm-audio-decoders%2fcommon 223ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/@wasm-audio-decoders%2fcommon set size:undefined disposed:false
+23 silly placeDep ROOT @wasm-audio-decoders/common@9.0.7 OK for: mpg123-decoder@1.0.3 want: 9.0.7
+24 silly fetch manifest @eshaz/web-worker@1.2.2
+25 silly packumentCache full:https://registry.npmjs.org/@eshaz%2fweb-worker cache-miss
+26 silly fetch manifest simple-yenc@^1.0.4
+27 silly packumentCache full:https://registry.npmjs.org/simple-yenc cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/simple-yenc 111ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/simple-yenc set size:undefined disposed:false
+30 http fetch GET 200 https://registry.npmjs.org/@eshaz%2fweb-worker 259ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@eshaz%2fweb-worker set size:undefined disposed:false
+32 silly placeDep ROOT @eshaz/web-worker@1.2.2 OK for: @wasm-audio-decoders/common@9.0.7 want: 1.2.2
+33 silly placeDep ROOT simple-yenc@1.0.4 OK for: @wasm-audio-decoders/common@9.0.7 want: ^1.0.4
+34 silly reify moves {}
+35 http cache mpg123-decoder@https://registry.npmjs.org/mpg123-decoder/-/mpg123-decoder-1.0.3.tgz 0ms (cache hit)
+36 http cache simple-yenc@https://registry.npmjs.org/simple-yenc/-/simple-yenc-1.0.4.tgz 0ms (cache hit)
+37 silly tarball no local data for mpg123-decoder@https://registry.npmjs.org/mpg123-decoder/-/mpg123-decoder-1.0.3.tgz. Extracting by manifest.
+38 silly tarball no local data for simple-yenc@https://registry.npmjs.org/simple-yenc/-/simple-yenc-1.0.4.tgz. Extracting by manifest.
+39 http cache @eshaz/web-worker@https://registry.npmjs.org/@eshaz/web-worker/-/web-worker-1.2.2.tgz 0ms (cache hit)
+40 http cache @wasm-audio-decoders/common@https://registry.npmjs.org/@wasm-audio-decoders/common/-/common-9.0.7.tgz 0ms (cache hit)
+41 silly tarball no local data for @eshaz/web-worker@https://registry.npmjs.org/@eshaz/web-worker/-/web-worker-1.2.2.tgz. Extracting by manifest.
+42 silly tarball no local data for @wasm-audio-decoders/common@https://registry.npmjs.org/@wasm-audio-decoders/common/-/common-9.0.7.tgz. Extracting by manifest.
+43 http fetch GET 200 https://registry.npmjs.org/simple-yenc/-/simple-yenc-1.0.4.tgz 66ms (cache miss)
+44 http fetch GET 200 https://registry.npmjs.org/mpg123-decoder/-/mpg123-decoder-1.0.3.tgz 84ms (cache miss)
+45 http fetch GET 200 https://registry.npmjs.org/@eshaz/web-worker/-/web-worker-1.2.2.tgz 139ms (cache miss)
+46 http fetch GET 200 https://registry.npmjs.org/@wasm-audio-decoders/common/-/common-9.0.7.tgz 147ms (cache miss)
+47 silly ADD node_modules/simple-yenc
+48 silly ADD node_modules/@eshaz/web-worker
+49 silly ADD node_modules/@wasm-audio-decoders/common
+50 silly ADD node_modules/mpg123-decoder
+51 verbose cwd C:\Users\aaron\OneDrive\Desktop\chechenwar new
+52 verbose os Windows_NT 10.0.26200
+53 verbose node v22.20.0
+54 verbose npm  v10.9.3
+55 verbose exit 0
+56 info ok

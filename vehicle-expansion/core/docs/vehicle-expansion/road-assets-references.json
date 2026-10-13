@@ -1,0 +1,105 @@
+{
+  "inspectedAt": "2026-10-13",
+  "methodology": "Real photographs were inspected before generation. The built-in image generator created new scenes and a new product illustration from descriptive prompts. No source photographs were copied into runtime assets or supplied as edit targets.",
+  "sources": [
+    {
+      "id": "lada2106-museum",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Lada_2106_emergency_service_vehicle_at_the_Car_and_Communication_Museum_in_Finland.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Red_Lada_2106_emergency_service_vehicle_at_the_Car_and_Communication_Museum_in_Finland.jpg",
+      "creator": "Jan-Erik Finnberg",
+      "photoDate": "2008-07-13",
+      "referenceLicense": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "supports": "Actual model body/front design: four round headlights, paired black surrounds, chrome grille and bumpers. Emergency lamp removed in fictional civilian reconstruction.",
+      "limit": "A Finnish museum photograph; not evidence of a specific Chechen road incident."
+    },
+    {
+      "id": "lada2106-period",
+      "url": "https://vazbook.libavtograd.ru/vaz-2106/04",
+      "type": "Tolyatti public-library manufacturer-history chronology",
+      "supports": "1976 production-era records; supports period plausibility, not event deployment."
+    },
+    {
+      "id": "uaz469-manufacturer-history",
+      "url": "https://www.uaz.ru/blog/news/yubilej-goda-na-uaze",
+      "type": "Manufacturer history",
+      "supports": "UAZ-469 production from December1972, canvas roof and detachable upper doors, later model renaming and Hunter starting2003.",
+      "limit": "The original 469 visual was selected, avoiding a modern Hunter."
+    },
+    {
+      "id": "uaz469-photos",
+      "url": "https://uaz.cz/en/gallery/history/vehicles/uaz/uaz-469",
+      "imageUrls": [
+        "https://uaz.cz/photo/9619/uaz/1500.webp",
+        "https://uaz.cz/photo/9625/uaz/1500.webp"
+      ],
+      "creator": "AMC/UAZ distributor gallery",
+      "referenceLicense": "No reusable license stated; research only",
+      "supports": "Four short doors, exposed hinges, split windshield with top wipers, original rounded fenders and two horizontal grille openings.",
+      "limit": "Restored survivor photographs may include modern tires/camouflage/registration accessories; generated scene uses plain period roof and no plates."
+    },
+    {
+      "id": "uaz452-manufacturer-history",
+      "url": "https://life.uaz.ru/upload/iblock/223/223e6f927e2dfaa7b8f0eb279295455d.pdf",
+      "type": "UAZ factory historical account",
+      "supports": "Manufacturer account identifies passenger UAZ-452V production in late1967; direct web fetch timed out, indexed primary extract reviewed."
+    },
+    {
+      "id": "uaz452v-photos",
+      "url": "https://commons.wikimedia.org/wiki/File:Soviet_UAZ_mini-van.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Soviet_UAZ_mini-van.jpg",
+      "creator": "Ludovic Hirlimann",
+      "photoDate": "2011-12-26",
+      "referenceLicense": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "supports": "Windowed passenger body, rounded cab-over front, separate round headlights and amber indicators, central mesh grille, simple wheels.",
+      "limit": "Photograph in Mongolia of surviving model, not1999Chechnya. Modern stickers/accessories excluded. No photo pixels reused."
+    },
+    {
+      "id": "uaz452-housing-gallery",
+      "url": "https://uaz.cz/en/gallery/history/vehicles/uaz/uaz-452",
+      "imageUrls": [
+        "https://uaz.cz/photo/4195/uaz/1500.webp",
+        "https://uaz.cz/photo/4194/uaz/1500.webp"
+      ],
+      "referenceLicense": "No reusable license stated; research only",
+      "supports": "Model family cab-over body proportions and front light/grille layout; cargo panel body was deliberately not used for the passenger ride."
+    },
+    {
+      "id": "uaz452v-survivor-check",
+      "url": "https://oldcarfoto.ru/photo/118015/",
+      "imageUrl": "https://oldcarfoto.ru/photo/01/18/01/118015.jpg",
+      "creator": "Малоросс",
+      "photoDate": "2026-02-17",
+      "referenceLicense": "All rights reserved; inspection only, not generator input or redistribution",
+      "supports": "Photographer identifies1979 UAZ-452V. Modern LED lamps and added fog lamps rejected.",
+      "limit": "Comments question original body variant, so this image was not the sole model guide; primary gallery and passenger Commons photograph were used independently."
+    },
+    {
+      "id": "vedeno-autumn-geography",
+      "url": "https://shop.noorimages.com/all/grozny-nine-cities-forest",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/582d110dd482e9632e34c41a/1596100203761-VEBDFIJU4UIH7L06NUVI/KRO2013002C-7674.jpg?format=1500w",
+      "creator": "Olga Kravets / NOOR",
+      "photoDate": "2013-11-08",
+      "referenceLicense": "Copyright retained by photographer/NOOR; research only",
+      "supports": "Direct photographer photo of foggy bare deciduous woodland and leaf cover near Vedeno in November.",
+      "limit": "Geographic/seasonal guide only; not evidence of1999 road surfaces, buildings or events."
+    },
+    {
+      "id": "soviet-metal-jerrycan",
+      "url": "https://prom.ua/p1936799931-kanistra-zheleznaya-kanistra.html",
+      "imageUrl": "https://images.prom.ua/4829148694_w640_h640_kanistra-zheleznaya-kanistra.jpg",
+      "type": "Identified surviving Soviet metal20Lcan seller photograph",
+      "referenceLicense": "No reusable license stated; research only",
+      "supports": "Stamped steel body, reinforcement ribs, welded seams, carrying handles and lever cap.",
+      "limit": "Seller designation is not a certified production-date record. Generic period construction, no claim of exact factory/date. Fuel type is determined by item data, not paint."
+    }
+  ],
+  "inferenceNotes": [
+    "All four1999 road events are fictional reconstructed situations, not archival incident photographs.",
+    "Vehicle model shape was researched independently of the terrain. Modern source locations/photography dates do not establish1999Chechen deployment.",
+    "Military olive and charcoal grading is a game-art choice, not a physical historical color specification.",
+    "The diesel image shows an illustrative20Lcontainer; fuel-diesel remains ONE LITRE per trade unit. It grants no container capacity or20Lreward."
+  ],
+  "excludedRuntimeFiles": "Everything under references/ is research only and must not be packaged into public assets."
+}

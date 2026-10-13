@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "grozny-junction",
+    "cityId": "grozny",
+    "name": "Grozny · Damaged building above a junction",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.726,
+    "image": "/art/environment-10.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "grozny-warehouse",
+    "cityId": "grozny",
+    "name": "Grozny · Warehouse service road",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.7000000000000001,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "grozny-shop",
+    "cityId": "grozny",
+    "name": "Grozny · Roadside shop shell",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.76,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "grozny-bridge",
+    "cityId": "grozny",
+    "name": "Grozny · River crossing approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "bridge",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.79,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "grozny-garden",
+    "cityId": "grozny",
+    "name": "Grozny · Garden-wall lane",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "local road",
+    "concealment": 0.8,
+    "visibility": 0.45,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.65,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.6900000000000001,
+    "image": "/art/environment-13.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "grozny-rail",
+    "cityId": "grozny",
+    "name": "Grozny · Railway freight approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "industrial road",
+    "concealment": 0.25,
+    "visibility": 0.85,
+    "approachDifficulty": 0.4,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.3,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.8,
+    "image": "/art/environment-1.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "argun-junction",
+    "cityId": "argun",
+    "name": "Argun · Damaged building above a junction",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.5760000000000001,
+    "image": "/art/environment-10.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "argun-warehouse",
+    "cityId": "argun",
+    "name": "Argun · Warehouse service road",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.55,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "argun-shop",
+    "cityId": "argun",
+    "name": "Argun · Roadside shop shell",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.61,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "argun-bridge",
+    "cityId": "argun",
+    "name": "Argun · River crossing approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "bridge",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.64,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "gudermes-junction",
+    "cityId": "gudermes",
+    "name": "Gudermes · Damaged building above a junction",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.47600000000000003,
+    "image": "/art/environment-10.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "gudermes-warehouse",
+    "cityId": "gudermes",
+    "name": "Gudermes · Warehouse service road",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.45,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "gudermes-shop",
+    "cityId": "gudermes",
+    "name": "Gudermes · Roadside shop shell",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.51,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "gudermes-bridge",
+    "cityId": "gudermes",
+    "name": "Gudermes · River crossing approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "bridge",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.54,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "shali-junction",
+    "cityId": "shali",
+    "name": "Shali · Damaged building above a junction",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.496,
+    "image": "/art/environment-10.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shali-warehouse",
+    "cityId": "shali",
+    "name": "Shali · Warehouse service road",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.47,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shali-shop",
+    "cityId": "shali",
+    "name": "Shali · Roadside shop shell",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.53,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shali-bridge",
+    "cityId": "shali",
+    "name": "Shali · River crossing approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "bridge",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.5599999999999999,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "urus-junction",
+    "cityId": "urus",
+    "name": "Urus-Martan · Damaged building above a junction",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.526,
+    "image": "/art/environment-10.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "urus-warehouse",
+    "cityId": "urus",
+    "name": "Urus-Martan · Warehouse service road",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.5,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "urus-shop",
+    "cityId": "urus",
+    "name": "Urus-Martan · Roadside shop shell",
+    "description": "Fictionalized local position. Broken structures conceal observers but complicate escape.",
+    "terrainType": "rubble",
+    "roadType": "main road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.56,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "urus-bridge",
+    "cityId": "urus",
+    "name": "Urus-Martan · River crossing approach",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "bridge",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.59,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "achkhoy-hedge",
+    "cityId": "achkhoy",
+    "name": "Achkhoy-Martan · Bushes beside a narrow lane",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "local road",
+    "concealment": 0.85,
+    "visibility": 0.4,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.35,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.33,
+    "image": "/art/environment-13.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "achkhoy-farm",
+    "cityId": "achkhoy",
+    "name": "Achkhoy-Martan · Abandoned farm outbuilding",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "farm road",
+    "concealment": 0.7,
+    "visibility": 0.65,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.75,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.36,
+    "image": "/art/environment-19.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "samashki-edge",
+    "cityId": "samashki",
+    "name": "Samashki · Forest edge beside a bridge",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "forest road",
+    "concealment": 0.9,
+    "visibility": 0.45,
+    "approachDifficulty": 0.4,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.65,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.42000000000000004,
+    "image": "/art/environment-23.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "samashki-house",
+    "cityId": "samashki",
+    "name": "Samashki · Disused forestry roadside house",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.6,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.35,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.45,
+    "image": "/art/environment-6.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "samashki-boulders",
+    "cityId": "samashki",
+    "name": "Samashki · Boulders above a track",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "narrow road",
+    "concealment": 0.8,
+    "visibility": 0.65,
+    "approachDifficulty": 0.55,
+    "escapeDifficulty": 0.55,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.44,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "slep-relief",
+    "cityId": "slep",
+    "name": "Sleptsovsk · Relief-road observation point",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "relief road",
+    "concealment": 0.25,
+    "visibility": 0.9,
+    "approachDifficulty": 0.15,
+    "escapeDifficulty": 0.2,
+    "trafficProfile": 1.5,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.35000000000000003,
+    "image": "/art/environment-7.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "slep-hedge",
+    "cityId": "slep",
+    "name": "Sleptsovsk · Hedge above the settlement road",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "local road",
+    "concealment": 0.7,
+    "visibility": 0.5,
+    "approachDifficulty": 0.2,
+    "escapeDifficulty": 0.25,
+    "trafficProfile": 0.8,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.26,
+    "image": "/art/environment-13.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "nazran-junction",
+    "cityId": "nazran",
+    "name": "Nazran · Market-road watch point",
+    "description": "A fictional observation point in the largely intact neighboring town. Refugee, household and commercial movement dominates these roads.",
+    "terrainType": "walls",
+    "roadType": "market road",
+    "concealment": 0.62,
+    "visibility": 0.85,
+    "approachDifficulty": 0.45,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 2,
+      "armed": 0,
+      "heavy": 0
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.23600000000000002,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "nazran-warehouse",
+    "cityId": "nazran",
+    "name": "Nazran · Warehouse loading lane",
+    "description": "A fictional observation point in the largely intact neighboring town. Refugee, household and commercial movement dominates these roads.",
+    "terrainType": "walls",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.5,
+    "approachDifficulty": 0.35,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 2,
+      "armed": 0,
+      "heavy": 0
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.21000000000000002,
+    "image": "/art/environment-14.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "nazran-shop",
+    "cityId": "nazran",
+    "name": "Nazran · Residential garden wall",
+    "description": "A fictional observation point in the largely intact neighboring town. Refugee, household and commercial movement dominates these roads.",
+    "terrainType": "walls",
+    "roadType": "local road",
+    "concealment": 0.45,
+    "visibility": 0.8,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.1,
+    "targetTypeWeights": {
+      "civilian": 2,
+      "armed": 0,
+      "heavy": 0
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.27,
+    "image": "/art/environment-27.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "nazran-bridge",
+    "cityId": "nazran",
+    "name": "Nazran · Coach-station approach",
+    "description": "A fictional observation point in the largely intact neighboring town. Refugee, household and commercial movement dominates these roads.",
+    "terrainType": "open",
+    "roadType": "relief road",
+    "concealment": 0.3,
+    "visibility": 0.9,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.8,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 2,
+      "armed": 0,
+      "heavy": 0
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0,
+      "ichkeria": 0,
+      "local": 0
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.3,
+    "image": "/art/environment-22.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "tolstoy-hedge",
+    "cityId": "tolstoy",
+    "name": "Tolstoy-Yurt · Bushes beside a narrow lane",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "local road",
+    "concealment": 0.85,
+    "visibility": 0.4,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.35,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.33,
+    "image": "/art/environment-13.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "tolstoy-farm",
+    "cityId": "tolstoy",
+    "name": "Tolstoy-Yurt · Abandoned farm outbuilding",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "farm road",
+    "concealment": 0.7,
+    "visibility": 0.65,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.75,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.36,
+    "image": "/art/environment-19.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "chervlennaya-bend",
+    "cityId": "chervlennaya",
+    "name": "Chervlennaya · Stone-wall road bend",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "main road",
+    "concealment": 0.7,
+    "visibility": 0.55,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.36,
+    "image": "/art/environment-29.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "chervlennaya-market",
+    "cityId": "chervlennaya",
+    "name": "Chervlennaya · Approach to the local market",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "market road",
+    "concealment": 0.35,
+    "visibility": 0.85,
+    "approachDifficulty": 0.2,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.43,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shelkovskaya-bend",
+    "cityId": "shelkovskaya",
+    "name": "Shelkovskaya · Stone-wall road bend",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "main road",
+    "concealment": 0.7,
+    "visibility": 0.55,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 1,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.3
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.31,
+    "image": "/art/environment-29.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shelkovskaya-market",
+    "cityId": "shelkovskaya",
+    "name": "Shelkovskaya · Approach to the local market",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "open",
+    "roadType": "market road",
+    "concealment": 0.35,
+    "visibility": 0.85,
+    "approachDifficulty": 0.2,
+    "escapeDifficulty": 0.5,
+    "trafficProfile": 1.4,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 1,
+      "ichkeria": 0.35,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.38,
+    "image": "/art/environment-8.png",
+    "specialModifiers": {
+      "mineSuitable": false,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "kurchaloy-hedge",
+    "cityId": "kurchaloy",
+    "name": "Kurchaloy · Bushes beside a narrow lane",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "local road",
+    "concealment": 0.85,
+    "visibility": 0.4,
+    "approachDifficulty": 0.25,
+    "escapeDifficulty": 0.35,
+    "trafficProfile": 0.7,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.43000000000000005,
+    "image": "/art/environment-13.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "kurchaloy-farm",
+    "cityId": "kurchaloy",
+    "name": "Kurchaloy · Abandoned farm outbuilding",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "farm road",
+    "concealment": 0.7,
+    "visibility": 0.65,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.75,
+    "targetTypeWeights": {
+      "civilian": 1.8,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 0.8,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.46,
+    "image": "/art/environment-19.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "vedeno-outcrop",
+    "cityId": "vedeno",
+    "name": "Vedeno · Rocky outcrop above the road",
+    "description": "Fictionalized local position. High ground gives long sightlines but a difficult withdrawal.",
+    "terrainType": "high ground",
+    "roadType": "mountain road",
+    "concealment": 0.7,
+    "visibility": 0.95,
+    "approachDifficulty": 0.65,
+    "escapeDifficulty": 0.7,
+    "trafficProfile": 0.55,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.7100000000000001,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": true,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "vedeno-ravine",
+    "cityId": "vedeno",
+    "name": "Vedeno · Brush above a winding ravine",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "narrow road",
+    "concealment": 0.9,
+    "visibility": 0.4,
+    "approachDifficulty": 0.6,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.67,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "vedeno-crossing",
+    "cityId": "vedeno",
+    "name": "Vedeno · River crossing behind boulders",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "crossing",
+    "concealment": 0.8,
+    "visibility": 0.7,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.75,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.6900000000000001,
+    "image": "/art/environment-16.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "nozhay-outcrop",
+    "cityId": "nozhay",
+    "name": "Nozhay-Yurt · Rocky outcrop above the road",
+    "description": "Fictionalized local position. High ground gives long sightlines but a difficult withdrawal.",
+    "terrainType": "high ground",
+    "roadType": "mountain road",
+    "concealment": 0.7,
+    "visibility": 0.95,
+    "approachDifficulty": 0.65,
+    "escapeDifficulty": 0.7,
+    "trafficProfile": 0.55,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.66,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": true,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "nozhay-ravine",
+    "cityId": "nozhay",
+    "name": "Nozhay-Yurt · Brush above a winding ravine",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "narrow road",
+    "concealment": 0.9,
+    "visibility": 0.4,
+    "approachDifficulty": 0.6,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.62,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "nozhay-crossing",
+    "cityId": "nozhay",
+    "name": "Nozhay-Yurt · River crossing behind boulders",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "crossing",
+    "concealment": 0.8,
+    "visibility": 0.7,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.75,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.64,
+    "image": "/art/environment-16.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "shatoy-outcrop",
+    "cityId": "shatoy",
+    "name": "Shatoy · Rocky outcrop above the road",
+    "description": "Fictionalized local position. High ground gives long sightlines but a difficult withdrawal.",
+    "terrainType": "high ground",
+    "roadType": "mountain road",
+    "concealment": 0.7,
+    "visibility": 0.95,
+    "approachDifficulty": 0.65,
+    "escapeDifficulty": 0.7,
+    "trafficProfile": 0.55,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.7100000000000001,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": true,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "shatoy-ravine",
+    "cityId": "shatoy",
+    "name": "Shatoy · Brush above a winding ravine",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "narrow road",
+    "concealment": 0.9,
+    "visibility": 0.4,
+    "approachDifficulty": 0.6,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.67,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "shatoy-crossing",
+    "cityId": "shatoy",
+    "name": "Shatoy · River crossing behind boulders",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "crossing",
+    "concealment": 0.8,
+    "visibility": 0.7,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.75,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.6900000000000001,
+    "image": "/art/environment-16.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "gorge-outcrop",
+    "cityId": "gorge",
+    "name": "Argun gorge · Rocky outcrop above the road",
+    "description": "Fictionalized local position. High ground gives long sightlines but a difficult withdrawal.",
+    "terrainType": "high ground",
+    "roadType": "mountain road",
+    "concealment": 0.7,
+    "visibility": 0.95,
+    "approachDifficulty": 0.65,
+    "escapeDifficulty": 0.7,
+    "trafficProfile": 0.55,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.81,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": true,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "gorge-ravine",
+    "cityId": "gorge",
+    "name": "Argun gorge · Brush above a winding ravine",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "narrow road",
+    "concealment": 0.9,
+    "visibility": 0.4,
+    "approachDifficulty": 0.6,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.77,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "gorge-crossing",
+    "cityId": "gorge",
+    "name": "Argun gorge · River crossing behind boulders",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "crossing",
+    "concealment": 0.8,
+    "visibility": 0.7,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.75,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.79,
+    "image": "/art/environment-16.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "itum-outcrop",
+    "cityId": "itum",
+    "name": "Itum-Kali · Rocky outcrop above the road",
+    "description": "Fictionalized local position. High ground gives long sightlines but a difficult withdrawal.",
+    "terrainType": "high ground",
+    "roadType": "mountain road",
+    "concealment": 0.7,
+    "visibility": 0.95,
+    "approachDifficulty": 0.65,
+    "escapeDifficulty": 0.7,
+    "trafficProfile": 0.55,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 1.3,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.7100000000000001,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": true,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "itum-ravine",
+    "cityId": "itum",
+    "name": "Itum-Kali · Brush above a winding ravine",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "narrow road",
+    "concealment": 0.9,
+    "visibility": 0.4,
+    "approachDifficulty": 0.6,
+    "escapeDifficulty": 0.65,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.67,
+    "image": "/art/environment-5.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "itum-crossing",
+    "cityId": "itum",
+    "name": "Itum-Kali · River crossing behind boulders",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "crossing",
+    "concealment": 0.8,
+    "visibility": 0.7,
+    "approachDifficulty": 0.5,
+    "escapeDifficulty": 0.75,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.6900000000000001,
+    "image": "/art/environment-16.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "bamut-edge",
+    "cityId": "bamut",
+    "name": "Bamut · Forest edge beside a bridge",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "forest road",
+    "concealment": 0.9,
+    "visibility": 0.45,
+    "approachDifficulty": 0.4,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.65,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.52,
+    "image": "/art/environment-23.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "bamut-house",
+    "cityId": "bamut",
+    "name": "Bamut · Disused forestry roadside house",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "walls",
+    "roadType": "service road",
+    "concealment": 0.75,
+    "visibility": 0.6,
+    "approachDifficulty": 0.3,
+    "escapeDifficulty": 0.35,
+    "trafficProfile": 0.5,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.55,
+    "image": "/art/environment-6.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  },
+  {
+    "id": "bamut-boulders",
+    "cityId": "bamut",
+    "name": "Bamut · Boulders above a track",
+    "description": "Fictionalized local position. Road geometry limits approach and retreat.",
+    "terrainType": "boulders",
+    "roadType": "narrow road",
+    "concealment": 0.8,
+    "visibility": 0.65,
+    "approachDifficulty": 0.55,
+    "escapeDifficulty": 0.55,
+    "trafficProfile": 0.4,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.54,
+    "image": "/art/environment-20.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": true
+    }
+  },
+  {
+    "id": "cache-edge",
+    "cityId": "cache",
+    "name": "Hidden forestry shelter · Forest edge beside a bridge",
+    "description": "Fictionalized local position. Dense cover reduces both visibility and exposure.",
+    "terrainType": "vegetation",
+    "roadType": "forest road",
+    "concealment": 0.9,
+    "visibility": 0.45,
+    "approachDifficulty": 0.4,
+    "escapeDifficulty": 0.4,
+    "trafficProfile": 0.65,
+    "targetTypeWeights": {
+      "civilian": 1,
+      "armed": 0.5,
+      "heavy": 0.02
+    },
+    "factionPresence": {
+      "civilian": 1,
+      "federal": 0.3,
+      "ichkeria": 1.1,
+      "local": 0.25
+    },
+    "timeOfDayModifiers": {
+      "day": 1,
+      "night": 0.45
+    },
+    "historicalAvailability": 1999,
+    "riskLevel": 0.37,
+    "image": "/art/environment-23.png",
+    "specialModifiers": {
+      "mineSuitable": true,
+      "highGround": false,
+      "restrictedTraffic": false
+    }
+  }
+]

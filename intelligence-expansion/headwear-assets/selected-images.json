@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tsh4m-l",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-280a58fd-0083-4628-bfbd-e61a1cc58c5b.png",
+    "file": "public/art/item-tsh4m-l.png",
+    "promptId": "tsh4m-l"
+  },
+  {
+    "id": "sssh94-sfera-s",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-2c6dc51b-544c-4538-828b-c9dbe6ab1c39.png",
+    "file": "public/art/item-sssh94-sfera-s.png",
+    "promptId": "sssh94-sfera-s"
+  },
+  {
+    "id": "kiver-m",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-92380405-f65e-4b0f-b686-66b8f9e817a9.png",
+    "file": "public/art/item-kiver-m.png",
+    "promptId": "kiver-m"
+  },
+  {
+    "id": "pilotka-olive",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-d6d75ac4-b1fb-47e2-b055-f1ab37e9ee17.png",
+    "file": "public/art/item-pilotka-olive.png",
+    "promptId": "pilotka-olive"
+  },
+  {
+    "id": "cap-flora",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-bbf36c3c-e623-4529-932d-11f7b1a1943e.png",
+    "file": "public/art/item-cap-flora.png",
+    "promptId": "cap-flora"
+  },
+  {
+    "id": "ushanka-military-grey",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-6ba8f0b3-3822-4c8f-a070-2c8d89e0ff6b.png",
+    "file": "public/art/item-ushanka-military-grey.png",
+    "promptId": "ushanka-military-grey"
+  },
+  {
+    "id": "beanie-charcoal",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-826c7c0f-c565-4d0f-b801-644cf49f2df1.png",
+    "file": "public/art/item-beanie-charcoal.png",
+    "promptId": "beanie-charcoal"
+  },
+  {
+    "id": "beanie-surplus-olive",
+    "source": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-6f9c269c-4f7e-49bd-bc9d-8c44acb32aa8.png",
+    "file": "public/art/item-beanie-surplus-olive.png",
+    "promptId": "beanie-surplus-olive"
+  }
+]

@@ -1,0 +1,102 @@
+Weapon image credits — current olive-canvas set
+All eleven images are generated model representations, not historical photographs.
+
+public/art/item-mp443-grach-olive-v4.png
+Generated adaptation; photographic reference by Vitaly V. Kuzmin
+CC BY-SA 4.0 (generated adaptation of licensed reference)
+https://creativecommons.org/licenses/by-sa/4.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:9-мм_пистолет_Ярыгина_ПЯ_-_70-летию_победы_в_Сталинградской_битве_на_территории_ФГУП_%22ЦНИИТОЧМАШ%22_01.jpg
+
+public/art/item-gsh18-olive-v4.png
+Generated adaptation; photographic reference by Vitaly V. Kuzmin
+CC BY-SA 4.0 (generated adaptation of licensed reference)
+https://creativecommons.org/licenses/by-sa/4.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:GSh-18_pistol_at_Celebration_of_70th_anniversary_of_the_Victory_in_the_Battle_of_Stalingrad_in_TSNIITOCHMASH.jpg
+
+public/art/item-sr1-vektor-olive-v4.png
+Generated model image; exact variant checked against Modern Firearms photographs
+Project-generated model image; reference originals are not redistributed
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/sps-sr1-sr1m-eng/
+https://modernfirearms.net/userfiles/images/handguns/russia/hg25/1287755119.jpg
+https://modernfirearms.net/userfiles/images/handguns/russia/hg25/1287755126.jpg
+
+public/art/item-pm63-rak-olive-v4.png
+Generated model image; exact variant checked against Modern Firearms photographs
+Project-generated model image; reference originals are not redistributed
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://modernfirearms.net/en/submachine-guns/poland-submachine-guns/pm-63-eng/
+https://modernfirearms.net/userfiles/images/smg/smg41/pm63_1.jpg
+https://modernfirearms.net/userfiles/images/smg/smg41/pm63_2.jpg
+
+public/art/item-sks-olive-v4.png
+Generated model image; museum reference by Armémuseum (public domain)
+Project-generated model image; reference originals are not redistributed
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:SKS_-_Ryssland_-_AM.045810.jpg
+https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/simonov-sks-eng/
+https://collection.nam.ac.uk/detail.php?acc=1963-12-251--94
+
+public/art/item-tt33-olive-v4.png
+Generated adaptation; photographic reference by Michael Tsay
+CC BY-SA 4.0 (generated adaptation of licensed reference)
+https://creativecommons.org/licenses/by-sa/4.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:TT-33.JPG
+https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/
+https://modernfirearms.net/userfiles/images/handguns/russia/hg20/1287754672.jpg
+
+public/art/item-nagant-m1895-olive-v4.png
+Generated adaptation; photographic reference by Joe Mabel
+CC BY-SA 3.0 (generated adaptation of the licensed reference)
+https://creativecommons.org/licenses/by-sa/3.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:Soviet_M1895_revolver.jpg
+https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/nagan-obr-1895-eng/
+https://www.forgottenweapons.com/other-handguns/m1895-nagant/
+https://modernfirearms.net/userfiles/images/handguns/russia/revolver/1287753335.jpg
+
+public/art/item-vz61-skorpion-olive-v4.png
+Generated model image; reference by Land68 (CC0), with original variant checked against Modern Firearms
+Project-generated model image; reference originals are not redistributed
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:Sa_vz._61_%C5%A0korpion.jpg
+https://modernfirearms.net/en/submachine-guns/czech-republic-submachine-guns/skorpion-vz-61-eng/
+https://modernfirearms.net/userfiles/images/smg/smg26/sa61-2.jpg
+https://www.vhu.cz/samopal-vzor-61-armadni-technicky-magazin-c-11965/
+
+public/art/item-cz75-preb-olive-v4.png
+Generated adaptation; photographic reference by Vidiot savant
+CC BY-SA 3.0 (generated adaptation of the licensed reference)
+https://creativecommons.org/licenses/by-sa/3.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:1977_CZ-75.png
+https://modernfirearms.net/en/handguns/handguns-en/czech-republic-semi-automatic-pistols/cz-75-eng/
+https://modernfirearms.net/userfiles/images/handguns/czechoslovakia/hg51/1287752807.jpg
+https://www.czub.cz/download/2321/yearbook.pdf
+
+public/art/item-9a91-early-olive-v4.png
+Generated model image; exact variant checked against Modern Firearms photographs
+Project-generated model image; reference originals are not redistributed
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:9A-91.jpg
+https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/9a-91-eng/
+https://modernfirearms.net/userfiles/images/assault/as64/9a-91_1.jpg
+https://modernfirearms.net/userfiles/images/assault/as64/9a-91_2.jpg
+https://modernfirearms.net/userfiles/images/assault/as64/9a91.jpg
+
+public/art/item-pp19-bizon2-olive-v4.png
+Generated adaptation; photographic reference by Vitaly V. Kuzmin
+CC BY-SA 4.0 (generated adaptation of licensed reference)
+https://creativecommons.org/licenses/by-sa/4.0/
+New generated model image on military olive woven canvas; no historical-photo claim. Photographs were inspected as geometry references, originals are not the final catalog image.
+Reference sources: https://commons.wikimedia.org/wiki/File:PP-19_(348-05).jpg
+https://commons.wikimedia.org/wiki/File:PP-19_(348-17).jpg
+https://upload.wikimedia.org/wikipedia/commons/6/61/PP-19_%28348-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+https://upload.wikimedia.org/wikipedia/commons/b/bd/PP-19_%28348-17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+https://commons.wikimedia.org/wiki/File:PP-19_(348-01).jpg
+https://upload.wikimedia.org/wikipedia/commons/2/2e/PP-19_%28348-01%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+https://commons.wikimedia.org/wiki/File:PP-19_(348-03).jpg
+https://upload.wikimedia.org/wikipedia/commons/e/ec/PP-19_%28348-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original

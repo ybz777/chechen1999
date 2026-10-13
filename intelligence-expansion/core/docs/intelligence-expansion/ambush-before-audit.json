@@ -1,0 +1,44 @@
+{
+  "generated": {
+    "single-traveler": 239,
+    "workers": 204,
+    "civilian-van": 203,
+    "displaced-group": 211,
+    "livestock": 139,
+    "messenger": 181,
+    "foot-trader": 166,
+    "civilian-group": 235,
+    "shelter-family": 199,
+    "smuggler": 166,
+    "courier": 259,
+    "family-car": 215,
+    "irregular-group": 246,
+    "refugee-vehicle": 199,
+    "wounded-traveler": 138
+  },
+  "available": [
+    "courier",
+    "smuggler",
+    "irregular-group"
+  ],
+  "targets": [
+    {
+      "id": "courier",
+      "conversation": true,
+      "rep": 0,
+      "afterTalk": 1,
+      "afterRepeat": 2,
+      "resolved": false,
+      "remaining": 120
+    },
+    {
+      "id": "irregular-group",
+      "conversation": true,
+      "rep": 0,
+      "afterTalk": 1,
+      "afterRepeat": 2,
+      "resolved": false,
+      "remaining": 120
+    }
+  ]
+}

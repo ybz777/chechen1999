@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "bread",
+    "name": "Flatbread",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.3,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-bread.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "tin",
+    "name": "Tinned beans",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "image": "/art/item-tin.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian",
+      "federal"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "water",
+    "name": "Clean water · 1 L",
+    "aliases": [],
+    "category": "Water",
+    "subtype": "water",
+    "status": "existing",
+    "slot": null,
+    "weight": 1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-water.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "raw-water",
+    "name": "Untreated water",
+    "aliases": [],
+    "category": "Water",
+    "subtype": "Water",
+    "status": "existing",
+    "slot": null,
+    "weight": 1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "forest"
+    ],
+    "image": "/art/item-raw-water.png",
+    "imageValid": true,
+    "acquisition": [
+      "forest"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "bandage",
+    "name": "Sterile bandage",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "bandage",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical",
+      "federal"
+    ],
+    "image": "/art/item-bandage.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical",
+      "federal"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "medkit",
+    "name": "First aid kit",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "medical",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.6,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical",
+      "federal"
+    ],
+    "image": "/art/item-medkit.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical",
+      "federal"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "antibiotic",
+    "name": "Antibiotic course",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "medical",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical"
+    ],
+    "image": "/art/item-antibiotic.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "painkiller",
+    "name": "Analgesic tablets",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "medical",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.05,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical"
+    ],
+    "image": "/art/item-painkiller.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "knife",
+    "name": "Utility knife",
+    "aliases": [],
+    "category": "Melee",
+    "subtype": "melee",
+    "status": "existing",
+    "slot": "melee",
+    "weight": 0.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 9
+    },
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-knife.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "axe",
+    "name": "Wood axe",
+    "aliases": [],
+    "category": "Melee",
+    "subtype": "melee",
+    "status": "existing",
+    "slot": "melee",
+    "weight": 1.8,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 16
+    },
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian",
+      "forest"
+    ],
+    "image": "/art/item-axe.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian",
+      "forest"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "coat",
+    "name": "Wool coat",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 2,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-coat.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "flora",
+    "name": "Flora field uniform",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 1.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-flora.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "scarf",
+    "name": "Wool scarf",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "face",
+    "status": "existing",
+    "slot": "face",
+    "weight": 0.15,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-scarf.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "goggles",
+    "name": "Dust goggles",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "face",
+    "status": "existing",
+    "slot": "face",
+    "weight": 0.2,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "mechanic"
+    ],
+    "image": "/art/item-goggles.png",
+    "imageValid": true,
+    "acquisition": [
+      "mechanic"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "bag",
+    "name": "Canvas rucksack",
+    "aliases": [],
+    "category": "Backpack",
+    "subtype": "backpack",
+    "status": "existing",
+    "slot": "backpack",
+    "weight": 0.9,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-bag.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "large-bag",
+    "name": "Expedition pack",
+    "aliases": [],
+    "category": "Backpack",
+    "subtype": "backpack",
+    "status": "existing",
+    "slot": "backpack",
+    "weight": 1.6,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-large-bag.png",
+    "imageValid": true,
+    "acquisition": [
+      "specialist"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "ssh68",
+    "name": "SSh-68 steel helmet",
+    "aliases": [],
+    "category": "Protection",
+    "subtype": "head",
+    "status": "existing",
+    "slot": "head",
+    "weight": 1.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "armorTier": 1,
+      "coverage": [
+        "head"
+      ]
+    },
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-ssh68.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "6b5",
+    "name": "6B5 body armor",
+    "aliases": [],
+    "category": "Protection",
+    "subtype": "armor",
+    "status": "existing",
+    "slot": "armor",
+    "weight": 8.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "armorTier": 2,
+      "coverage": [
+        "torso"
+      ]
+    },
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-6b5-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "6b23",
+    "name": "6B23 body armor",
+    "aliases": [],
+    "category": "Protection",
+    "subtype": "armor",
+    "status": "existing",
+    "slot": "armor",
+    "weight": 7.9,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "armorTier": 3,
+      "coverage": [
+        "torso"
+      ]
+    },
+    "ammo": null,
+    "earliestYear": 2004,
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-6b23-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "pm",
+    "name": "Makarov PM",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "sidearm",
+    "status": "existing",
+    "slot": "sidearm",
+    "weight": 0.73,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 20,
+      "range": 40,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "9x18",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-pm.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "aps",
+    "name": "Stechkin APS",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "sidearm",
+    "status": "existing",
+    "slot": "sidearm",
+    "weight": 1.22,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 23,
+      "range": 40,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "9x18",
+    "earliestYear": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-aps.png",
+    "imageValid": true,
+    "acquisition": [
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "akm",
+    "name": "AKM",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3.1,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 32,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "762x39",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-akm.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "akms",
+    "name": "AKMS",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 32,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "762x39",
+    "earliestYear": 1999,
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-akms-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "ak74",
+    "name": "AK-74",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 30,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "image": "/art/item-ak74.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "aks74",
+    "name": "AKS-74",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 30,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "image": "/art/item-aks74.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "ak74m",
+    "name": "AK-74M",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3.6,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 31,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-ak74m.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "aks74u",
+    "name": "AKS-74U",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 2.7,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 26,
+      "range": 150,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-aks74u.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "svd",
+    "name": "Dragunov SVD",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 4.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 48,
+      "range": 600,
+      "precision": 0.84,
+      "reliability": 0.97
+    },
+    "ammo": "762r",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-svd.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "mosin",
+    "name": "Mosin–Nagant",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 4,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 39,
+      "range": 450,
+      "precision": 0.8,
+      "reliability": 0.985
+    },
+    "ammo": "762r",
+    "earliestYear": 1999,
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-mosin.png",
+    "imageValid": true,
+    "acquisition": [
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "rpk74",
+    "name": "RPK-74",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 4.7,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 36,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-rpk74.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "pkm",
+    "name": "PKM",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 7.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 41,
+      "range": 300,
+      "precision": 0.72,
+      "reliability": 0.97
+    },
+    "ammo": "762r",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-pkm.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "shotgun",
+    "name": "Double-barrel hunting shotgun",
+    "aliases": [],
+    "category": "Weapon",
+    "subtype": "primary",
+    "status": "existing",
+    "slot": "primary",
+    "weight": 3.1,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 28,
+      "range": 300,
+      "precision": 0.62,
+      "reliability": 0.97
+    },
+    "ammo": "12g",
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-shotgun.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "9x18",
+    "name": "9×18 mm cartridges",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.01,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-9x18.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "762x39",
+    "name": "7.62×39 mm cartridges",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.016,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762x39.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "545",
+    "name": "5.45×39 mm cartridges",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.011,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-545.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "762r",
+    "name": "7.62×54R cartridges",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.024,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762r.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "12g",
+    "name": "12-gauge shells",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.04,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-12g.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "rgd5",
+    "name": "RGD-5 grenade",
+    "aliases": [],
+    "category": "Explosive",
+    "subtype": "Explosive",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.31,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "image": "/art/item-rgd5.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "rpg7",
+    "name": "RPG-7 launcher",
+    "aliases": [],
+    "category": "Launcher",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 6.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 75
+    },
+    "ammo": "pg7",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "image": "/art/item-rpg7.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "pg7",
+    "name": "PG-7 rocket",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 2.2,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "image": "/art/item-pg7.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "gp25",
+    "name": "GP-25 launcher",
+    "aliases": [],
+    "category": "Launcher",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 1.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {
+      "damage": 45
+    },
+    "ammo": "vog25",
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-gp25.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "vog25",
+    "name": "VOG-25 round",
+    "aliases": [],
+    "category": "Ammunition",
+    "subtype": "Ammunition",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.25,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-vog25-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "toolkit",
+    "name": "Mechanic’s toolkit",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 2.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "mechanic"
+    ],
+    "image": "/art/item-toolkit.png",
+    "imageValid": true,
+    "acquisition": [
+      "mechanic"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "scrap",
+    "name": "Salvaged metal",
+    "aliases": [],
+    "category": "Materials",
+    "subtype": "Materials",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.8,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "mechanic",
+      "industrial"
+    ],
+    "image": "/art/item-scrap-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "mechanic",
+      "industrial"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "cloth",
+    "name": "Clean cloth",
+    "aliases": [],
+    "category": "Materials",
+    "subtype": "Materials",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.2,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-cloth-v2.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "fuel",
+    "name": "Petrol · 1 L",
+    "aliases": [],
+    "category": "Fuel",
+    "subtype": "Fuel",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.75,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "mechanic"
+    ],
+    "image": "/art/item-fuel.png",
+    "imageValid": true,
+    "acquisition": [
+      "mechanic"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "filter",
+    "name": "Water filter",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 0.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "image": "/art/item-filter.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian",
+      "specialist"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "matches",
+    "name": "Dry matches",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "Tools",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.02,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-matches.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "pot",
+    "name": "Cooking pot",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "Tools",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.6,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-pot.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "torch",
+    "name": "Battery torch",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 0.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-torch.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "battery",
+    "name": "Dry batteries",
+    "aliases": [],
+    "category": "Materials",
+    "subtype": "Materials",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-battery.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "radio",
+    "name": "Portable receiver",
+    "aliases": [],
+    "category": "Communications",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 0.7,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-radio.png",
+    "imageValid": true,
+    "acquisition": [
+      "specialist"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "map",
+    "name": "Regional paper map",
+    "aliases": [],
+    "category": "Documents",
+    "subtype": "Documents",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.05,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-map.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "papers",
+    "name": "Identity papers",
+    "aliases": [],
+    "category": "Documents",
+    "subtype": "Documents",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.02,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-papers.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "letter",
+    "name": "Sealed family letter",
+    "aliases": [],
+    "category": "Quest",
+    "subtype": "Quest",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.01,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-letter.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "watch",
+    "name": "Mechanical watch",
+    "aliases": [],
+    "category": "Valuables",
+    "subtype": "Valuables",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-watch.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "soap",
+    "name": "Laundry soap",
+    "aliases": [],
+    "category": "Supplies",
+    "subtype": "Supplies",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-soap.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "blanket",
+    "name": "Wool blanket",
+    "aliases": [],
+    "category": "Supplies",
+    "subtype": "Supplies",
+    "status": "existing",
+    "slot": null,
+    "weight": 1.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-blanket.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "rope",
+    "name": "Climbing rope",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "Tools",
+    "status": "existing",
+    "slot": null,
+    "weight": 1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "forest",
+      "specialist"
+    ],
+    "image": "/art/item-rope.png",
+    "imageValid": true,
+    "acquisition": [
+      "forest",
+      "specialist"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "boots",
+    "name": "Leather boots",
+    "aliases": [],
+    "category": "Supplies",
+    "subtype": "footwear",
+    "status": "existing",
+    "slot": "footwear",
+    "weight": 1.2,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-boots.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "tea",
+    "name": "Loose black tea",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "Food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-tea.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar packet",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.2,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-sugar.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "rice",
+    "name": "Dry rice",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-rice.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "splint",
+    "name": "Wooden splint",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "medical",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.4,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical"
+    ],
+    "image": "/art/item-splint.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "wire",
+    "name": "Copper wire",
+    "aliases": [],
+    "category": "Materials",
+    "subtype": "Materials",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.2,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "industrial",
+      "mechanic"
+    ],
+    "image": "/art/item-wire.png",
+    "imageValid": true,
+    "acquisition": [
+      "industrial",
+      "mechanic"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "spares",
+    "name": "Vehicle spares",
+    "aliases": [],
+    "category": "Materials",
+    "subtype": "Materials",
+    "status": "existing",
+    "slot": null,
+    "weight": 1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "mechanic"
+    ],
+    "image": "/art/item-spares.png",
+    "imageValid": true,
+    "acquisition": [
+      "mechanic"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "compass",
+    "name": "Field compass",
+    "aliases": [],
+    "category": "Tools",
+    "subtype": "utility",
+    "status": "existing",
+    "slot": "utility",
+    "weight": 0.1,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "specialist",
+      "federal"
+    ],
+    "image": "/art/item-compass.png",
+    "imageValid": true,
+    "acquisition": [
+      "specialist",
+      "federal"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "ration",
+    "name": "Field ration",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.8,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal"
+    ],
+    "image": "/art/item-ration.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal"
+    ],
+    "verification": "Approximation: exact 1999 ration format, package and contents are unverified"
+  },
+  {
+    "id": "gauze",
+    "name": "Gauze roll",
+    "aliases": [],
+    "category": "Medical",
+    "subtype": "bandage",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "medical"
+    ],
+    "image": "/art/item-gauze.png",
+    "imageValid": true,
+    "acquisition": [
+      "medical"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "rye",
+    "name": "Rye bread",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.4,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-rye.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "potatoes",
+    "name": "Raw potatoes",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "Food",
+    "status": "existing",
+    "slot": null,
+    "weight": 1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-potatoes.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.9,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-cabbage.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "carrots",
+    "name": "Carrots",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.4,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-carrots.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "onions",
+    "name": "Onions",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.3,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-onions.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "beets",
+    "name": "Raw beets",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "Food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-beets.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "buckwheat",
+    "name": "Prepared buckwheat porridge",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.4,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-buckwheat.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "pickle",
+    "name": "Pickled cucumbers",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.45,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-pickle.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "fish-tin",
+    "name": "Canned fish",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.25,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-fish-tin.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "eggs",
+    "name": "Raw eggs",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "Food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.24,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-eggs.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "kefir",
+    "name": "Kefir",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-kefir.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "galnash",
+    "name": "Zhizhig-galnash · prepared meal",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.65,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-galnash.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "chocolate",
+    "name": "Alyonka-style milk chocolate · original wrapper",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.1,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-chocolate.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Brand category predates 1999; original wrapper is deliberately not an exact historical package"
+  },
+  {
+    "id": "wafers",
+    "name": "Vanilla wafers",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.15,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-wafers.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "shirt",
+    "name": "Cotton shirt",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-shirt.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "trousers",
+    "name": "Wool trousers",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.6,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-trousers.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "skirt",
+    "name": "Long wool skirt",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-skirt.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "dress",
+    "name": "Patterned cotton dress",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-dress.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "sweater",
+    "name": "Patched wool sweater",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.6,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-sweater.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "work-coat",
+    "name": "Mechanic work clothes",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 1.1,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-work-coat.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "medical-coat",
+    "name": "Medical work coat",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-medical-coat.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "padded-jacket",
+    "name": "Quilted winter jacket",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 1.3,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-padded-jacket.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "felt-boots",
+    "name": "Valenki felt boots",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "footwear",
+    "status": "existing",
+    "slot": "footwear",
+    "weight": 1.2,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-felt-boots.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "child-coat",
+    "name": "Child-sized winter coat · trade good",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "Clothing",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.5,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-child-coat.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "elderly-cardigan",
+    "name": "Hand-knit cardigan",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 0.6,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-elderly-cardigan.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "gloves",
+    "name": "Patched wool gloves",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "hands",
+    "status": "existing",
+    "slot": "hands",
+    "weight": 0.12,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-gloves.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "headscarf",
+    "name": "Wool headscarf",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "face",
+    "status": "existing",
+    "slot": "face",
+    "weight": 0.15,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-headscarf.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "ushanka",
+    "name": "Civilian ushanka",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "head",
+    "status": "existing",
+    "slot": "head",
+    "weight": 0.25,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-ushanka.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "mag-akm",
+    "name": "AKM steel magazine",
+    "aliases": [],
+    "category": "Magazine",
+    "subtype": "Magazine",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.33,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": "762x39",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-mag-akm.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "mag-ak74",
+    "name": "AK-74 magazine",
+    "aliases": [],
+    "category": "Magazine",
+    "subtype": "Magazine",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.23,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": "545",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-mag-ak74.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "mag-svd",
+    "name": "SVD ten-round magazine",
+    "aliases": [],
+    "category": "Magazine",
+    "subtype": "Magazine",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.2,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": "762r",
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-mag-svd.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period model or family researched; individual local distribution and simulation properties are approximations"
+  },
+  {
+    "id": "afghanka",
+    "name": "M88 field uniform",
+    "aliases": [],
+    "category": "Clothing",
+    "subtype": "clothing",
+    "status": "existing",
+    "slot": "clothing",
+    "weight": 1.5,
+    "stack": false,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-afghanka.png",
+    "imageValid": true,
+    "acquisition": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "condensed-milk",
+    "name": "Sweetened condensed milk",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.4,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-condensed-milk.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  },
+  {
+    "id": "hardtack",
+    "name": "Galety crackers",
+    "aliases": [],
+    "category": "Food",
+    "subtype": "food",
+    "status": "existing",
+    "slot": null,
+    "weight": 0.2,
+    "stack": true,
+    "condition": "0–100 persists; equipment wear under combat",
+    "statistics": {},
+    "ammo": null,
+    "earliestYear": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-hardtack.png",
+    "imageValid": true,
+    "acquisition": [
+      "civilian"
+    ],
+    "verification": "Period category / fictional acquisition, price and survival properties"
+  }
+]

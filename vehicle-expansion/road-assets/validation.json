@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-10-13",
+  "generatedFinalFiles": 5,
+  "allValidPNG": true,
+  "all1536x1024": true,
+  "allHashesVerified": true,
+  "allHashesUnique": true,
+  "distinctFromOtherCanonicalArt": true,
+  "visualReviewComplete": true,
+  "sourcePhotosPackaged": false,
+  "actualGameSourceEdits": 0,
+  "notVerifiedHere": [
+    "Integrated event UI",
+    "Fuel mechanics",
+    "Travel-state logic",
+    "Full production build and test suite"
+  ]
+}

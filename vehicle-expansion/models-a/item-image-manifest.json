@@ -1,0 +1,99 @@
+[
+  {
+    "itemId": "vehicle-lada2106",
+    "name": "Lada 2106 · 1.6-litre sedan",
+    "path": "/art/item-vehicle-lada2106.png",
+    "exists": true,
+    "sha256": "f36f777709b7e405683880761f22148c7bc0494c6211aa7d3a30dedc514c42c1",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2699449,
+    "source": "Built-in OpenAI ImageGen, real photograph-guided new generation",
+    "sourceReference": [
+      "https://commons.wikimedia.org/wiki/File:1992_Lada_2106_with_yellow_headlights.jpg",
+      "https://commons.wikimedia.org/wiki/File:1992_Lada_2106.jpg"
+    ],
+    "imageType": "Reference-guided catalog illustration, not archival photograph",
+    "license": "Generated artwork with conservative CC BY-SA 4.0 reference attribution/adaptation notice; see LICENSE-ART.md",
+    "referenceAuthors": [
+      "Elveres",
+      "Elveres"
+    ],
+    "referenceLicenses": [
+      "CC BY-SA 4.0",
+      "CC BY-SA 4.0"
+    ],
+    "technicalReferences": [
+      "https://djvu.online/file/hIkezOpUWFBAj",
+      "https://www.tbilisiautomuseum.com/geo/vaz2106/"
+    ],
+    "generatedOutput": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-cce88540-0706-4454-bcc5-323736c93af4.png",
+    "visualQA": "Viewed actual selected PNG: entire four-door sedan, paired round headlights, quarter lights, steel wheels and chrome bumper visible; clear headlights replace modified yellow reference lamps; no text/logos/people; military olive canvas backdrop.",
+    "rendering": "Use contain; preserve 3:2 aspect ratio. Root verifies runtime panels.",
+    "missing": false
+  },
+  {
+    "itemId": "vehicle-uaz469",
+    "name": "UAZ-469 · military soft-top",
+    "path": "/art/item-vehicle-uaz469.png",
+    "exists": true,
+    "sha256": "a13c6dd11c1260598098d9b2c5298c5b4161f38640eb19612ea227d3b9c693cb",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2237093,
+    "source": "Built-in OpenAI ImageGen, real photograph-guided new generation",
+    "sourceReference": [
+      "https://commons.wikimedia.org/wiki/File:UAZ-469_in_UAZ_museum.jpg"
+    ],
+    "imageType": "Reference-guided catalog illustration, not archival photograph",
+    "license": "Generated artwork with conservative CC BY-SA 4.0 reference attribution/adaptation notice; see LICENSE-ART.md",
+    "referenceAuthors": [
+      "Vadim Kondratyev"
+    ],
+    "referenceLicenses": [
+      "CC BY-SA 4.0"
+    ],
+    "technicalReferences": [
+      "https://www.uazbuka.ru/lib/ruk469/UAZ-469_1977.pdf",
+      "https://www.uaz.ru/company/history",
+      "https://www.uaz.ru/blog/news/yubilej-goda-na-uaze"
+    ],
+    "generatedOutput": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-627b63f5-5146-499e-ac01-d1d14f4e325a.png",
+    "visualQA": "Viewed actual selected PNG after final correction: original soft-top four-door geared-axle silhouette, split screen/top wipers, correct horizontal grille openings and rear spare visible. Tiny first-generation badge removed; final upper mesh is plain. No text/logos/people; military olive canvas backdrop.",
+    "rendering": "Use contain; preserve 3:2 aspect ratio. Root verifies runtime panels.",
+    "missing": false
+  },
+  {
+    "itemId": "vehicle-gaz69",
+    "name": "GAZ-69 · two-door utility 4×4",
+    "path": "/art/item-vehicle-gaz69.png",
+    "exists": true,
+    "sha256": "a6625f5df0f6859e85f96e896e6363c52a16c9e374f6b1a5a9f61d1ce7bfd683",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2625879,
+    "source": "Built-in OpenAI ImageGen, real photograph-guided new generation",
+    "sourceReference": [
+      "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B7-69.JPG"
+    ],
+    "imageType": "Reference-guided catalog illustration, not archival photograph",
+    "license": "Generated artwork with conservative CC BY-SA 4.0 reference attribution/adaptation notice; see LICENSE-ART.md",
+    "referenceAuthors": [
+      "Sergey Korovkin 84"
+    ],
+    "referenceLicenses": [
+      "CC BY-SA 4.0"
+    ],
+    "technicalReferences": [
+      "https://www.sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/002.htm",
+      "https://sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/011.htm",
+      "https://www.sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/101.htm",
+      "https://uazbuka.ru/lib/history/gaz69.pdf",
+      "https://life.uaz.ru/upload/iblock/1a1/1a1b51f40b12ea697a245c967befde17.pdf"
+    ],
+    "generatedOutput": "C:/Users/aaron/.codex/generated_images/01a13438-9c0c-7f90-95b3-4a5e66fcde32/exec-2731cdeb-c289-4230-9fe9-bc2816b48bae.png",
+    "visualQA": "Viewed actual selected PNG: two-door short utility silhouette, left-side spare, vertical grille, separate rounded fenders, split screen/top wipers and khaki canvas cover visible. Modern sticker and extra spotlight omitted. No text/logos/people; military olive canvas backdrop.",
+    "rendering": "Use contain; preserve 3:2 aspect ratio. Root verifies runtime panels.",
+    "missing": false
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "sks": {
+    "url": "https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/simonov-sks-eng/",
+    "status": 200,
+    "photos": []
+  },
+  "9a91": {
+    "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/9a-91-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/assault/as64/9a91.jpg",
+      "/userfiles/images/assault/as64/9a-91_1.jpg",
+      "/userfiles/images/assault/as64/9a-91_2.jpg",
+      "/userfiles/images/assault/as64/9a-91_3.jpg"
+    ]
+  },
+  "tt33": {
+    "url": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/handguns/russia/hg20/1287754672.jpg",
+      "/userfiles/images/handguns/russia/hg20/1287754680.jpg",
+      "/userfiles/images/handguns/russia/hg20/1287754687.jpg",
+      "/userfiles/images/handguns/russia/hg20/1287754695.jpg"
+    ]
+  },
+  "skorpion": {
+    "url": "https://modernfirearms.net/en/submachine-guns/czech-republic-submachine-guns/skorpion-vz-61-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/smg/smg26/sa61-1.jpg",
+      "/userfiles/images/smg/smg26/sa61-2.jpg",
+      "/userfiles/images/smg/smg26/sa61-68.jpg",
+      "/userfiles/images/smg/smg26/sa61-83.jpg",
+      "/userfiles/images/smg/smg26/sa61-361.jpg"
+    ]
+  },
+  "pm63": {
+    "url": "https://modernfirearms.net/en/submachine-guns/poland-submachine-guns/pm-63-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/smg/smg41/pm63_1.jpg",
+      "/userfiles/images/smg/smg41/pm63_2.jpg"
+    ]
+  },
+  "nagant1895": {
+    "url": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/nagan-obr-1895-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/handguns/russia/revolver/1287753335.jpg",
+      "/userfiles/images/handguns/russia/revolver/1287753359.jpg"
+    ]
+  },
+  "cz75": {
+    "url": "https://modernfirearms.net/en/handguns/handguns-en/czech-republic-semi-automatic-pistols/cz-75-eng/",
+    "status": 200,
+    "photos": [
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752807.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752814.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752822.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752831.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752839.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752847.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752856.jpg",
+      "/userfiles/images/handguns/czechoslovakia/hg51/1287752864.jpg"
+    ]
+  }
+}

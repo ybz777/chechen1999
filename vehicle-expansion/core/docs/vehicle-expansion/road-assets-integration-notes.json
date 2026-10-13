@@ -1,0 +1,15 @@
+{
+  "assetsOnly": true,
+  "actualSourceEdits": 0,
+  "copy": "public/art/*.png only",
+  "artJobs": "IDs correspond directly to event IDs; item-fuel-diesel is the canonical item art job. Preserve these paths in event/image data and art override jobs.",
+  "fuelItem": {
+    "id": "fuel-diesel",
+    "image": "/art/item-fuel-diesel.png",
+    "tradeUnit": "1 litre",
+    "warning": "Illustrative20Lcan does not grant20Lfuel, an extra container item or storage capacity; physical item weight is controlled by1Lfuel data."
+  },
+  "rendering": "Retain contain/object-fit and aspect ratio. The four event images have cinematic environmental composition; diesel is isolated catalog product art.",
+  "thirdPartyReferences": "No third-party photographs in public. Everything under references/ is research-only; exclude from packaged runtime assets.",
+  "verification": "Final local pixels reviewed and PNG/hash checks performed. Parent must perform integrated UI/event/fuel tests."
+}

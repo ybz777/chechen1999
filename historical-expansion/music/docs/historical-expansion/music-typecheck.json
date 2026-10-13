@@ -1,0 +1,12 @@
+{
+  "modules": [
+    "Audio.tsx",
+    "recordedMusic.ts",
+    "CombatSounds.tsx",
+    "combatAudio.ts"
+  ],
+  "result": "passed",
+  "diagnostics": [],
+  "checkedAt": "2026-10-13T05:04:11Z",
+  "method": "TypeScript 5.9.3 strict compiler program against actual project options and current staged game types."
+}

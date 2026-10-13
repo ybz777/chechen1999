@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-10-13",
+  "scope": "Staged records and final images",
+  "checks": {
+    "expectedModelCount": 3,
+    "actualModelCount": 3,
+    "uniqueIds": true,
+    "uniqueImagePaths": true,
+    "uniqueImageHashes": true,
+    "allImages1536x1024": true,
+    "allFilesValidPng": true,
+    "categoryVehicle": true,
+    "nonportableWeightZero": true,
+    "noEquipmentSlot": true,
+    "correctFuelMapping": true,
+    "historicalMaximumSeparateFromGameAverage": true,
+    "seatingDocumented": {
+      "vehicle-gaz66": 2,
+      "vehicle-uaz452": 11,
+      "vehicle-btr80": 10
+    },
+    "visuallyInspectedFinalSavedImages": true,
+    "noRuntimeSourceEditsPerformed": true
+  },
+  "caveats": [
+    "BTR curbKg is an explicitly labeled gameplay estimate.",
+    "The final images were inspected as files. Actual catalog, merchant, travel and equipment rendering plus runtime tests/build are owned by the parent and were not run in this staging task."
+  ],
+  "images": [
+    {
+      "itemId": "vehicle-gaz66",
+      "path": "/art/item-vehicle-gaz66.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2455179,
+      "sha256": "233fce1c6180ebc045c25ba0a8a9ac6c5d52a1f566f787e4380be29954b4a619"
+    },
+    {
+      "itemId": "vehicle-uaz452",
+      "path": "/art/item-vehicle-uaz452.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2359916,
+      "sha256": "e076e08335541749ec3b4dad4885d8a68d90b9714e48106774b316446cbaf512"
+    },
+    {
+      "itemId": "vehicle-btr80",
+      "path": "/art/item-vehicle-btr80.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2240895,
+      "sha256": "bc4d303beb2096d52354e0a77222bf55d4f51e7b50ea442b20c8dcfcf1032e5e"
+    }
+  ]
+}

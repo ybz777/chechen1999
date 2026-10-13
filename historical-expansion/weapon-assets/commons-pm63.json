@@ -1,0 +1,63 @@
+{
+  "continue": {
+    "iistart": "2005-06-15T09:14:58Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": {
+      "187481": {
+        "pageid": 187481,
+        "ns": 6,
+        "title": "File:Submachine gun wz63.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 55989,
+            "width": 609,
+            "height": 281,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Submachine_gun_wz63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Submachine_gun_wz63.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=187481",
+            "sha1": "1ff87e85f130bc5271dec164d9f454d91c0485d7",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-10 13:11:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Submachine gun wz63",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Files with no machine-readable source|Media missing infobox template|Attribution only license|PM-63",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Attribution",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

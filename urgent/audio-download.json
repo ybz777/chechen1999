@@ -1,0 +1,292 @@
+[
+  {
+    "id": "urban",
+    "creator": "cynthia_1968",
+    "num": 578150,
+    "title": "Morning birds urban city ambience",
+    "contexts": [
+      "urban exterior"
+    ],
+    "duration": 59.625,
+    "source": "https://freesound.org/people/cynthia_1968/sounds/578150/",
+    "path": "/audio/recorded-urban.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "cynthia_1968",
+    "credit": "Morning birds urban city ambience — cynthia_1968, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "forest",
+    "creator": "deadrobotmusic",
+    "num": 687053,
+    "title": "Forest Ambience 1",
+    "contexts": [
+      "forest",
+      "base outdoors"
+    ],
+    "duration": 50.149,
+    "source": "https://freesound.org/people/deadrobotmusic/sounds/687053/",
+    "path": "/audio/recorded-forest.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "deadrobotmusic",
+    "credit": "Forest Ambience 1 — deadrobotmusic, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "rural",
+    "creator": "nickmaysoundmusic",
+    "num": 523374,
+    "title": "Open field winds summer ambience",
+    "contexts": [
+      "rural daylight in warmer months"
+    ],
+    "duration": 27.85,
+    "source": "https://freesound.org/people/nickmaysoundmusic/sounds/523374/",
+    "path": "/audio/recorded-rural.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "nickmaysoundmusic",
+    "credit": "Open field winds summer ambience — nickmaysoundmusic, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "mountain",
+    "creator": "kyles",
+    "num": 454092,
+    "title": "Mountain wind heavy strong gusts Swiss Alps",
+    "contexts": [
+      "mountain",
+      "cold rural routes"
+    ],
+    "duration": 171.223,
+    "source": "https://freesound.org/people/kyles/sounds/454092/",
+    "path": "/audio/recorded-mountain.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "kyles",
+    "credit": "Mountain wind heavy strong gusts Swiss Alps — kyles, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "market",
+    "creator": "SamuelGremaud",
+    "num": 544338,
+    "title": "Market at Sault",
+    "contexts": [
+      "market"
+    ],
+    "duration": 93.113,
+    "source": "https://freesound.org/people/SamuelGremaud/sounds/544338/",
+    "path": "/audio/recorded-market.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "SamuelGremaud",
+    "credit": "Market at Sault — SamuelGremaud, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "room",
+    "creator": "Kinoton",
+    "num": 558840,
+    "title": "Room tone corridor howling wind",
+    "contexts": [
+      "shelter",
+      "clinic",
+      "base interior"
+    ],
+    "duration": 140,
+    "source": "https://freesound.org/people/Kinoton/sounds/558840/",
+    "path": "/audio/recorded-room.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "Kinoton",
+    "credit": "Room tone corridor howling wind — Kinoton, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "vehicle",
+    "creator": "TRP",
+    "num": 616598,
+    "title": "Car engine idle variations Blyth",
+    "contexts": [
+      "vehicle travel"
+    ],
+    "duration": 52.938,
+    "source": "https://freesound.org/people/TRP/sounds/616598/",
+    "path": "/audio/recorded-vehicle.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "TRP",
+    "credit": "Car engine idle variations Blyth — TRP, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "rain",
+    "creator": "SamuelGremaud",
+    "num": 522573,
+    "title": "Rain 2 Le Mans",
+    "contexts": [
+      "rain weather"
+    ],
+    "duration": 50.187,
+    "source": "https://freesound.org/people/SamuelGremaud/sounds/522573/",
+    "path": "/audio/recorded-rain.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "SamuelGremaud",
+    "credit": "Rain 2 Le Mans — SamuelGremaud, Freesound, CC0",
+    "type": "ambience",
+    "notHistorical": true
+  },
+  {
+    "id": "click-1",
+    "creator": "DeWildAshDev",
+    "num": 858919,
+    "title": "Button Click: physical object foley",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 0.847,
+    "source": "https://freesound.org/people/DeWildAshDev/sounds/858919/",
+    "path": "/audio/recorded-click-1.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "DeWildAshDev",
+    "credit": "Button Click: physical object foley — DeWildAshDev, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  },
+  {
+    "id": "click-2",
+    "creator": "FOSSarts",
+    "num": 740266,
+    "title": "Soft button click 1: jewelry cleaner",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 3.138,
+    "source": "https://freesound.org/people/FOSSarts/sounds/740266/",
+    "path": "/audio/recorded-click-2.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "FOSSarts",
+    "credit": "Soft button click 1: jewelry cleaner — FOSSarts, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  },
+  {
+    "id": "click-3",
+    "creator": "Joao_Janz",
+    "num": 477516,
+    "title": "Amplifier Snap Button 1_6",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 0.47,
+    "source": "https://freesound.org/people/Joao_Janz/sounds/477516/",
+    "path": "/audio/recorded-click-3.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "Joao_Janz",
+    "credit": "Amplifier Snap Button 1_6 — Joao_Janz, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  },
+  {
+    "id": "click-4",
+    "creator": "KieMae",
+    "num": 761863,
+    "title": "Button Click: portable charger",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 1.649,
+    "source": "https://freesound.org/people/KieMae/sounds/761863/",
+    "path": "/audio/recorded-click-4.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "KieMae",
+    "credit": "Button Click: portable charger — KieMae, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  },
+  {
+    "id": "click-5",
+    "creator": "Coral_Island_Studios",
+    "num": 277652,
+    "title": "Button 3: physical button recording",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 0.828,
+    "source": "https://freesound.org/people/Coral_Island_Studios/sounds/277652/",
+    "path": "/audio/recorded-click-5.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "Coral_Island_Studios",
+    "credit": "Button 3: physical button recording — Coral_Island_Studios, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  },
+  {
+    "id": "click-6",
+    "creator": "WilliamRBX",
+    "num": 686557,
+    "title": "Button Click: ECM-DS70P recording",
+    "contexts": [
+      "UI click",
+      "notifications"
+    ],
+    "duration": 0.042,
+    "source": "https://freesound.org/people/WilliamRBX/sounds/686557/",
+    "path": "/audio/recorded-click-6.mp3",
+    "format": "MP3 (Freesound public HQ transcoding of the existing recording)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rights": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+    "performer": "WilliamRBX",
+    "credit": "Button Click: ECM-DS70P recording — WilliamRBX, Freesound, CC0",
+    "type": "sfx",
+    "notHistorical": true
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "preparedAt": "2026-10-13",
+  "scope": ["vehicle-lada2106", "vehicle-uaz469", "vehicle-gaz69"],
+  "sharedConventions": {
+    "fuelId": "fuel",
+    "fuelRecord": "Existing Petrol · 1 L, reused without a duplicate",
+    "year": "1999 catalog availability, distinct from actual introductionYear",
+    "passengers": "Total occupants including driver",
+    "cargoKg": "Conservative baggage with every seat occupied",
+    "roadSpeed": "Game effective moving average in km/h before terrain factor, not a historical technical specification",
+    "litresPerKm": "Game mixed worn-vehicle consumption estimate, distinct from source control tests",
+    "terrain": "Game design factors requiring a traversable route; not an ability to cross arbitrary terrain",
+    "availability": "Period plausibility does not prove ownership by a particular conflict faction"
+  },
+  "models": [
+    {
+      "itemId": "vehicle-lada2106",
+      "exactModel": "Carbureted 1.6-litre VAZ-2106/Lada 1600 four-door sedan",
+      "technicalSources": [
+        {"url": "https://djvu.online/file/hIkezOpUWFBAj", "title": "VAZ-2106 technical maintenance and repair manual, ISBN 5-9698-0089-9", "kind": "Reproduction of printed technical workshop reference", "locators": ["Technical characteristics table, VAZ-2106 1.6 column", "Appendix 4, fill capacities and fuel"], "claims": ["Five seats", "1035 kg curb, 400 kg payload in this edition", "150 km/h with driver and one passenger; 148 km/h fully laden", "39 litre petrol tank", "AI-91/AI-93 petrol"]},
+        {"url": "https://www.tbilisiautomuseum.com/geo/vaz2106/", "title": "Tbilisi Auto Museum VAZ-2106/Lada 1600 collection record", "kind": "Museum collection source", "claims": ["1976 introduction", "Four-door sedan, five seats", "4166 × 1611 × 1440 mm", "39 litres", "10.5 L/100 km mixed consumption"]}
+      ],
+      "uncertainty": ["Museum table gives 1040 kg and 155 km/h; selected technical manual gives 1035 kg and 150. Values vary with year/configuration; catalog uses the conservative older selected variant.", "1992 survivor reference has modified yellow headlamps; generation uses ordinary clear headlights.", "No specific Chechnya owner or unit is asserted."],
+      "gameEstimates": {"roadSpeed": 32, "litresPerKm": 0.11, "cargoKg": 50, "reason": "Cautious effective road pace and slightly higher than museum mixed-consumption reference; fully occupied luggage allowance is conservative."},
+      "visualFeatures": ["Four round headlights in two paired black rectangular surrounds", "Four-door saloon and front quarter lights", "Fine rectangular mesh grille and slim chrome bumper", "Narrow period steel wheels", "Ivory paint and ordinary clear headlamp lenses"],
+      "referencePhotos": [
+        {"url": "https://commons.wikimedia.org/wiki/File:1992_Lada_2106_with_yellow_headlights.jpg", "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/1992_Lada_2106_with_yellow_headlights.jpg", "localPath": "references/lada2106-front-reference.jpg", "author": "Elveres", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "inspectedBeforeGeneration": true},
+        {"url": "https://commons.wikimedia.org/wiki/File:1992_Lada_2106.jpg", "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1992_Lada_2106.jpg", "localPath": "references/lada2106-reference.jpg", "author": "Elveres", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "inspectedBeforeGeneration": true}
+      ]
+    },
+    {
+      "itemId": "vehicle-uaz469",
+      "exactModel": "Original UAZ-469 military geared-axle/portal-reduction soft-top utility 4×4",
+      "technicalSources": [
+        {"url": "https://www.uazbuka.ru/lib/ruk469/UAZ-469_1977.pdf", "title": "UAZ-469 factory operating manual, 1977", "kind": "Primary manufacturer operating manual scan", "localPath": "references/uaz469-factory-manual-1977.pdf", "locators": ["PDF p5 / printed p4, dimensions", "PDF p11 / printed p10, fuel grades", "PDF p12 / printed p11, loads/masses/speed/consumption", "PDF p13 / printed p12, engine", "PDF p19 / printed p18, body and seats", "PDF p21 / printed p20, tank capacities"], "claims": ["4025 × 1785 × 2030 mm", "300 mm clearance", "1650 kg curb", "Two persons plus 600 kg or seven persons plus 100 kg", "100 km/h maximum", "10.6 L/100 km control at 40 km/h", "39 litres in each of two tanks", "2445 cc 75 hp carbureted petrol engine", "A-72 or A-76 petrol"]},
+        {"url": "https://www.uaz.ru/company/history", "title": "UAZ manufacturer history", "kind": "Primary manufacturer history", "claims": ["1972 start of UAZ-469 family production replacing GAZ-69"]},
+        {"url": "https://www.uaz.ru/blog/news/yubilej-goda-na-uaze", "title": "UAZ model production anniversary", "kind": "Primary manufacturer article", "claims": ["First production 15 December 1972"]}
+      ],
+      "uncertainty": ["Values belong to original geared-axle 469, not 469B or Hunter. 469B's 1540 kg and lower ride height are excluded.", "Control consumption on a level road is not an off-road average.", "No exact faction ownership is inferred from the model's military design."],
+      "gameEstimates": {"roadSpeed": 27, "litresPerKm": 0.18, "cargoKg": 100, "reason": "Worn cross-country vehicle under cautious mixed-road use; cargo is factory seven-person baggage specification."},
+      "visualFeatures": ["Four small doors and removable upper window frames", "Canvas top and external rear spare", "Split windscreen with two top-mounted wipers", "Stacked horizontal grille openings with three small lower slots", "Geared-axle stance and plain period wheels", "Plain badge-free mesh after corrective generation"],
+      "referencePhotos": [
+        {"url": "https://commons.wikimedia.org/wiki/File:UAZ-469_in_UAZ_museum.jpg", "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/UAZ-469_in_UAZ_museum.jpg", "localPath": "references/uaz469-reference.jpg", "author": "Vadim Kondratyev", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "permissionNote": "Commons records VRT permission", "inspectedBeforeGeneration": true}
+      ]
+    },
+    {
+      "itemId": "vehicle-gaz69",
+      "exactModel": "Two-door eight-seat GAZ-69 utility 4×4, not four-door five-seat GAZ-69A",
+      "technicalSources": [
+        {"url": "https://www.sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/002.htm", "title": "1956 GAZ-69/GAZ-69A designer-authored technical text, characteristics", "kind": "Primary designer technical book reproduced online", "claims": ["Eight occupants or two with 500 kg cargo", "650 kg total payload", "1525 kg curb", "90 km/h maximum", "3850 × 1850 × 2030 mm including spare; 1750 mm body width", "48+27 litre tanks"]},
+        {"url": "https://sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/011.htm", "title": "Same technical text, fuel system", "kind": "Primary technical book reproduced online", "claims": ["A-70 petrol", "Tank split written 47+28, still 75 litres total"]},
+        {"url": "https://www.sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/101.htm", "title": "Same technical text, economy and fuel consumption", "kind": "Primary technical book reproduced online", "claims": ["14 L/100 km control on dry roads at 30–40 km/h with front axle disengaged", "15.4 L/100 km winter control", "Lower gears and poor roads increase consumption"]},
+        {"url": "https://uazbuka.ru/lib/history/gaz69.pdf", "title": "USSR Ministry of Defence GAZ-69-68 military repair manual, second edition, Moscow 1976", "kind": "Primary official military technical reference", "localPath": "references/gaz69-military-repair-manual-1976.pdf", "locators": ["Cover and introduction"], "claims": ["Eight-seat GAZ-69-68 distinct from five-seat GAZ-69A-68", "Technical changes cutoff 1 August 1971"]},
+        {"url": "https://life.uaz.ru/upload/iblock/1a1/1a1b51f40b12ea697a245c967befde17.pdf", "title": "UAZ factory newspaper 18 December 2015, historical designer recollections", "kind": "Primary manufacturer publication", "claims": ["1953 production start of GAZ-69", "Later UAZ production and replacement by 469 family"]}
+      ],
+      "uncertainty": ["Tank split differs by one litre between chapters; only consistent combined 75 litres is used.", "1976 publication is not a 1971 publication; 1971 is its changes cutoff.", "Eight people and 500 kg cargo simultaneously would exceed the cited payload. Catalog cargoKg is conservative full-occupancy baggage.", "Surviving legacy availability in 1999 is plausible but not proof of normal conflict-unit issue."],
+      "gameEstimates": {"roadSpeed": 23, "litresPerKm": 0.2, "cargoKg": 50, "reason": "Cautious operation of an old 1950s design; 650 kg payload minus eight nominal 75 kg occupants leaves 50 kg baggage."},
+      "visualFeatures": ["Two doors, short rear utility compartment", "Left-side spare just behind driver door", "Vertical grille slats", "Separate projecting rounded front fenders and round main lamps", "Split windscreen with top wipers", "Khaki canvas hood and period plain wheels"],
+      "referencePhotos": [
+        {"url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B7-69.JPG", "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/%D0%93%D0%B0%D0%B7-69.JPG", "localPath": "references/gaz69-reference.jpg", "author": "Sergey Korovkin 84", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "inspectedBeforeGeneration": true}
+      ]
+    }
+  ],
+  "rights": {"finalAssets": "Generated reference-guided illustrations; retain LICENSE-ART.md credit and any applicable CC BY-SA 4.0 adaptation obligations", "referencePhotos": "CC BY-SA 4.0 with authors and changes credited", "referencePDFs": "No verified redistribution license; exclude scans from runtime/public packaging"}
+}

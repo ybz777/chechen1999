@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "toolMode": "built-in image_gen",
+  "size": "1536x1024",
+  "transparentBackground": false,
+  "jobs": [
+    {
+      "itemId": "vehicle-gaz66",
+      "useCase": "product-mockup",
+      "referencedImagePaths": [
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/gaz66canvas-photo.jpg",
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/gaz66-photo.jpg"
+      ],
+      "prompt": "Use case: product-mockup. Generate a NEW photorealistic full-size vehicle catalog photograph of the period Soviet GAZ-66-01 4x4 gasoline cargo truck, standard all-steel two-seat cab and canvas-covered cargo bed. References: Image1 is the real Imperial War Museum Duxford cargo truck with cargo-bed bows; use exact cab/grille/chassis proportions. Image2 shows the same GAZ-66 cab/chassis in higher detail but has a KUNG workshop box; DO NOT depict that workshop box or roof equipment. Instead use the documented standard steel drop-side cargo bed with curved bows fully covered by realistic weathered olive canvas with tied flap edges. Preserve the unmistakable angular short cab-over shape, two separate nearly square curved windshield panes divided by center pillar, roof-mounted two wipers, narrow corner quarter windows, round glass headlights low at corners with smaller indicator lamps above, bank of tall vertical rounded grille slots, plain black steel front bumper/towing hooks, TWO axles/FOUR big single 12.00-18 tires, sturdy axles/frame and correct high ground clearance. No front winch drum, no third axle, no long hood, no box van body, no weapons. Dark military olive paint and canvas, mild honest age wear; no invented markings, logos, stencils, license text or flags. Three-quarter front-left view facing left; camera normal human chest height, natural 50mm lens, full 5.8m truck visible including every visible wheel, bumper and tarp, with generous edge margins. Real full-scale vehicle in a large neutral studio with military olive canvas backdrop and canvas-covered floor with subtle normal weave; NO tabletop, oversized fabric weave or toy/miniature/model look. Soft diffuse lighting, grounded contact shadows, crisp realistic materials. Requested1536x1024 3:2 landscape. No people, hands, props, action, combat, text overlays, watermark or dramatic scenery. Generated reconstruction, not an archival photograph.",
+      "finalGeneratedSource": "C:\\Users\\aaron\\.codex\\generated_images\\01a13439-5887-7d73-9a6e-16a750e7f078\\exec-3eea79c3-f999-4587-9efc-6b594884084d.png"
+    },
+    {
+      "itemId": "vehicle-uaz452",
+      "useCase": "product-mockup",
+      "referencedImagePaths": [
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/uaz452v-photo-primary.webp"
+      ],
+      "prompt": "Use case: product-mockup. Generate a NEW photorealistic full-size vehicle catalog photograph of an early1970s Soviet UAZ-452V 4x4 gasoline PASSENGER minibus, as documented in the1973 technical-book reference. CRITICAL input: use ONLY the BOTTOM-LEFT photograph captioned Fig3/УАЗ-452В; ignore the ambulance upper-left (red cross), pickup upper-right and cargo van lower-right. Preserve the exact early passenger variant: round-cornered loaf-shaped compact cab-over steel body, bulbous roof, short flat sloping nose without bonnet, TWO windshield panes with narrow central vertical divider and period windshield wipers, two ROUND glass headlights and smaller round sidelights beneath, small plain horizontal panel between headlights above the correct trapezoidal LOWER grille with vertical openings; thin plain steel bumper. Correct4.36m long/1.94m wide/2.09m high proportions, 2.3m wheelbase, two axles/four normal black off-road tires on basic pressed steel5-lug wheels; no large lifted monstertruck wheels. PASSENGER body has full glass windows along cabin sides and additional small window in right passenger door, simple opening driver/passenger cab doors and rear double doors. No ambulance cross, no roof siren or spotlight, no cargo-only blank side panels, no later EFI trim or LED lamps. Muted slightly faded olive-gray paint, plain metal fittings, authentic weathered rubber and fabric seats faintly visible through windows but NO occupants. Full-size vehicle three-quarter front-right view facing LEFT, camera normal human chest height/50mm lens, completevan with generous edge clearance. Realistic large neutral studio, military olive canvas backdrop and floor with SUBTLE normal-scale weave, soft diffuse lighting, grounded shadows. Requested1536x1024 3:2 landscape. No toy/diecast/miniature look, no props/people/hands/action, no invented markings/license text/logos or labels, no text overlays/watermark. Generated model reconstruction, not archival photograph.",
+      "finalGeneratedSource": "C:\\Users\\aaron\\.codex\\generated_images\\01a13439-5887-7d73-9a6e-16a750e7f078\\exec-659da4ef-1105-4ce8-b2ae-64d79c51bcef.png"
+    },
+    {
+      "itemId": "vehicle-btr80",
+      "useCase": "product-mockup",
+      "referencedImagePaths": [
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/btr80full-photo.jpg",
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/btr80front-photo.jpg",
+        "C:/Users/aaron/OneDrive/Desktop/chechenwar new/vehicle-expansion/models-b/references/btr80-photo.jpg"
+      ],
+      "prompt": "Use case: product-mockup. Generate a NEW photorealistic full-size vehicle catalog photograph of the STANDARD diesel BTR-80 eight-wheel Soviet armored personnel carrier, periodlate1980s/1990s. References: Image1 is the complete real standard BTR80 exterior, Image2 is a USArmy1987 front-detail photograph with annotation labels, Image3 shows rear diesel compartment details. Reconstruct ONLY the vehicle, ignore every person/text/marking/building/sack. Accurate7.7m low angular boat-shaped welded hull, FOUR axles/EIGHT equal large rubber tires, correctly grouped/spaced wheels with ALL FOUR near-side tires distinctly visible, appropriate far-side tires only where natural perspective reveals them. Correct sloped upper glacis/two forward protected windshields with armor shutters CLOSED; wave deflector folded flat; front lighting guards/towing hooks; BTR80 full-height TWO-LEAF side egress door between second and third wheels, round gun ports and periscopes along upper sides, raised/squared rear engine deck for single diesel rather than BTR70 twin gasoline engine contour. Small original truncated conical BPU-1 turret and correct long14.5mm KPVT external barrel with small coax barrel, static lowered front-pointing orientation; NOT BTR80A/82 tall30mm autocannon turret, NOT BTR70 hull, NOT BMP/tracks. All roof and side hatches CLOSED. Preserve authentic rear exhausts/handrails and rough military tire tread; no anti-drone cage, ERA, welded improvization or modern accessories. Solid dark Soviet military olive paint with restrained wear; no tactical numbers, flags, slogans, camouflage markings or invented logos. Three-quarter front-left perspective facingLEFT, normal human chest-height camera and50mm lens; ENTIRE actualfullsizevehicle, all visible wheels, completebarrel, roof and bumper inside frame with edge breathing room. Requested1536x1024 3:2 landscape. Large neutral military olive canvas studio backdrop/floor, subtle real-scale weave, softproductlighting/grounded shadows. No tabletop, toy/diecast/miniaturelook, crew/people/hands, props, action, smoke, scenery, annotationlabels, watermark or text. Generated accurate model reconstruction, not archivalphotograph; turret is shown only for identification.",
+      "finalGeneratedSource": "C:\\Users\\aaron\\.codex\\generated_images\\01a13439-5887-7d73-9a6e-16a750e7f078\\exec-dea89284-6010-4d8a-bd29-4e0ae82dd667.png"
+    }
+  ],
+  "edits": [
+    {
+      "itemId": "vehicle-btr80",
+      "useCase": "precise-object-edit",
+      "prompt": "Precise object edit of this generated standard BTR-80 catalog photograph. Change ONLY the following two details: (1) close the two open rear roof hatch lids by hinging them down flat into their original roof openings, with normal flush sealed hatch outlines; keep all other hatches closed. (2) retain exactly TWO forward-projecting turret gun barrels, one large standard14.5mm KPVT barrel and one smaller coaxial7.62mm PKT barrel. Remove the extra thin upper forward-projecting tube above the primarybarrel; do not replace it with a third weapon. Keep the original truncated conical BPU-1 turret, not a modern30mm turret. Preserve ALL other details exactly: complete standard BTR80 hullshape, eightwheeledchassis withfourvisible nearsidetires, sideegressdoor, gunports, forwardprotectedwindows, rearraised dieselenginehull/exhausts, paint/wear, militaryolivecanvas studio background/floor, fullsize perspective/framing, lighting/shadows. No persons or new props/labels/text. Same1536x1024 3:2 landscape. It must remain the standard BTR80, not BTR70/80A/82/BMP.",
+      "reason": "Initial generation showed open rear roof hatches and a spurious third forward tube. Final image closes the hatches and retains the two correct turret barrels.",
+      "finalGeneratedSource": "C:\\Users\\aaron\\.codex\\generated_images\\01a13439-5887-7d73-9a6e-16a750e7f078\\exec-dea89284-6010-4d8a-bd29-4e0ae82dd667.png"
+    }
+  ]
+}

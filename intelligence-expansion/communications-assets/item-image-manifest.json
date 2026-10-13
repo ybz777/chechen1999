@@ -1,0 +1,78 @@
+[
+  {
+    "itemId": "nokia-5110",
+    "name": "Nokia 5110 · GSM 900",
+    "path": "/art/item-nokia-5110.png",
+    "exists": true,
+    "sha256": "d263efeb0cfc732b9ea45d30f624fd703f4c9e4faff2442512a3a0ea557b10ba",
+    "bytes": 3648863,
+    "width": 1536,
+    "height": 1024,
+    "source": "Original project / built-in generated artwork",
+    "sourceReference": "docs/intelligence-expansion/communications/historical-references.json#nokia-5110",
+    "imageType": "Generated photorealistic device illustration; not an archival photograph",
+    "creator": "Project illustration via built-in image_gen",
+    "license": "Project-generated artwork; no third-party photograph redistributed",
+    "licenseUrl": "",
+    "attribution": "Original game illustration informed by identified model references",
+    "changes": "Original generated product view on military olive woven canvas",
+    "visualQA": "Complete antenna/body, charcoal cover, circular earpiece, power button, LCD, C/Navi/up/down controls and 12-key grid.",
+    "missing": false,
+    "generatedSource": "C:/Users/aaron/.codex/generated_images/01a1343a-1986-7803-824b-10a47213670f/exec-cbfb0fbc-bfbc-421a-8f24-2b49e0bcb50b.png",
+    "referenceSources": [
+      "https://www.mobilephonemuseum.com/phone-detail/nokia-5110",
+      "https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf"
+    ]
+  },
+  {
+    "itemId": "startac-80",
+    "name": "Motorola StarTAC 80 · GSM 900",
+    "path": "/art/item-startac-80.png",
+    "exists": true,
+    "sha256": "363216b1f0d4ecbfaa61f685927b9cdf3f97f4a667c2cb7e287dad685c6d7818",
+    "bytes": 3214399,
+    "width": 1536,
+    "height": 1024,
+    "source": "Original project / built-in generated artwork",
+    "sourceReference": "docs/intelligence-expansion/communications/historical-references.json#startac-80",
+    "imageType": "Generated photorealistic device illustration; not an archival photograph",
+    "creator": "Project illustration via built-in image_gen",
+    "license": "Project-generated artwork; no third-party photograph redistributed",
+    "licenseUrl": "",
+    "attribution": "Original game illustration informed by identified model references",
+    "changes": "Original generated product view on military olive woven canvas",
+    "visualQA": "Complete open clamshell, acoustic upper lid, lower LCD, numeric keys, RCL/STO/CLR/SND and PWR/FCN/END rows, side controls and antenna.",
+    "missing": false,
+    "generatedSource": "C:/Users/aaron/.codex/generated_images/01a1343a-1986-7803-824b-10a47213670f/exec-217e65c2-4ebb-4dab-a7d6-0a31bd1ad5b6.png",
+    "referenceSources": [
+      "https://www.mobilephonemuseum.com/phone-detail/startac-80"
+    ]
+  },
+  {
+    "itemId": "gp300-vhf",
+    "name": "Motorola Radius GP300 · VHF 16-channel",
+    "path": "/art/item-gp300-vhf.png",
+    "exists": true,
+    "sha256": "bc827e2e5f73e8523e2ef7da685618fe36f15b136b908013d653c5f03b02151c",
+    "bytes": 3832847,
+    "width": 1536,
+    "height": 1024,
+    "source": "Original project / built-in generated artwork",
+    "sourceReference": "docs/intelligence-expansion/communications/historical-references.json#gp300-vhf",
+    "imageType": "Generated photorealistic device illustration; not an archival photograph",
+    "creator": "Project illustration via built-in image_gen",
+    "license": "Project-generated artwork; no third-party photograph redistributed",
+    "licenseUrl": "",
+    "attribution": "Original game illustration informed by identified model references",
+    "changes": "Original generated product view on military olive woven canvas",
+    "visualQA": "Complete no-display/no-keypad GP300, long antenna, two knobs, perforated grille and side PTT. Targeted correction removed invented front LEDs.",
+    "missing": false,
+    "generatedSource": "C:/Users/aaron/.codex/generated_images/01a1343a-1986-7803-824b-10a47213670f/exec-acbd19ed-dc0a-4dda-85eb-badc1cacdf63.png",
+    "referenceSources": [
+      "https://www.omnific.com.au/attached_files/gp300sheet.pdf",
+      "https://www.manualslib.com/manual/3985718/Motorola-Gp300.html",
+      "https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf",
+      "https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf"
+    ]
+  }
+]

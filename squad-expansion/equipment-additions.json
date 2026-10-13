@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "6b7",
+    "name": "6B7 aramid helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.2,
+    "price": 1800,
+    "year": 2000,
+    "rarity": 4,
+    "protection": 0.3,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "mobility": 0.02,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Original 6B7 composite helmet, adopted in 2000. Fragment and pistol protection is an abstract game tier; no universal rifle protection.",
+    "image": "/art/item-6b7.png",
+    "aliases": [
+      "6B7 aramid helmet"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "protection"
+  },
+  {
+    "id": "altyn",
+    "name": "Altyn assault helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 3.5,
+    "price": 3400,
+    "year": 1999,
+    "rarity": 5,
+    "protection": 0.42,
+    "armorTier": 2,
+    "coverage": [
+      "head"
+    ],
+    "mobility": 0.12,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Heavy titanium assault helmet with visor, restricted specialist acquisition. Altyn is not synonymous with the visually similar K6-3. Exact variant ballistic rating unverified; game tier only.",
+    "image": "/art/item-altyn.png",
+    "aliases": [
+      "Altyn assault helmet"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 110,
+    "subtype": "protection"
+  },
+  {
+    "id": "stahlhelm",
+    "name": "Stahlhelm M40 · collector surplus",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.35,
+    "price": 900,
+    "year": 1999,
+    "rarity": 6,
+    "protection": 0.12,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "sources": [
+      "specialist"
+    ],
+    "description": "German M40 steel helmet, a collector object, not standard Chechen-war equipment. Fictional private collector supply only; poor protection model.",
+    "image": "/art/item-stahlhelm.png",
+    "aliases": [
+      "Stahlhelm",
+      "M40 Stahlhelm"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 75,
+    "subtype": "protection"
+  },
+  {
+    "id": "pso1",
+    "name": "PSO-1 telescopic sight",
+    "category": "Optics",
+    "slot": "optic",
+    "weight": 0.62,
+    "price": 1900,
+    "year": 1999,
+    "rarity": 4,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "compatibleWith": [
+      "svd",
+      "svu",
+      "vss",
+      "as-val"
+    ],
+    "description": "Original four-power Soviet side-mount sight. Compatible listed platforms gain a modest aimed precision and observation modifier; no crafting or gun modification.",
+    "image": "/art/item-pso1.png",
+    "aliases": [
+      "PSO-1"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "optics"
+  },
+  {
+    "id": "mp443",
+    "name": "MP-443 Grach",
+    "weight": 0.95,
+    "price": 2200,
+    "year": 2003,
+    "ammo": "9x19",
+    "damage": 24,
+    "range": 60,
+    "precision": 0.7,
+    "role": "sidearm",
+    "feed": 17,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "sidearm",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "MP-443 Grach. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-mp443.png",
+    "aliases": [
+      "MP-443",
+      "Grach",
+      "PYa"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 95,
+    "subtype": "sidearm"
+  },
+  {
+    "id": "gsh18",
+    "name": "GSh-18",
+    "weight": 0.59,
+    "price": 2700,
+    "year": 2003,
+    "ammo": "9x19",
+    "damage": 23,
+    "range": 60,
+    "precision": 0.71,
+    "role": "sidearm",
+    "feed": 18,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "sidearm",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "GSh-18. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-gsh18.png",
+    "aliases": [
+      "GSh-18"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 95,
+    "subtype": "sidearm"
+  },
+  {
+    "id": "bizon",
+    "name": "PP-19 Bizon-2 · 9×18",
+    "weight": 2.1,
+    "price": 2800,
+    "year": 1999,
+    "ammo": "9x18",
+    "damage": 20,
+    "range": 100,
+    "precision": 0.65,
+    "role": "smg",
+    "feed": 64,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 3,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PP-19 Bizon-2 · 9×18. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-bizon.png",
+    "aliases": [
+      "PP-19",
+      "PP-19 Bizon",
+      "Bizon-2"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "smg"
+  },
+  {
+    "id": "ks23",
+    "name": "KS-23",
+    "weight": 3.85,
+    "price": 3200,
+    "year": 1999,
+    "ammo": "23mm",
+    "damage": 45,
+    "range": 80,
+    "precision": 0.63,
+    "role": "shotgun",
+    "feed": 3,
+    "rarity": 4,
+    "reliability": 0.92,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "KS-23. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-ks23.png",
+    "aliases": [
+      "KS-23"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "shotgun"
+  },
+  {
+    "id": "as-val",
+    "name": "AS Val",
+    "weight": 2.5,
+    "price": 6200,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 35,
+    "range": 300,
+    "precision": 0.8,
+    "role": "rifle",
+    "feed": 20,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AS Val. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-as-val.png",
+    "aliases": [
+      "AS Val"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "rifle"
+  },
+  {
+    "id": "aek971",
+    "name": "AEK-971",
+    "weight": 3.3,
+    "price": 5800,
+    "year": 2000,
+    "ammo": "545",
+    "damage": 33,
+    "range": 400,
+    "precision": 0.79,
+    "role": "rifle",
+    "feed": 30,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Balanced-action trial design from the 1980s. Conservative game supply begins in 2000, tiny specialist batches, not broad 1999 issue. Not the later A-545.",
+    "image": "/art/item-aek971.png",
+    "aliases": [
+      "AEK-971"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "rifle"
+  },
+  {
+    "id": "sv98",
+    "name": "SV-98 · original laminate stock",
+    "weight": 6.2,
+    "price": 7200,
+    "year": 2000,
+    "ammo": "762r",
+    "damage": 55,
+    "range": 800,
+    "precision": 0.91,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Original late-1990s bolt-action design with green laminate stock. Conservative restricted supply from 2000; not a later aluminum-stock SV-98M.",
+    "image": "/art/item-sv98.png",
+    "aliases": [
+      "SV-98 · original laminate stock"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "svu",
+    "name": "Dragunov SVU · OTs-03",
+    "weight": 4.4,
+    "price": 6500,
+    "year": 1999,
+    "ammo": "762r",
+    "damage": 46,
+    "range": 600,
+    "precision": 0.85,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Dragunov SVU · OTs-03. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-svu.png",
+    "aliases": [
+      "Dragunov SVU",
+      "OTs-03"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "vsk94",
+    "name": "VSK-94",
+    "weight": 2.8,
+    "price": 5900,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 39,
+    "range": 300,
+    "precision": 0.82,
+    "role": "precision",
+    "feed": 20,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "VSK-94. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-vsk94.png",
+    "aliases": [
+      "VSK-94"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "vss",
+    "name": "VSS Vintorez",
+    "weight": 2.6,
+    "price": 6800,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 41,
+    "range": 400,
+    "precision": 0.88,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "VSS Vintorez. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-vss.png",
+    "aliases": [
+      "VSS Vintorez"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "asvk",
+    "name": "ASVK · 6S8 system",
+    "weight": 12.5,
+    "price": 13000,
+    "year": 2013,
+    "ammo": "127",
+    "damage": 80,
+    "range": 1200,
+    "precision": 0.9,
+    "role": "anti-materiel",
+    "feed": 5,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "ASVK in the adopted 6S8 system. Gated to 2013; earlier SVN/KSVK trials are not silently treated as this adopted model.",
+    "image": "/art/item-asvk.png",
+    "aliases": [
+      "ASVK",
+      "6S8"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "anti-materiel"
+  },
+  {
+    "id": "rpk74m",
+    "name": "RPK-74M",
+    "weight": 5.2,
+    "price": 4800,
+    "year": 1999,
+    "ammo": "545",
+    "damage": 35,
+    "range": 600,
+    "precision": 0.76,
+    "role": "machine-gun",
+    "feed": 45,
+    "rarity": 4,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RPK-74M. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-rpk74m.png",
+    "aliases": [
+      "RPK-74M"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "pk",
+    "name": "PK",
+    "weight": 9,
+    "price": 4300,
+    "year": 1999,
+    "ammo": "762r",
+    "damage": 45,
+    "range": 700,
+    "precision": 0.7,
+    "role": "machine-gun",
+    "feed": 100,
+    "rarity": 4,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PK. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-pk.png",
+    "aliases": [
+      "PK"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "pkp",
+    "name": "PKP Pecheneg",
+    "weight": 8.2,
+    "price": 7300,
+    "year": 2001,
+    "ammo": "762r",
+    "damage": 48,
+    "range": 800,
+    "precision": 0.77,
+    "role": "machine-gun",
+    "feed": 100,
+    "rarity": 5,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PKP Pecheneg. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-pkp.png",
+    "aliases": [
+      "PKP Pecheneg"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "dshk",
+    "name": "DShK heavy machine gun",
+    "weight": 22,
+    "price": 10500,
+    "year": 1999,
+    "ammo": "127",
+    "damage": 65,
+    "range": 1000,
+    "precision": 0.71,
+    "role": "heavy-machine-gun",
+    "feed": 50,
+    "rarity": 6,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "DShK on field mount. Equipped primary is an intentional crew deployment token: 22 kg burden, system and mount about 157 kg. Needs two living crew or a parked vehicle and a stationary position.",
+    "crew": 2,
+    "realWeight": 157,
+    "image": "/art/item-dshk.png",
+    "aliases": [
+      "DSHK",
+      "DShK",
+      "DShK heavy machine gun"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "heavy-machine-gun"
+  },
+  {
+    "id": "kpv",
+    "name": "KPV heavy machine gun",
+    "weight": 24,
+    "price": 12500,
+    "year": 1999,
+    "ammo": "145",
+    "damage": 75,
+    "range": 1200,
+    "precision": 0.7,
+    "role": "heavy-machine-gun",
+    "feed": 40,
+    "rarity": 6,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "KPV 14.5 mm heavy weapon. Crew deployment token: 24 kg game burden, bare gun about 49.1 kg, mount additional. Needs crew/vehicle and a stationary position.",
+    "crew": 2,
+    "realWeight": 49.1,
+    "image": "/art/item-kpv.png",
+    "aliases": [
+      "KPV heavy machine gun"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "heavy-machine-gun"
+  },
+  {
+    "id": "gp34",
+    "name": "GP-34 under-barrel launcher",
+    "weight": 1.4,
+    "price": 3300,
+    "year": 2009,
+    "ammo": "vog25",
+    "damage": 58,
+    "range": 150,
+    "precision": 0.64,
+    "role": "grenade-launcher",
+    "feed": 1,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "utility",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Later under-barrel model, conservative 2009 availability. Requires a compatible equipped AK and a VOG-25 round.",
+    "compatibleWith": [
+      "ak74",
+      "aks74",
+      "ak74m",
+      "akm",
+      "akms"
+    ],
+    "image": "/art/item-gp34.png",
+    "aliases": [
+      "GP-34 under-barrel launcher"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "gm94",
+    "name": "GM-94",
+    "weight": 5,
+    "price": 7000,
+    "year": 2005,
+    "ammo": "vgm93",
+    "damage": 65,
+    "range": 200,
+    "precision": 0.65,
+    "role": "grenade-launcher",
+    "feed": 3,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "GM-94. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-gm94.png",
+    "aliases": [
+      "GM-94"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "rg6",
+    "name": "RG-6 · 6G30",
+    "weight": 5.6,
+    "price": 5900,
+    "year": 1999,
+    "ammo": "vog25",
+    "damage": 62,
+    "range": 200,
+    "precision": 0.62,
+    "role": "grenade-launcher",
+    "feed": 6,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RG-6 · 6G30. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-rg6.png",
+    "aliases": [
+      "RG-6 · 6G30"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "ags17",
+    "name": "AGS-17 Plamya",
+    "weight": 18,
+    "price": 10000,
+    "year": 1999,
+    "ammo": "vog17",
+    "damage": 52,
+    "range": 600,
+    "precision": 0.6,
+    "role": "automatic-grenade",
+    "feed": 29,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AGS-17 Plamya. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "crew": 2,
+    "realWeight": 31,
+    "image": "/art/item-ags17.png",
+    "aliases": [
+      "AGS-17 Plamya"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "automatic-grenade"
+  },
+  {
+    "id": "ags30",
+    "name": "AGS-30 Atlant",
+    "weight": 16.5,
+    "price": 12000,
+    "year": 1999,
+    "ammo": "vog17",
+    "damage": 55,
+    "range": 650,
+    "precision": 0.64,
+    "role": "automatic-grenade",
+    "feed": 29,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AGS-30 Atlant. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "crew": 2,
+    "image": "/art/item-ags30.png",
+    "aliases": [
+      "AGS-30 Atlant"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "automatic-grenade"
+  },
+  {
+    "id": "rpg18",
+    "name": "RPG-18 Mukha",
+    "weight": 1.3,
+    "price": 3400,
+    "year": 1999,
+    "ammo": "rpg18-round",
+    "damage": 90,
+    "range": 200,
+    "precision": 0.57,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 4,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Single-use 64 mm launcher. Game separates a sealed munition from its tube for inventory accounting; both are consumed on firing. Not reloadable after use.",
+    "singleUse": true,
+    "image": "/art/item-rpg18.png",
+    "aliases": [
+      "RPG-18 Mukha"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "rpoa",
+    "name": "RPO-A Shmel",
+    "weight": 5,
+    "price": 5600,
+    "year": 1999,
+    "ammo": "rpoa-round",
+    "damage": 110,
+    "range": 300,
+    "precision": 0.59,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 5,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RPO-A Shmel. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "singleUse": true,
+    "image": "/art/item-rpoa.png",
+    "aliases": [
+      "RPO-A",
+      "Shmel"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "mroa",
+    "name": "MRO-A",
+    "weight": 2.3,
+    "price": 5100,
+    "year": 2002,
+    "ammo": "mroa-round",
+    "damage": 85,
+    "range": 250,
+    "precision": 0.6,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 5,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "MRO-A. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "singleUse": true,
+    "image": "/art/item-mroa-v2.png",
+    "aliases": [
+      "MRO-A"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "fagot",
+    "name": "9K111 Fagot · 9P135 launcher",
+    "weight": 12.5,
+    "price": 14000,
+    "year": 1999,
+    "ammo": "9m111",
+    "damage": 130,
+    "range": 1000,
+    "precision": 0.76,
+    "role": "guided",
+    "feed": 1,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "9K111 system represented by reusable 9P135 tripod, sight and control assembly; separate 9M111 container required. Stationary crew deployment abstraction; no free missiles.",
+    "crew": 2,
+    "minimumRange": 70,
+    "image": "/art/item-fagot.png",
+    "aliases": [
+      "9K111",
+      "9K111 Fagot",
+      "AT-4 Spigot"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "guided"
+  },
+  {
+    "id": "pmn3",
+    "name": "PMN-3 anti-personnel mine",
+    "category": "Mine",
+    "weight": 0.6,
+    "price": 1800,
+    "year": 1999,
+    "rarity": 5,
+    "damage": 48,
+    "sources": [
+      "specialist",
+      "federal"
+    ],
+    "description": "Distinct mine category. Abstract single-placement ambush option against personnel, not an anti-tank mine. Historical regional presence of this exact model remains uncertain; specialist source only.",
+    "image": "/art/item-pmn3.png",
+    "aliases": [
+      "PMN-3 anti-personnel mine"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "mine"
+  },
+  {
+    "id": "sani",
+    "name": "2S12 Sani · crew deployment",
+    "weight": 12,
+    "price": 16000,
+    "year": 1999,
+    "ammo": "120mm",
+    "damage": 150,
+    "range": 1500,
+    "precision": 0.52,
+    "role": "mortar",
+    "feed": 1,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Mortar",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Primary-slot crew deployment abstraction for a 120 mm 2S12 system. 12 kg personal game burden represents control/transport allocation; actual mortar about 210 kg with transport additional. Requires stationary open terrain, two crew or parked transport, separate shells.",
+    "crew": 2,
+    "minimumRange": 80,
+    "realWeight": 210,
+    "image": "/art/item-sani.png",
+    "aliases": [
+      "2S12",
+      "2S12 Sani"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 120,
+    "subtype": "mortar"
+  },
+  {
+    "id": "9x19",
+    "name": "9×19 mm cartridge",
+    "weight": 0.012,
+    "price": 12,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9x19.png",
+    "aliases": [
+      "9×19 mm cartridge"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "9x39",
+    "name": "9×39 mm SP-5 cartridge",
+    "weight": 0.023,
+    "price": 35,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9x39.png",
+    "aliases": [
+      "9×39 mm SP-5 cartridge"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "23mm",
+    "name": "23×75 mm KS-23 shell",
+    "weight": 0.1,
+    "price": 75,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-23mm.png",
+    "aliases": [
+      "23×75 mm KS-23 shell"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "127",
+    "name": "12.7×108 mm cartridge",
+    "weight": 0.13,
+    "price": 55,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-127.png",
+    "aliases": [
+      "12.7×108 mm cartridge"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "145",
+    "name": "14.5×114 mm cartridge",
+    "weight": 0.2,
+    "price": 75,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-145-v2.png",
+    "aliases": [
+      "14.5×114 mm cartridge"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "vgm93",
+    "name": "43 mm VGM-93 grenade",
+    "weight": 0.25,
+    "price": 160,
+    "year": 2005,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-vgm93-v2.png",
+    "aliases": [
+      "43 mm VGM-93 grenade"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "vog17",
+    "name": "30 mm VOG-17 grenade",
+    "weight": 0.35,
+    "price": 100,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-vog17-v2.png",
+    "aliases": [
+      "30 mm VOG-17 grenade"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "rpg18-round",
+    "name": "RPG-18 sealed munition allocation",
+    "weight": 1.3,
+    "price": 1500,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-rpg18-round-v2.png",
+    "aliases": [
+      "RPG-18 sealed munition allocation"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "rpoa-round",
+    "name": "RPO-A sealed munition allocation",
+    "weight": 6,
+    "price": 2300,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-rpoa-round-v2.png",
+    "aliases": [
+      "RPO-A sealed munition allocation"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "mroa-round",
+    "name": "MRO-A sealed munition allocation",
+    "weight": 2.3,
+    "price": 2000,
+    "year": 2002,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-mroa-round-v2.png",
+    "aliases": [
+      "MRO-A sealed munition allocation"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "9m111",
+    "name": "9M111 missile in container",
+    "weight": 13,
+    "price": 4800,
+    "year": 1999,
+    "rarity": 6,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9m111-v2.png",
+    "aliases": [
+      "9M111 missile in container"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "120mm",
+    "name": "120 mm mortar shell",
+    "weight": 16,
+    "price": 1400,
+    "year": 1999,
+    "rarity": 6,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-120mm-v2.png",
+    "aliases": [
+      "120 mm mortar shell"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition"
+  },
+  {
+    "id": "mag-val",
+    "name": "AS Val / VSK-94 twenty-round magazine",
+    "ammo": "9x39",
+    "capacity": 20,
+    "magazineFor": [
+      "as-val",
+      "vsk94"
+    ],
+    "weight": 0.2,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-val.png",
+    "aliases": [
+      "AS Val / VSK-94 twenty-round magazine"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine"
+  },
+  {
+    "id": "mag-vss",
+    "name": "VSS ten-round magazine",
+    "ammo": "9x39",
+    "capacity": 10,
+    "magazineFor": [
+      "vss"
+    ],
+    "weight": 0.16,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-vss-v3.png",
+    "aliases": [
+      "VSS ten-round magazine"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine"
+  },
+  {
+    "id": "mag-sv98",
+    "name": "SV-98 ten-round magazine",
+    "ammo": "762r",
+    "capacity": 10,
+    "magazineFor": [
+      "sv98"
+    ],
+    "weight": 0.3,
+    "year": 2000,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-sv98.png",
+    "aliases": [
+      "SV-98 ten-round magazine"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine"
+  },
+  {
+    "id": "mag-bizon",
+    "name": "Bizon-2 helical magazine",
+    "ammo": "9x18",
+    "capacity": 64,
+    "magazineFor": [
+      "bizon"
+    ],
+    "weight": 0.55,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-bizon-v2.png",
+    "aliases": [
+      "Bizon-2 helical magazine"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine"
+  },
+  {
+    "id": "toz34",
+    "name": "TOZ-34 · 12-gauge",
+    "category": "Weapon",
+    "slot": "primary",
+    "ammo": "12g",
+    "weight": 3.2,
+    "damage": 32,
+    "range": 60,
+    "precision": 0.67,
+    "reliability": 0.97,
+    "durability": 110,
+    "noise": 4,
+    "feed": 2,
+    "role": "shotgun",
+    "price": 1350,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "description": "Original Soviet over-and-under, two-shot sporting shotgun with wooden stock and two triggers; no modern MP-branded variant. Effective range, damage and reliability are game approximations. Reloads from compatible 12-gauge shells.",
+    "image": "/art/item-toz34.png",
+    "aliases": [
+      "TOZ-34 · 12-gauge",
+      "TOZ-34"
+    ],
+    "lootEligible": true,
+    "startEligible": false
+  },
+  {
+    "id": "izh27",
+    "name": "IZh-27 · 12-gauge",
+    "category": "Weapon",
+    "slot": "primary",
+    "ammo": "12g",
+    "weight": 3.3,
+    "damage": 34,
+    "range": 65,
+    "precision": 0.66,
+    "reliability": 0.97,
+    "durability": 110,
+    "noise": 4,
+    "feed": 2,
+    "role": "shotgun",
+    "price": 1350,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "description": "Original Soviet over-and-under, two-shot sporting shotgun with wooden stock and two triggers; no modern MP-branded variant. Effective range, damage and reliability are game approximations. Reloads from compatible 12-gauge shells.",
+    "image": "/art/item-izh27.png",
+    "aliases": [
+      "IZh-27 · 12-gauge",
+      "Izh-27"
+    ],
+    "lootEligible": true,
+    "startEligible": false
+  }
+]

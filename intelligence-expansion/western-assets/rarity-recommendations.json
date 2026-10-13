@@ -1,0 +1,28 @@
+{
+  "profile": "western",
+  "perEligibleGeneration": {
+    "m16a2": 0.00035,
+    "m4a1": 0.00015,
+    "colt723": 0.0001,
+    "m1911a1": 0.0003,
+    "p226": 0.0002,
+    "beretta92fs": 0.0002,
+    "glock17": 0.0002
+  },
+  "aggregateChance": 0.0015,
+  "maximumWesternWeaponsPerDraw": 1,
+  "qualifyingContext": "Explicit hidden or roaming private black-market contact in an appropriate city and year, with credible individual provenance. Ordinary civilian or military-surplus dealers are excluded. Merchant identity checks must use the actual registry.",
+  "forbiddenContexts": [
+    "ordinary primary loadout",
+    "ordinary sidearm loadout",
+    "routine patrol",
+    "routine ambush equipment",
+    "ordinary loot search",
+    "common containers",
+    "cargo minimum-stock filling",
+    "ordinary civilian merchant",
+    "regular military surplus"
+  ],
+  "ammo": "Independent very rare imported ammunition; direct reserve consumption and empty weapon purchases are preserved.",
+  "implementationStatus": "Recommendations only. Parent integrates the existing distribution module and runs repeated generation tests; the asset agent did not edit it."
+}

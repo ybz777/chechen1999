@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: at least five unique authentic recordings have valid local WAV, provenance, compatible licenses and unclipped samples
+ok 1 - at least five unique authentic recordings have valid local WAV, provenance, compatible licenses and unclipped samples
+  ---
+  duration_ms: 35.9654
+  type: 'test'
+  ...
+# Subtest: pm actual resolved firing creates a matching cue
+ok 2 - pm actual resolved firing creates a matching cue
+  ---
+  duration_ms: 27.7189
+  type: 'test'
+  ...
+# Subtest: bizon actual resolved firing creates a matching cue
+ok 3 - bizon actual resolved firing creates a matching cue
+  ---
+  duration_ms: 0.8664
+  type: 'test'
+  ...
+# Subtest: akm actual resolved firing creates a matching cue
+ok 4 - akm actual resolved firing creates a matching cue
+  ---
+  duration_ms: 0.5106
+  type: 'test'
+  ...
+# Subtest: aks74u actual resolved firing creates a matching cue
+ok 5 - aks74u actual resolved firing creates a matching cue
+  ---
+  duration_ms: 0.5455
+  type: 'test'
+  ...
+# Subtest: pkm actual resolved firing creates a matching cue
+ok 6 - pkm actual resolved firing creates a matching cue
+  ---
+  duration_ms: 0.6609
+  type: 'test'
+  ...
+# Subtest: shotgun actual resolved firing creates a matching cue
+ok 7 - shotgun actual resolved firing creates a matching cue
+  ---
+  duration_ms: 0.4513
+  type: 'test'
+  ...
+# Subtest: SMG category selects the real recorded PPSh-41 burst
+ok 8 - SMG category selects the real recorded PPSh-41 burst
+  ---
+  duration_ms: 0.473
+  type: 'test'
+  ...
+# Subtest: suppression creates one cue for three actual rounds
+ok 9 - suppression creates one cue for three actual rounds
+  ---
+  duration_ms: 0.7335
+  type: 'test'
+  ...
+# Subtest: cover without actual firing creates no cue
+ok 10 - cover without actual firing creates no cue
+  ---
+  duration_ms: 1.1351
+  type: 'test'
+  ...
+# Subtest: advance without actual firing creates no cue
+ok 11 - advance without actual firing creates no cue
+  ---
+  duration_ms: 1.1031
+  type: 'test'
+  ...
+# Subtest: backstep without actual firing creates no cue
+ok 12 - backstep without actual firing creates no cue
+  ---
+  duration_ms: 0.4028
+  type: 'test'
+  ...
+# Subtest: reload without actual firing creates no cue
+ok 13 - reload without actual firing creates no cue
+  ---
+  duration_ms: 0.2667
+  type: 'test'
+  ...
+# Subtest: negotiate without actual firing creates no cue
+ok 14 - negotiate without actual firing creates no cue
+  ---
+  duration_ms: 1.0418
+  type: 'test'
+  ...
+# Subtest: melee without actual firing creates no cue
+ok 15 - melee without actual firing creates no cue
+  ---
+  duration_ms: 0.2863
+  type: 'test'
+  ...
+# Subtest: not-real-action without actual firing creates no cue
+ok 16 - not-real-action without actual firing creates no cue
+  ---
+  duration_ms: 0.2258
+  type: 'test'
+  ...
+# Subtest: empty firearm and failed menu interactions cannot play a discharge
+ok 17 - empty firearm and failed menu interactions cannot play a discharge
+  ---
+  duration_ms: 0.4157
+  type: 'test'
+  ...
+# Subtest: reliability failure with ammunition spent is silent
+ok 18 - reliability failure with ammunition spent is silent
+  ---
+  duration_ms: 0.4836
+  type: 'test'
+  ...
+# Subtest: rocket, grenade and launcher roles are excluded from gunshot-category claims
+ok 19 - rocket, grenade and launcher roles are excluded from gunshot-category claims
+  ---
+  duration_ms: 0.1311
+  type: 'test'
+  ...
+# Subtest: existing precision rifle roles use rifle category recordings
+ok 20 - existing precision rifle roles use rifle category recordings
+  ---
+  duration_ms: 0.0596
+  type: 'test'
+  ...
+# Subtest: large squad fire collapses to one round cue and player weapon takes precedence
+ok 21 - large squad fire collapses to one round cue and player weapon takes precedence
+  ---
+  duration_ms: 0.2538
+  type: 'test'
+  ...
+# Subtest: duplicate callbacks and rerenders consume the same outcome once
+ok 22 - duplicate callbacks and rerenders consume the same outcome once
+  ---
+  duration_ms: 0.9797
+  type: 'test'
+  ...
+# Subtest: repeated firing is bounded and never overlaps, while valid later rounds still play
+ok 23 - repeated firing is bounded and never overlaps, while valid later rounds still play
+  ---
+  duration_ms: 0.2729
+  type: 'test'
+  ...
+# Subtest: rifle firing alternates two distinct real source recordings
+ok 24 - rifle firing alternates two distinct real source recordings
+  ---
+  duration_ms: 0.126
+  type: 'test'
+  ...
+# Subtest: volume changes affect current SFX and zero stops it without replaying muted outcomes
+ok 25 - volume changes affect current SFX and zero stops it without replaying muted outcomes
+  ---
+  duration_ms: 0.2126
+  type: 'test'
+  ...
+# Subtest: browser gesture gate prevents autoplay, and does not replay stale unlocked outcomes
+ok 26 - browser gesture gate prevents autoplay, and does not replay stale unlocked outcomes
+  ---
+  duration_ms: 0.1585
+  type: 'test'
+  ...
+# Subtest: loading a campaign stops old queued sounds and allows future new outcomes after a counter rewind
+ok 27 - loading a campaign stops old queued sounds and allows future new outcomes after a counter rewind
+  ---
+  duration_ms: 0.1151
+  type: 'test'
+  ...
+# Subtest: disable, dispose and media failures clear pending SFX; playback has no music dependency
+ok 28 - disable, dispose and media failures clear pending SFX; playback has no music dependency
+  ---
+  duration_ms: 0.4969
+  type: 'test'
+  ...
+# Subtest: DOM media nodes are removed on normal end, media error, stop and disposal
+ok 29 - DOM media nodes are removed on normal end, media error, stop and disposal
+  ---
+  duration_ms: 0.2407
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 283.9284

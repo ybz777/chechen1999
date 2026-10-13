@@ -1,0 +1,1484 @@
+{
+  "viewportChecks": [
+    1440,
+    390
+  ],
+  "evidence": [
+    {
+      "view": "catalog-desktop",
+      "id": "mp443",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "gsh18",
+      "images": [
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "sr1",
+      "images": [
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "pm63",
+      "images": [
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "sks",
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "tt33",
+      "images": [
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "nagant1895",
+      "images": [
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "skorpion",
+      "images": [
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "cz75",
+      "images": [
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "9a91",
+      "images": [
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "catalog-desktop",
+      "id": "bizon",
+      "images": [
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "height": 1024,
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "view": "inventory-desktop",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "mp443",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "mp443",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "gsh18",
+      "images": [
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "gsh18",
+      "images": [
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "sr1",
+      "images": [
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "sr1",
+      "images": [
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "pm63",
+      "images": [
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "pm63",
+      "images": [
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "sks",
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "sks",
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "tt33",
+      "images": [
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "tt33",
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "nagant1895",
+      "images": [
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "nagant1895",
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "skorpion",
+      "images": [
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "skorpion",
+      "images": [
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "cz75",
+      "images": [
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "cz75",
+      "images": [
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "9a91",
+      "images": [
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "9a91",
+      "images": [
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "detail-desktop",
+      "id": "bizon",
+      "images": [
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "equipment-desktop",
+      "id": "bizon",
+      "images": [
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "inventory-equipment-mobile",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "box": {
+            "height": 70,
+            "width": 75.125
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "box": {
+            "height": 70,
+            "width": 75.125
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "MP-443 Grach",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "box": {
+            "height": 100,
+            "width": 138.5416717529297
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "box": {
+            "height": 60,
+            "width": 151.20834350585938
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "mp443",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "gsh18",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "GSh-18",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-gsh18-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "sr1",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "pm63",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "sks",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-sks-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "tt33",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "TT-33 Tokarev",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-tt33-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "nagant1895",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "Nagant M1895 revolver",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "skorpion",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "cz75",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "CZ 75 · original pre-B",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "9a91",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "9A-91 · 9×39",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-9a91-early-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "catalog-mobile",
+      "id": "bizon",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "box": {
+            "height": 180,
+            "width": 286
+          },
+          "fit": "contain",
+          "loaded": true,
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "merchant-desktop",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "merchant-mobile",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Your available inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Trader inventory",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    },
+    {
+      "view": "loot-desktop",
+      "dialog": "Battlefield loot",
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        },
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ]
+    },
+    {
+      "view": "loot-mobile",
+      "documentWidth": 375,
+      "images": [
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Encounter Loot",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        },
+        {
+          "alt": "MP-443 Grach",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-mp443-grach-olive-v4.png"
+        },
+        {
+          "alt": "GSh-18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-gsh18-olive-v4.png"
+        },
+        {
+          "alt": "SR-1 Vektor · original 9×21",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-sr1-vektor-olive-v4.png"
+        },
+        {
+          "alt": "PM-63 RAK · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-pm63-rak-olive-v4.png"
+        },
+        {
+          "alt": "SKS · Soviet fixed magazine",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-sks-olive-v4.png"
+        },
+        {
+          "alt": "TT-33 Tokarev",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-tt33-olive-v4.png"
+        },
+        {
+          "alt": "Nagant M1895 revolver",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-nagant-m1895-olive-v4.png"
+        },
+        {
+          "alt": "vz. 61 Škorpion · 7.65 mm",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-vz61-skorpion-olive-v4.png"
+        },
+        {
+          "alt": "CZ 75 · original pre-B",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-cz75-preb-olive-v4.png"
+        },
+        {
+          "alt": "9A-91 · 9×39",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-9a91-early-olive-v4.png"
+        },
+        {
+          "alt": "PP-19 Bizon-2 · 9×18",
+          "fit": "contain",
+          "loaded": true,
+          "pane": "Inventory",
+          "src": "/art/item-pp19-bizon2-olive-v4.png"
+        }
+      ],
+      "viewport": 390
+    }
+  ],
+  "console": []
+}

@@ -1,0 +1,539 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "466729": {
+        "pageid": 466729,
+        "ns": 6,
+        "title": "File:Pistol TT33.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62158,
+            "width": 524,
+            "height": 344,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pistol_TT33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pistol_TT33.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=466729",
+            "sha1": "627e674a36dc5a2017fc554ddc92da05cd51dd3f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2005-12-18 10:01:05",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pistol TT33",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Files with no machine-readable source|TT pistol|Media missing infobox template|Attribution only license",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Attribution",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "7702741": {
+        "pageid": 7702741,
+        "ns": 6,
+        "title": "File:Soviet M1895 revolver.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5385724,
+            "width": 4288,
+            "height": 2848,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Soviet_M1895_revolver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Soviet_M1895_revolver.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7702741",
+            "sha1": "474d7675db89b3a237de85cc3603e3f1bdcfdb2c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-08-31 17:33:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Soviet M1895 revolver",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Nagant M1895|License migration redundant|Self-published work|Collections of the Fort Lewis Military Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Soviet M1895 revolver, Fort Lewis Military Museum, Fort Lewis, Washington, USA. Part of a display of the weapons of the Korean War.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-08-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Photo by <a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GFDL, CC-BY-SA-3.0 granted by photographer; photographer must be credited and license terms complied with.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "9479279": {
+        "pageid": 9479279,
+        "ns": 6,
+        "title": "File:Officers nagant revolver.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 80781,
+            "width": 617,
+            "height": 361,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Officers_nagant_revolver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Officers_nagant_revolver.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=9479279",
+            "sha1": "4c4b2ac4068a77f211519a8f70617c62b84986c9",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-02-14 20:53:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Officers nagant revolver",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon PowerShot SX10 IS|Retouched pictures|Nagant M1895|January 2010 in Helsinki|Self-published work|PD-self|Derivatives of files by User:MKFI|Uploaded with derivativeFX|Finland photographs taken on 2010-01-03|Collections of the Military Museum of Finland",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "60.174519",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "24.960606",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "7.62 mm Nagant revolver, shortened special model, double-action, produced 1929.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-01-03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Red_army_pistols_and_automatic_weapons.JPG\" title=\"File:Red army pistols and automatic weapons.JPG\">Red_army_pistols_and_automatic_weapons.JPG</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Red_army_pistols_and_automatic_weapons.JPG\" title=\"File:Red army pistols and automatic weapons.JPG\">Red_army_pistols_and_automatic_weapons.JPG</a>: <a href=\"//commons.wikimedia.org/wiki/User:MKFI\" title=\"User:MKFI\">MKFI</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Commonsnoop\" title=\"User:Commonsnoop\">Commonsnoop</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Commonsnoop\" title=\"User talk:Commonsnoop\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "12278164": {
+        "pageid": 12278164,
+        "ns": 6,
+        "title": "File:TT33.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 583050,
+            "width": 2197,
+            "height": 1411,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/TT33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:TT33.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=12278164",
+            "sha1": "c1cfae421242326c99e3326563d9e04eb1c74a7c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-05-05 17:43:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TT33",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|TT pistol|License migration redundant|Self-published work|Files by User:KEN from no.wikipedia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Russian Tula Tokarev 1933 (TT-33) from my own collection.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:KEN\" title=\"User:KEN\">KEN</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "37797365": {
+        "pageid": 37797365,
+        "ns": 6,
+        "title": "File:TT-33.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1736335,
+            "width": 2000,
+            "height": 1124,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/TT-33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:TT-33.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=37797365",
+            "sha1": "ecf5897d6741feb5aed16905296b48e84b25e789",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-01-11 01:00:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TT-33",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-GF2|TT pistol|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Soviet produced TT-33 pistol made by the Tula Arsenal in 1937",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-01-10 19:26:21",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Darkest2000&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Darkest2000 (page does not exist)\">Michael Tsay</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "57331262": {
+        "pageid": 57331262,
+        "ns": 6,
+        "title": "File:9х18 пистолет-пулемет ПП-91 Кедр 01.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3270876,
+            "width": 2250,
+            "height": 1500,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/9%D1%8518_%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82-%D0%BF%D1%83%D0%BB%D0%B5%D0%BC%D0%B5%D1%82_%D0%9F%D0%9F-91_%D0%9A%D0%B5%D0%B4%D1%80_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:9%D1%8518_%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82-%D0%BF%D1%83%D0%BB%D0%B5%D0%BC%D0%B5%D1%82_%D0%9F%D0%9F-91_%D0%9A%D0%B5%D0%B4%D1%80_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=57331262",
+            "sha1": "005b07cb0a65e650f20b0b1f81b0c82d3551a08a",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-23 15:03:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "9х18 пистолет-пулемет ПП-91 Кедр 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PP-91 Kedr|Files from external sources with reviewed licenses|Items with VRTS permission confirmed|Photos by Vitaly Kuzmin",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "9x18 submachine gun PP-91 Kedr",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-01-10 13:06:48",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.vitalykuzmin.net/Military/9A-91-AEK-919K-PP-91/\">http://www.vitalykuzmin.net/Military/9A-91-AEK-919K-PP-91/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:VitalyKuzmin\" title=\"User:VitalyKuzmin\">Vitaly V. Kuzmin</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

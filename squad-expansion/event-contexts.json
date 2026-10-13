@@ -1,0 +1,1472 @@
+{
+  "event-001": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-002": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-003": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-004": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-005": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-006": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-007": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-008": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-009": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-010": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-011": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-012": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-013": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-014": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-015": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-016": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-017": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-018": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-019": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-020": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-021": {
+    "contexts": [
+      "outdoors",
+      "street"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-022": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-023": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-024": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-025": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-026": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-027": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-028": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-029": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-030": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-031": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-032": {
+    "contexts": [
+      "checkpoint",
+      "street"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-033": {
+    "contexts": [
+      "checkpoint",
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-034": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-035": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-036": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-037": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-038": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-039": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-040": {
+    "contexts": [
+      "checkpoint"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-041": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-042": {
+    "contexts": [
+      "outdoors",
+      "clinic"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-043": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-044": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-045": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-046": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-047": {
+    "contexts": [
+      "market"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-048": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-049": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-050": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-051": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-052": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-053": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-054": {
+    "contexts": [
+      "workshop"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-055": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-056": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-057": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-058": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-059": {
+    "contexts": [
+      "market"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-060": {
+    "contexts": [
+      "workshop"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-061": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-062": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-063": {
+    "contexts": [
+      "clinic"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-064": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-065": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-066": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-067": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-068": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-069": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-070": {
+    "contexts": [
+      "workshop"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-071": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-072": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-073": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-074": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-075": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-076": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-077": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-078": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-079": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-080": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-081": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-082": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-083": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-084": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-085": {
+    "contexts": [
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-086": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-087": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-088": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-089": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-090": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-091": {
+    "contexts": [
+      "market"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-092": {
+    "contexts": [
+      "market",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-093": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-094": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-095": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-096": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-097": {
+    "contexts": [
+      "workshop"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-098": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": false,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-099": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-100": {
+    "contexts": [
+      "outdoors",
+      "workshop"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-101": {
+    "contexts": [
+      "street",
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "travel",
+      "meet",
+      "scout"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  },
+  "event-102": {
+    "contexts": [
+      "shelter"
+    ],
+    "activities": [
+      "search",
+      "meet",
+      "rest"
+    ],
+    "cooldownDays": 14,
+    "once": true,
+    "historicalNote": "Authored fictional encounter within the researched civilian and regional setting; no claim of a documented individual incident."
+  }
+}

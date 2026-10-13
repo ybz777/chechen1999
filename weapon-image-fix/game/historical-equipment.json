@@ -1,0 +1,790 @@
+[
+  {
+    "id": "walther-p38",
+    "name": "Walther P38 · steel frame",
+    "category": "Weapon",
+    "description": "Rare private historical-surplus acquisition. Regional conflict use is unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "feed": 8,
+    "weight": 0.84,
+    "price": 2500,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.75,
+    "reliability": 0.96,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1938,
+    "acquisitionProfile": "collection",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×19 mm Parabellum",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-walther-p38.jpg",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "walther-p38",
+      "Walther P38 · steel frame",
+      "Walther P38"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/walther-p38-eng/"
+    ]
+  },
+  {
+    "id": "borz",
+    "name": "Borz · Chechen K6-92-pattern · 9×18",
+    "category": "Weapon",
+    "description": "Locally made K6-92-pattern copy associated with mid-1990s Chechen production, 30-round selected configuration. The Borz name also covers other workshop designs; low reliability and physical parameters are game approximations. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 30,
+    "weight": 1.96,
+    "price": 3067,
+    "damage": 19,
+    "range": 60,
+    "precision": 0.58,
+    "reliability": 0.73,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1995,
+    "acquisitionProfile": "local",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-borz.png",
+    "noise": 3,
+    "durability": 65,
+    "handling": 0.8,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "borz",
+      "Borz · Chechen K6-92-pattern · 9×18",
+      "Borz"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/armenia-submachine-guns/k6-92-eng/"
+    ]
+  },
+  {
+    "id": "ppsh41",
+    "name": "PPSh-41 · 71-round drum",
+    "category": "Weapon",
+    "description": "Legacy Soviet firearm. Occasional militia cache or old collection; not routine federal issue. Damage, precision, range, reliability and handling are game abstractions. Inventory mass includes the empty drum (approximately 1 kg); loaded cartridges add their own weight. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "762x25",
+    "feed": 71,
+    "weight": 4.63,
+    "price": 3067,
+    "damage": 24,
+    "range": 150,
+    "precision": 0.7,
+    "reliability": 0.93,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1941,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "7.62×25 mm Tokarev",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-ppsh41.jpg",
+    "noise": 3,
+    "durability": 110,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "ppsh41",
+      "PPSh-41 · 71-round drum",
+      "PPSh-41"
+    ],
+    "references": [
+      "https://api.pageplace.de/preview/DT0400.9781941998243_A35500730/preview-9781941998243_A35500730.pdf"
+    ]
+  },
+  {
+    "id": "tt33",
+    "name": "TT-33 Tokarev",
+    "category": "Weapon",
+    "description": "Original Soviet 7.62×25 configuration. Occasional legacy sidearm, collection or militia supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "762x25",
+    "feed": 8,
+    "weight": 0.85,
+    "price": 2000,
+    "damage": 25,
+    "range": 50,
+    "precision": 0.73,
+    "reliability": 0.96,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1933,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Short recoil; locked breech; single action",
+    "cartridge": "7.62×25 mm Tokarev",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-tt33-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "tt33",
+      "TT-33 Tokarev",
+      "TT-33 Tokarev"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/"
+    ]
+  },
+  {
+    "id": "nagant1895",
+    "name": "Nagant M1895 revolver",
+    "category": "Weapon",
+    "description": "Seven-round original cylinder and 7.62×38 mmR cartridge. Gate loading is modeled as one cartridge per reload action. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "762x38r",
+    "feed": 7,
+    "weight": 0.8,
+    "price": 2500,
+    "damage": 16,
+    "range": 40,
+    "precision": 0.68,
+    "reliability": 0.975,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1895,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Gas-seal revolver; double action",
+    "cartridge": "7.62×38 mmR Nagant",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-nagant-m1895-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "single cartridge through loading gate",
+    "reloadRounds": 1,
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "nagant1895",
+      "Nagant M1895 revolver",
+      "Nagant M1895 revolver"
+    ],
+    "references": [
+      "https://www.forgottenweapons.com/other-handguns/m1895-nagant/"
+    ]
+  },
+  {
+    "id": "sks",
+    "name": "SKS · Soviet fixed magazine",
+    "category": "Weapon",
+    "description": "Fixed ten-round magazine; loose-cartridge/stripper-clip reload abstraction. Occasional rural or militia legacy supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "762x39",
+    "feed": 10,
+    "weight": 3.85,
+    "price": 3067,
+    "damage": 31,
+    "range": 300,
+    "precision": 0.8,
+    "reliability": 0.975,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1949,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Gas operated; tilting bolt; semi-automatic",
+    "cartridge": "7.62×39 mm",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-sks-olive-v4.png",
+    "noise": 4,
+    "durability": 120,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "fixed magazine; loose rounds/stripper clip abstraction",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "sks",
+      "SKS · Soviet fixed magazine",
+      "SKS"
+    ],
+    "references": [
+      "https://collection.nam.ac.uk/detail.php?acc=1963-12-251--94"
+    ]
+  },
+  {
+    "id": "ots14",
+    "name": "OTs-14 Groza-4 · 9×39",
+    "category": "Weapon",
+    "description": "Very rare Groza-4 compact rifle configuration, without an included grenade launcher. Limited police/security issue; poor handling and uncertain local unit allocation. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "9x39",
+    "feed": 20,
+    "weight": 2.7,
+    "price": 4600,
+    "damage": 33,
+    "range": 200,
+    "precision": 0.69,
+    "reliability": 0.91,
+    "rarity": 6,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "restricted",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×39 mm",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-ots14.png",
+    "noise": 4,
+    "durability": 90,
+    "handling": 0.72,
+    "mobility": 0.06,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "ots14",
+      "OTs-14 Groza-4 · 9×39",
+      "OTs-14 Groza-4",
+      "OTs-14",
+      "Groza",
+      "Groza-4"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/oc-14-groza-eng/"
+    ]
+  },
+  {
+    "id": "skorpion",
+    "name": "vz. 61 Škorpion · 7.65 mm",
+    "category": "Weapon",
+    "description": "Original 7.65×17 mm Browning/.32 ACP variant. Exceptional private/foreign-surplus source; conflict-specific presence is unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "765x17",
+    "feed": 20,
+    "weight": 1.3,
+    "price": 3833,
+    "damage": 15,
+    "range": 75,
+    "precision": 0.68,
+    "reliability": 0.95,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1961,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Closed-bolt blowback; select fire",
+    "cartridge": "7.65×17 mm Browning (.32 ACP)",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-vz61-skorpion-olive-v4.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "skorpion",
+      "vz. 61 Škorpion · 7.65 mm",
+      "vz. 61 Škorpion",
+      "Skorpion",
+      "vz61",
+      "vz. 61"
+    ],
+    "references": [
+      "https://www.army.cz/assets/multimedia-a-knihovna/casopisy/a-report/ar1_2016.pdf"
+    ]
+  },
+  {
+    "id": "cz75",
+    "name": "CZ 75 · original pre-B",
+    "category": "Weapon",
+    "description": "Original pre-B 15-round 9×19 model. Exceptional private import; no claim of ordinary Chechen or federal issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "feed": 15,
+    "weight": 1.12,
+    "price": 2500,
+    "damage": 24,
+    "range": 50,
+    "precision": 0.8,
+    "reliability": 0.975,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1975,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×19 mm Parabellum",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-cz75-preb-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "cz75",
+      "CZ 75 · original pre-B",
+      "CZ 75"
+    ],
+    "references": [
+      "https://www.czub.cz/download/2321/yearbook.pdf"
+    ]
+  },
+  {
+    "id": "pm63",
+    "name": "PM-63 RAK · 9×18",
+    "category": "Weapon",
+    "description": "Polish 9×18 variant with a 25-round magazine. Rare foreign-surplus/black-market acquisition; local use unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 25,
+    "weight": 1.6,
+    "price": 3833,
+    "damage": 20,
+    "range": 100,
+    "precision": 0.67,
+    "reliability": 0.93,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1965,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-pm63-rak-olive-v4.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "pm63",
+      "PM-63 RAK · 9×18",
+      "PM-63 RAK"
+    ],
+    "references": [
+      "https://excitapolonia.pl/en/museum-of-technics/department_small_arms/pm-63"
+    ]
+  },
+  {
+    "id": "kedr",
+    "name": "PP-91 Kedr",
+    "category": "Weapon",
+    "description": "Russian police/security firearm in serial production from 1994. Restricted security contacts and equipment caches, not routine infantry issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 30,
+    "weight": 1.55,
+    "price": 3067,
+    "damage": 20,
+    "range": 100,
+    "precision": 0.72,
+    "reliability": 0.96,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "mechanism": "Closed-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-kedr.jpg",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "kedr",
+      "PP-91 Kedr",
+      "PP-91 Kedr"
+    ],
+    "references": [
+      "https://zmgun.ru/history"
+    ]
+  },
+  {
+    "id": "klin",
+    "name": "PP-9 Klin · PMM configuration",
+    "category": "Weapon",
+    "description": "Strengthened Kedr derivative. This catalog configuration uses scarce high-pressure 9×18 PMM; it cannot feed an ordinary PM or Kedr. Standard PM loading is historically possible but not modeled for this configuration. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18pmm",
+    "feed": 30,
+    "weight": 1.55,
+    "price": 3833,
+    "damage": 23,
+    "range": 125,
+    "precision": 0.7,
+    "reliability": 0.94,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "mechanism": "Delayed blowback; grooved chamber; select fire",
+    "cartridge": "9×18 mm PMM",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-klin.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "klin",
+      "PP-9 Klin · PMM configuration",
+      "PP-9 Klin"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pp-91-kedr-klin-eng/"
+    ]
+  },
+  {
+    "id": "sr1",
+    "name": "SR-1 Vektor · original 9×21",
+    "category": "Weapon",
+    "description": "Original SR-1, also called Gyurza/Vektor; 1996 restricted FSB/FSO introduction. No modern SR1MP rails, no 9×19 assignment; highly rare in-game security supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x21",
+    "feed": 18,
+    "weight": 0.9,
+    "price": 3000,
+    "damage": 29,
+    "range": 75,
+    "precision": 0.78,
+    "reliability": 0.96,
+    "rarity": 6,
+    "year": 1999,
+    "introductionYear": 1996,
+    "acquisitionProfile": "security",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×21 mm Russian Gyurza",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-sr1-vektor-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "sr1",
+      "SR-1 Vektor · original 9×21",
+      "SR-1 Vektor",
+      "SR-1",
+      "Gyurza",
+      "Vektor"
+    ],
+    "references": [
+      "https://www.rostec.ru/media/news/zmei-v-kobure-ot-gyurzy-do-poloza/"
+    ]
+  },
+  {
+    "id": "sr2",
+    "name": "SR-2 Veresk · original",
+    "category": "Weapon",
+    "description": "Original Veresk, not later SR-2M/MP. Presented in 1999; world generation conservatively begins in 2000 because local 1999 delivery is unverified. Highly rare security sources. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x21",
+    "feed": 30,
+    "weight": 1.61,
+    "price": 4600,
+    "damage": 27,
+    "range": 150,
+    "precision": 0.75,
+    "reliability": 0.93,
+    "rarity": 6,
+    "year": 2000,
+    "introductionYear": 1999,
+    "acquisitionProfile": "security",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×21 mm Russian Gyurza",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-sr2.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "sr2",
+      "SR-2 Veresk · original",
+      "SR-2 Veresk"
+    ],
+    "references": [
+      "https://modernfirearms.net/ru/pistolety-pulemety/rossija-pistolety-pulemety/sr-2-veresk/"
+    ]
+  },
+  {
+    "id": "9a91",
+    "name": "9A-91 · 9×39",
+    "category": "Weapon",
+    "description": "Compact 9×39 police/security rifle. Small-scale production from 1994; restricted contacts and rare equipment caches. No claim of routine war-zone issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "9x39",
+    "feed": 20,
+    "weight": 2.1,
+    "price": 3833,
+    "damage": 32,
+    "range": 200,
+    "precision": 0.73,
+    "reliability": 0.95,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "restricted",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×39 mm",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9a91-early-olive-v4.png",
+    "noise": 4,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9a91",
+      "9A-91 · 9×39",
+      "9A-91"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/9a-91-eng/"
+    ]
+  },
+  {
+    "id": "762x25",
+    "name": "7.62×25 mm Tokarev cartridges",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.011,
+    "price": 18,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1930,
+    "acquisitionProfile": "legacy",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762x25.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.62×25 mm Tokarev cartridges",
+      "762x25"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/"
+    ]
+  },
+  {
+    "id": "762x38r",
+    "name": "7.62×38 mmR Nagant cartridges",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.011,
+    "price": 24,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1895,
+    "acquisitionProfile": "legacy",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762x38r.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.62×38 mmR Nagant cartridges",
+      "762x38r"
+    ],
+    "references": [
+      "https://www.forgottenweapons.com/other-handguns/m1895-nagant/"
+    ]
+  },
+  {
+    "id": "765x17",
+    "name": "7.65×17 mm Browning · .32 ACP",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.008,
+    "price": 24,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1899,
+    "acquisitionProfile": "foreign",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-765x17.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.65×17 mm Browning · .32 ACP",
+      "765x17"
+    ],
+    "references": [
+      "https://www.army.cz/assets/multimedia-a-knihovna/casopisy/a-report/ar1_2016.pdf"
+    ]
+  },
+  {
+    "id": "9x21",
+    "name": "9×21 mm Russian Gyurza cartridges",
+    "category": "Ammunition",
+    "description": "Russian 9×21 cartridge family for SR-1 and SR-2, distinct from 9×21 IMI. SP-10/SP-11 loading differences are abstracted into one compatible caliber record. Cartridges remain separate inventory entries; no free ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.012,
+    "price": 45,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1996,
+    "acquisitionProfile": "security",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9x21.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9×21 mm Russian Gyurza cartridges",
+      "9x21",
+      "SP-10",
+      "SP-11"
+    ],
+    "references": [
+      "https://elements.rostec.ru/media/news/kalashnikov-postavil-minoborony-rossii-partiyu-patronov-9kh21-mm-/"
+    ]
+  },
+  {
+    "id": "9x18pmm",
+    "name": "9×18 mm PMM cartridges",
+    "category": "Ammunition",
+    "description": "High-pressure PMM ammunition. Only the modeled Klin configuration accepts it; incompatible with ordinary PM, APS, Kedr and Borz.",
+    "weight": 0.01,
+    "price": 30,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9x18pmm.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9×18 mm PMM cartridges",
+      "9x18pmm"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pp-91-kedr-klin-eng/"
+    ]
+  }
+]

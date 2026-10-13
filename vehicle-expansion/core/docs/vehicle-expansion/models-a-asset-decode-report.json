@@ -1,0 +1,68 @@
+{
+  "check": "Pillow verify and full pixel decoding of final PNGs and real-photo JPG references",
+  "files": [
+    {
+      "path": "public/art/item-vehicle-gaz69.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2625879,
+      "sha256": "a6625f5df0f6859e85f96e896e6363c52a16c9e374f6b1a5a9f61d1ce7bfd683",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "public/art/item-vehicle-lada2106.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2699449,
+      "sha256": "f36f777709b7e405683880761f22148c7bc0494c6211aa7d3a30dedc514c42c1",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "public/art/item-vehicle-uaz469.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2237093,
+      "sha256": "a13c6dd11c1260598098d9b2c5298c5b4161f38640eb19612ea227d3b9c693cb",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "references/gaz69-reference.jpg",
+      "width": 4691,
+      "height": 2960,
+      "format": "JPEG",
+      "bytes": 10419708,
+      "sha256": "c59a4e0c6ae999ad98494fa853812b8f71fdab04999ef7087130f185304b5f62",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "references/lada2106-front-reference.jpg",
+      "width": 3521,
+      "height": 2651,
+      "format": "JPEG",
+      "bytes": 2682310,
+      "sha256": "aa8c6d7fc60e8707b2ecbf6ccf262c4724f485e4ad35dd0d2308569aa37f2b91",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "references/lada2106-reference.jpg",
+      "width": 2193,
+      "height": 1651,
+      "format": "JPEG",
+      "bytes": 1255394,
+      "sha256": "cceef0478f779500943db52fdf8d86b3a3d68c7988658831e15811b77574e900",
+      "decodedSuccessfully": true
+    },
+    {
+      "path": "references/uaz469-reference.jpg",
+      "width": 1200,
+      "height": 800,
+      "format": "JPEG",
+      "bytes": 265299,
+      "sha256": "a04b64056b15a8073284b1146e401a81232394b969490485f946ad76f29541b2",
+      "decodedSuccessfully": true
+    }
+  ]
+}

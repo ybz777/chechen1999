@@ -1,0 +1,218 @@
+{
+  "verifiedAt": "2026-10-13",
+  "catalogAudit": {
+    "newWeapons": 7,
+    "newAmmunition": 2,
+    "reusedAmmunition": [
+      "9x19"
+    ],
+    "ordinaryFactionAssignment": false,
+    "originalSchemaCompatible": true
+  },
+  "items": [
+    {
+      "id": "m16a2",
+      "name": "M16A2 · fixed-stock rifle",
+      "modelHistory": "Colt production began in June 1983; the Army first unit was equipped in January 1987. US service chronology does not establish Chechen use.",
+      "selectedVariant": "Standard 20-inch rifle, fixed A2 stock, integral A2 carry handle and 30-round gray aluminum magazine.",
+      "modelReferences": [
+        "https://asc.army.mil/docs/wsh2/1989-wsh.pdf",
+        "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=31489",
+        "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "Generic M16-family reports do not identify the exact A2 variant. No ordinary faction issue is assumed.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-m16a2.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4",
+          "https://salw-guide.bicc.de/images/weapon/027/rv-02-600w.png"
+        ]
+      }
+    },
+    {
+      "id": "m4a1",
+      "name": "M4A1 · early polymer-handguard carbine",
+      "modelHistory": "The US Army states that SOCOM used M4A1 carbines from 1994. The selected polymer handguard and fiberlite stock fit the early period.",
+      "selectedVariant": "Early 14.5-inch M4A1 with removable A2 handle, stepped barrel, polymer handguard and 30-round 5.56 magazine.",
+      "modelReferences": [
+        "https://www.army.mil/article/126553/beefier_carbines_en_route_to_soldiers",
+        "https://www.colt.com/timeline/",
+        "https://cpeground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M4A1-Carbine/"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "Current official weight figures can include later heavy-barrel versions. The selected early configuration mass is approximate. Exact 1999 Chechen use is unverified.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-m4a1.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://www.colt.com/timeline/",
+          "https://www.colt.com/wp-content/uploads/2024/08/1994-2-1024x431.jpg"
+        ]
+      }
+    },
+    {
+      "id": "colt723",
+      "name": "Colt Model 723 · A1 field-sight carbine",
+      "modelHistory": "A first-person account records issue of a factory-new Model 723 in late 1988. The exact first production year was not verified; introductionYear is omitted.",
+      "selectedVariant": "A1 field-sight fixed handle, case-deflector upper, thin 14.5-inch barrel, short round handguard and fiberlite stock. Factory configurations varied; one pattern is defined here.",
+      "modelReferences": [
+        "https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine",
+        "https://www.youtube.com/watch?v=n6zfTYQ09Rs"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "The visual reference is an identified recreation. No exact Model 723 regional use was verified; selected configuration weight is approximate.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-colt723.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine",
+          "https://media.bravocompanymfg.com/files/2017-05/-mg-1666.jpg?ccf5c9149f"
+        ]
+      }
+    },
+    {
+      "id": "m1911a1",
+      "name": "M1911A1 · WW2 USGI pattern",
+      "modelHistory": "NHHC dates the M1911A1 improvements and adoption to 1926. The selected image depicts the WW2 USGI pattern.",
+      "selectedVariant": "Single-action 7-round .45 ACP pistol with short trigger, frame relief cuts, arched housing and GI grip safety.",
+      "modelReferences": [
+        "https://www.history.navy.mil/our-collections/artifacts/arms-and-ordnance/small-arms/handguns/45-caliber-M1911A1-pistol-Moitoret.html",
+        "https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection",
+        "https://www.bicc.de/Pdf/2020/Events/SALW_Guide_2021_Edition.pdf"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "The family existed and circulated internationally before 1999. Exact local holdings are unverified; the exceptional private transfer is fictional.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-m1911a1.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection",
+          "https://www.nationalww2museum.org/sites/default/files/styles/wide_large/public/2020-04/2016.189.001_3%20-%20Larry%20Decuers_0.jpg?h=dec22bcf"
+        ]
+      }
+    },
+    {
+      "id": "p226",
+      "name": "SIG Sauer P226 · classic unrailed 9 mm",
+      "modelHistory": "The manufacturer’s 40th anniversary in 2024 places P226 introduction in 1984.",
+      "selectedVariant": "Classic 9 mm folded carbon-steel slide, unrailed alloy frame, two-piece grips and 15-round magazine; not a modern MK25 or Legion.",
+      "modelReferences": [
+        "https://www.sigsauer.com/blog/sig-sauer-to-celebrate-the-40th-anniversary-of-the-p226-in-2024",
+        "https://www.sigsauer.com/media/sigsauer/resources/OPERATORS_MANUAL_CLASSIC_LINE_PISTOLS_ENGLISH_1204276-01_REV00_LR.pdf",
+        "https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "Modern stainless-slide weights do not identify this lighter original variant. Configuration mass is approximate. No Russian specialist or Chechen issue is assigned.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-p226.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/63/SIG_P226_img_1624.jpg"
+        ]
+      }
+    },
+    {
+      "id": "beretta92fs",
+      "name": "Beretta 92FS · black unrailed 9 mm",
+      "modelHistory": "The FS slide-retention change belongs to the late-1980s F/FS transition. Exact introduction timing was not established from dependable primary material; introductionYear is omitted.",
+      "selectedVariant": "Black Bruniton 9 mm 92FS, open slide, slide-mounted safety/decocker, 15-round magazine and no accessory rail.",
+      "modelReferences": [
+        "https://www.berettadefense.com/products/92fs-bdt/",
+        "https://www.beretta.com/content/dam/beretta-usa/user-manuals/90_Series_Manual.pdf"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "Manufacturer mass figures vary by configuration: 0.945–0.975 kg with empty magazine. The original Model 92 date and M9 contract date do not establish FS introduction or local presence.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-beretta92fs.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://www.berettadefense.com/products/92fs-bdt/",
+          "https://www.berettadefense.com/wp-content/uploads/2022/03/92fs_bdt_listing001-5.png"
+        ]
+      }
+    },
+    {
+      "id": "glock17",
+      "name": "Glock 17 · Generation 2",
+      "modelHistory": "The manufacturer specifies Generation 2 production from 1988 through 1998; that generation is selected for 1999.",
+      "selectedVariant": "Full-size black polymer 9 mm pistol, 17-round magazine, no rail, no finger grooves and no front slide serrations.",
+      "modelReferences": [
+        "https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17",
+        "https://eu.glock.com/en/Explore-GLOCK/GLOCK-masterpieces",
+        "https://salw-guide.bicc.de/en/weapon/view/2/glock-17"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "Global distribution or criminal circulation does not prove exact Gen2 conflict presence. No assumed Russian Spetsnaz assignment.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-glock17.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17",
+          "https://eu.glock.com/-/media/Global/EU/GLOCK-GmbH-2019/Newsletter-2022/GLOCK17-Gen1-Gen5/Newsletter-Generations-Animation_Gen2.ashx?q=90&iw=1000"
+        ]
+      }
+    },
+    {
+      "id": "556x45",
+      "name": "5.56×45 mm NATO cartridges",
+      "modelHistory": "FN Herstal identifies SS109 as the NATO standard adopted in 1980. Period ball loadings use one compatible inventory record.",
+      "selectedVariant": "Rimless bottleneck 5.56×45 family, shared by all three AR-pattern weapons.",
+      "modelReferences": [
+        "https://fnherstal.com/en/defence/ammunition/556x45mm/",
+        "https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "The generated caliber image makes no dated factory lot, packaging or regional stock claim.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-556x45.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington",
+          "https://salw-guide.bicc.de/images/ammunition/004/q-01.png"
+        ]
+      }
+    },
+    {
+      "id": "45acp",
+      "name": ".45 ACP · .45 Auto cartridges",
+      "modelHistory": "The M1911-family cartridge predates the selected M1911A1. Compatibility and geometry were checked against NHHC, BICC and manufacturer material.",
+      "selectedVariant": "Rimless straight-case .45 ACP / .45 Auto with ordinary round-nose FMJ geometry.",
+      "modelReferences": [
+        "https://salw-guide.bicc.de/en/ammunition/view/6/45-acp",
+        "https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g"
+      ],
+      "localAvailabilityEvidence": "Exact-model presence in 1999 Chechnya is unverified. A fictional exceptional private transfer does not imply standard faction issue.",
+      "evidenceLimits": "The modern manufacturer reference is used for physical cartridge form, without claiming modern packaging existed locally in 1999.",
+      "gameAvailability": "The 1999 game gate is distinct from service history. The western acquisition profile excludes ordinary enemy, loot and trader stock.",
+      "image": {
+        "path": "/art/item-45acp.png",
+        "type": "Generated photorealistic reference reconstruction; not an archival photograph",
+        "referenceUrls": [
+          "https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g",
+          "https://geco-ammunition.com/resources/user_upload/product_images/article/2317714/2317714_geco_45_auto_full_metal_jacket_14-9g_ammunition.jpg"
+        ]
+      }
+    }
+  ],
+  "contextSources": [
+    {
+      "url": "https://www.smallarmssurvey.org/sites/default/files/resources/Small-Arms-Survey-2001-Chapter-05-EN.pdf",
+      "supports": "General grey-market, black-market and domestic procurement mechanisms. Does not establish each requested model or Russian unit issue."
+    },
+    {
+      "url": "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4",
+      "supports": "Current global and regional family distribution is not proof of exact model circulation in 1999."
+    }
+  ]
+}

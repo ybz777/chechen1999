@@ -1,0 +1,152 @@
+[
+  {
+    "id": "vehicle-gaz66",
+    "name": "GAZ-66-01 · canvas cargo truck",
+    "category": "Vehicle",
+    "description": "Soviet gasoline 4×4 cab-over cargo truck in the standard canvas-covered body configuration documented by the 1982 factory manual. Two cab seats; no extra troop seating is assumed. Petrol tanks total 210 L and rated cargo load is 2000 kg. Published road maximum 90 km/h is separate from the game’s 32 km/h average and 0.34 L/km operating allowance. Nonportable ownership record; actual curb mass is separate from inventory weight.",
+    "weight": 0,
+    "price": 24000,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1964,
+    "sources": [
+      "mechanic",
+      "specialist"
+    ],
+    "image": "/art/item-vehicle-gaz66.png",
+    "durability": 100,
+    "lootEligible": false,
+    "startEligible": false,
+    "nonPortable": true,
+    "crew": 1,
+    "aliases": [
+      "GAZ-66",
+      "GAZ66",
+      "GAZ-66-01",
+      "Shishiga"
+    ],
+    "vehicleSpec": {
+      "fuelId": "fuel",
+      "fuelCapacity": 210,
+      "litresPerKm": 0.34,
+      "roadSpeed": 32,
+      "maxRoadSpeed": 90,
+      "passengers": 2,
+      "cargoKg": 2000,
+      "curbKg": 3470,
+      "dimensions": "5805 × 2322 × 2520 mm (canvas height)",
+      "terrain": {
+        "urban": 0.8,
+        "plain": 1,
+        "village": 0.85,
+        "camp": 0.65,
+        "forest": 0.6,
+        "mountain": 0.35
+      }
+    },
+    "references": [
+      "https://djvu.online/file/vbsoIioNmarDp",
+      "https://museum.gaz.ru/history/gaz-history/",
+      "https://commons.wikimedia.org/wiki/File:GAZ_66_Two-Ton_Truck,_Duxford_2024-06-29.jpg"
+    ]
+  },
+  {
+    "id": "vehicle-uaz452",
+    "name": "UAZ-452V · period passenger minibus",
+    "category": "Vehicle",
+    "description": "Early gasoline UAZ-452V passenger minibus represented by the 1973 technical book, with ten passengers plus the driver. Two petrol tanks total 86 L. Published maximum 95 km/h is separate from the game’s 34 km/h average and 0.20 L/km operating allowance. The 50 kg luggage allowance is a conservative game limit at full seating, not a published independent payload rating. Nonportable vehicle ownership; curb mass is separate from inventory weight.",
+    "weight": 0,
+    "price": 16500,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "mechanic"
+    ],
+    "image": "/art/item-vehicle-uaz452.png",
+    "durability": 100,
+    "lootEligible": false,
+    "startEligible": false,
+    "nonPortable": true,
+    "crew": 1,
+    "aliases": [
+      "UAZ-452",
+      "UAZ452",
+      "UAZ-452V",
+      "UAZ452V",
+      "Bukhanka",
+      "Loaf minibus"
+    ],
+    "vehicleSpec": {
+      "fuelId": "fuel",
+      "fuelCapacity": 86,
+      "litresPerKm": 0.2,
+      "roadSpeed": 34,
+      "maxRoadSpeed": 95,
+      "passengers": 11,
+      "cargoKg": 50,
+      "curbKg": 1870,
+      "dimensions": "4360 × 1940 × 2090 mm",
+      "terrain": {
+        "urban": 0.9,
+        "plain": 1,
+        "village": 0.9,
+        "camp": 0.75,
+        "forest": 0.65,
+        "mountain": 0.45
+      }
+    },
+    "references": [
+      "https://ru.djvu.online/file/1aDKay7XQkTqc",
+      "https://www.uaz.ru/blog/classic-uaz-family",
+      "https://base.garant.ru/182900/f7ee959fd36b5699076b35abf4f52c5c/"
+    ]
+  },
+  {
+    "id": "vehicle-btr80",
+    "name": "BTR-80 · standard diesel APC",
+    "category": "Vehicle",
+    "description": "Standard Soviet/Russian diesel 8×8 personnel carrier, distinct from twin-petrol BTR-70 and tracked BMP vehicles. Ten seats total: three crew and seven dismounts. Fuel capacity 300 L; technical description lists an 80 km/h road maximum and 48 L/100 km highway consumption. Game average 30 km/h, 0.55 L/km and 250 kg personal-baggage allowance are balancing values. Published 13,600 kg is full/combat mass; 12,600 kg curbKg is only an unloaded game estimate. Very rare restricted specialist acquisition. Mounted weapons are visual identification only and cannot be operated or looted.",
+    "weight": 0,
+    "price": 180000,
+    "rarity": 6,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-vehicle-btr80.png",
+    "durability": 100,
+    "lootEligible": false,
+    "startEligible": false,
+    "nonPortable": true,
+    "crew": 3,
+    "aliases": [
+      "BTR-80",
+      "BTR80",
+      "GAZ-5903"
+    ],
+    "vehicleSpec": {
+      "fuelId": "fuel-diesel",
+      "fuelCapacity": 300,
+      "litresPerKm": 0.55,
+      "roadSpeed": 30,
+      "maxRoadSpeed": 80,
+      "passengers": 10,
+      "cargoKg": 250,
+      "curbKg": 12600,
+      "dimensions": "7700 × 2900 × 2410 mm (full mass); 2520 mm without occupants",
+      "terrain": {
+        "urban": 0.65,
+        "plain": 1,
+        "village": 0.7,
+        "camp": 0.45,
+        "forest": 0.45,
+        "mountain": 0.25
+      }
+    },
+    "references": [
+      "https://djvu.online/file/y9h2kHtzmqE3v",
+      "https://commons.wikimedia.org/wiki/File:BTR-80_DA-ST-89-06586.JPEG",
+      "https://commons.wikimedia.org/wiki/File:Moscow_OMON_BTR-80_(1).jpg"
+    ]
+  }
+]

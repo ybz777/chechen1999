@@ -1,0 +1,18 @@
+{
+  "command": "node --test scripts/historical-music.test.mjs",
+  "stagedManifest": ".chechnya/test-audio-manifest.json",
+  "tests": 14,
+  "passed": 14,
+  "failed": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "checkedAt": "2026-10-13T05:06:00Z",
+  "coverage": [
+    "Retained originals and eight new IDs exactly once",
+    "Interleaved category selection indices",
+    "Previous/next sequential wrap",
+    "Cultural category and anthem-period distinctions",
+    "Every new local audio file, container header and SHA-256",
+    "Complete separate recording/composition/arrangement rights and attribution metadata"
+  ]
+}

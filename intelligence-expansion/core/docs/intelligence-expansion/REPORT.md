@@ -1,0 +1,87 @@
+# Intelligence, military headwear, rare Western firearms, and ambush audit
+
+Implemented in the existing local game, using its canonical item registry, merchant stock generator, inventory/equipment/loot interfaces, world clock, persistent Campaign state, and target personnel dialogue. No separate encounter or clock system was introduced.
+
+## Delivered behavior
+
+- Intelligence is numbered 07 between Market and Journal, with an olive panel-style navigation button, amber status indicator, keyboard focus and an active state. It remains accessible without equipment and explains acquisition.
+- Nokia 5110 GSM 900, Motorola StarTAC 80 GSM 900 and Motorola Radius GP300 analog VHF provide capability-based access. Existing Portable receiver remains receive-only. A wired tank-crew helmet does not provide standalone radio access. Devices work when carried by a living group member, without requiring a particular equipment slot.
+- Radios scan five abstract categories of compatible unencrypted broadcasts or relayed news for 10 minutes, with a20 minute scan interval. Outcomes include static/routine chatter, unverified rumor, contradictory reports, useful route/road information and rare private-trader introductions. Useful reports change the map's discovered locations, scouted records, route closures, journal, or actionable leads. No decryption or arbitrary military-frequency interception is represented.
+- Phone numbers are explicitly shared by willing existing contacts or relevant merchants. Existing NPC conversations and the trade window provide actual acquisition actions. Contacts are not granted on migration or automatically copied from the NPC registry. Fictional exchange numbers have no real-world dialing purpose.
+- Phones make5 minute calls to acquired contacts. A coarse fictional infrastructure model permits uncertain service in settlements and no GSM service in remote forest/mountain locations. This is a game abstraction, not a historical coverage map. Successful news can reveal routes, create a medical water delivery or provide a private-trader introduction.
+- Important incoming calls are considered by the existing campaign tick, not a real-time timer. They pause travel, search, rest and ambush waits at the exact simulated timestamp, retaining the planned traffic/event decision and remaining activity/leg duration. Answer/ignore costs3 minutes of world time while retaining activity time; explicit resume is required. Busy conversations, combat, trading and other popups defer calls. Missed calls are recorded without failing unrelated missions. Opportunities expire selectively.
+- Contacts, relationships, calls, missed-call history, reports, leads and completed one-time outcomes survive save/load. Old version 2 and legacy saves migrate with empty Intelligence state and no free device. Duplicate/malformed saved Intelligence records are rejected.
+
+## Headwear and historical limits
+
+Eight additions: TSh-4M-L, steel SSSh-94 SFERA-S, exact FORT Kiver-M, olive cotton pilotka,1998 Flora field cap, grey enlisted military ushanka, charcoal cuffed civilian beanie and fine-knit olive surplus-style liner. Existing civilian ushanka and older helmets are retained without duplicates.
+
+TSh-4M-L provides padded impact protection and wired intercom construction, with **zero ballistic coverage**. All ordinary caps/knits have zero ballistic protection. SFERA-S uses the existing head armor calculation with an abstract pistol/fragment tier 2, without claiming rifle or face protection. Kiver-M's exact introduction and campaign presence could not be reliably established: it is **catalog-only**, excluded from generated stock, loot, starting loads and encounter issue. Its catalog year is a visibility gate, not an invented introduction date or certification. Game armor tiers, prices, warmth and garment mass estimates are disclosed as abstractions. No postwar EMR/VKPO camouflage ushanka was passed off as 1999 equipment; the requested camo winter variant remains omitted for lack of a verified period pattern.
+
+Detailed evidence and uncertainties: [headwear report](HEADWEAR-REPORT.md), [device report](COMMUNICATIONS-ASSETS-REPORT.md), [Western firearm report](WESTERN-RESEARCH-REPORT.md). These identify exact model references, weights, materials, dates, photographed distinctions and source URLs.
+
+## Western weapons, ammunition and rarity
+
+Added M16A2, early polymer-handguard M4A1, Colt 723 with A1 field rear sight, WW2 USGI M1911A1, classic unrailed9mm P226, unrailed black92FS and Glock 17 Generation 2. Only missing5.56×45 and.45ACP cartridge records were added; P226/92FS/Glock reuse9×19. No inventory magazine items are required or added for these weapons. Existing reserve reload, weapon performance and combat calculations are reused.
+
+No reliable exact-model Chechen deployment evidence was established. Worldwide existence is not treated as regional service evidence. All seven have rarity 6 and an isolated western acquisition profile. They have zero probability in ordinary soldiers, rebel/militia/foreign-volunteer loadouts, cargo, ordinary searches/caches, mission rewards, civilian merchants and regular surplus. Glock 17 is not assigned to Spetsnaz.
+
+Eligible private specialist contacts in Grozny/Gudermes/Argun/the hidden cache have a per-model weapon probability of 0.00022, aggregate0.00154. Only one contextual weapon draw occurs per restock. An urban Grozny/Gudermes arms contact from 2000 onward has an even smaller per-model 0.000008 chance; opening, relationship and rare-stock trust restrictions still apply. This optional dealer provenance is explicitly uncertain. Limited separate matching ammunition is possible; weapon images/records do not grant a loaded magazine. Other weapon rarity settings remain unchanged.
+
+The deterministic sample in [rarity-results.json](rarity-results.json) observed67 Western weapon appearances in 50,000 eligible private draws(0.134%) and 15 appearances in 10,000 actual merchant restocks(0.15%), maximum one per stock. Ordinary contexts remain exactly zero. These are gameplay distribution tests, not measured historical frequencies. Device stock is independently contextual and reasonably obtainable, without guaranteed minimum filling or extra stock on repeat UI reads. Relevant building/repair/market searches and appropriate discovery caches have modest device chances.
+
+## Conditional ambush audit
+
+| Capability | Before audit | Delivered change |
+|---|---|---|
+| Chechen separatist armed targets | Existing couriers/smugglers generated at appropriate southern positions | Existing definitions and dialogue preserved |
+| Local Chechen irregulars | Existing irregular-group actually generated, with AKM/civilian gear | Clarified its local identity and motivation; retained its existing pool and equipment |
+| Foreign volunteers/mujahideen | No explicit reachable target definition | Added one low-weight foreign-volunteers target in southern forest/mountain locations, through existing traffic registry/loot/personnel conversation |
+| Encounter conversation access | Functional contact/negotiate dispatch into personnel dialogue | Reused directly |
+| Recruitment, wages, missions, cooperation, peaceful departure and conflict | Functional outcomes already existed | Preserved; new target uses the same handlers |
+| Completed one-time conversation protection | Repeating Communicate could increase reputation repeatedly | Guarded cooperation to the opening stage and one attempt per target encounter |
+
+Before-change evidence in [ambush-before-audit.json](ambush-before-audit.json) records3,000 actual target draws and live command-handler conversation tests. Couriers/irregulars appeared and dialogue worked; the repeated-talk reproduction increased reputation twice. New tests verify target generation, refuge-city exclusions, recruitment with equipment transferred rather than duplicated, peaceful departure, retained wait time and the repeat guard.
+
+[HRW eyewitness research](https://www.hrw.org/reports/2000/russia_chechnya2/Rusch004-02.htm) distinguishes local and foreign fighters in late November 1999. It supports the existence of distinct groups, not these exact fictional road encounters, nationalities, individual biographies, unit equipment or locations. The group illustration, liaison, motivations and southern spawn restrictions are cautious setting inferences. No universal hostility or Western gun assignment is added.
+
+## Artwork and sources
+
+Twenty unique new item images are photorealistic reference-guided generated 1536×1024 PNGs, full items on military olive woven canvas. One additional fictional encounter illustration is generated. Canonical catalog associations and all existing rendering surfaces use the local files with contain sizing. Research-only third-party photographs are not packaged into public assets. The P226 adaptation retains Rama/CC BY-SA 2.0 France attribution and source/license metadata. There are no unresolved required image licenses. Generated images are reconstructions, not archival photographs or engineering drawings. Fine Kiver mounting hardware and exact tank connector details are limited by the available references.
+
+| Canonical item | Local image filename | Inspected reference sources |
+|---|---|---|
+| Nokia 5110 · GSM 900 | item-nokia-5110.png | [reference1](https://www.mobilephonemuseum.com/phone-detail/nokia-5110), [reference2](https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf) |
+| Motorola StarTAC 80 · GSM 900 | item-startac-80.png | [reference1](https://www.mobilephonemuseum.com/phone-detail/startac-80) |
+| Motorola Radius GP300 · VHF 16-channel | item-gp300-vhf.png | [reference1](https://www.omnific.com.au/attached_files/gp300sheet.pdf), [reference2](https://www.manualslib.com/manual/3985718/Motorola-Gp300.html), [reference3](https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf), [reference4](https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf) |
+| TSh-4M-L summer tank-crew communications helmet | item-tsh4m-l.png | [reference1](https://luchost.n4.biz/products), [reference2](https://unicont.com/marine_electronics/assets/components/devices/TPA-1007/TPA-1007_manual_tech_2_ru.pdf), [reference3](https://www.epicmilitaria.com/original-soviet-tanker-summer-helmet.html) |
+| SSSh-94 SFERA-S steel protective helmet | item-sssh94-sfera-s.png | [reference1](https://www.world-war-helmets.com/fiche/Casque-Russe-SSsh-94), [reference2](https://nordicdefencereview.com/when-weight-equals-survival-inside-russias-heavy-assault-helmets/), [reference3](https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf), [reference4](https://neva-target.ru/50262-shlem-zashchitnyy-sssh-94-sfera-s.html) |
+| FORT Kiver-M ballistic helmet · availability unverified | item-kiver-m.png | [reference1](https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf), [reference2](https://www.fort.ru/) |
+| Olive cotton pilotka · Soviet surplus service cap | item-pilotka-olive.png | [reference1](https://servicebattalion.ca/museum-artifact/cap-wedge-military-russian-pilotka/), [reference2](https://ar.culture.ru/en/subject/pilotka-5), [reference3](https://www.russianwarrior.com/1994_uni_index_army.htm) |
+| Russian Flora cotton field cap · 1998 pattern | item-cap-flora.png | [reference1](https://www.russianwarrior.com/1998_Uniform_Eachday_summer.htm), [reference2](https://www.armysurplus.sk/ciapka-polna-flora-vsr-98-rusko-original/) |
+| Grey military ushanka · enlisted wool-pile surplus | item-ushanka-military-grey.png | [reference1](https://allgosts.ru/61/040/gost_1076-86), [reference2](https://sovietuniform.com/soviet-military-ushanka-hat-history/), [reference3](https://ushanka.com/product/soviet-soldier-winter-hat/) |
+| Charcoal cuffed wool-blend beanie | item-beanie-charcoal.png | [reference1](https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast) |
+| Olive fine-knit surplus-style liner cap | item-beanie-surplus-olive.png | [reference1](https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast), [reference2](https://sovietuniform.com/soviet-military-ushanka-hat-history/) |
+| M16A2 · fixed-stock rifle | item-m16a2.png | [reference1](https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4), [reference2](https://salw-guide.bicc.de/images/weapon/027/rv-02-600w.png) |
+| M4A1 · early polymer-handguard carbine | item-m4a1.png | [reference1](https://www.colt.com/timeline/), [reference2](https://www.colt.com/wp-content/uploads/2024/08/1994-2-1024x431.jpg) |
+| Colt Model 723 · A1 field-sight carbine | item-colt723.png | [reference1](https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine), [reference2](https://media.bravocompanymfg.com/files/2017-05/-mg-1666.jpg?ccf5c9149f) |
+| M1911A1 · WW2 USGI pattern | item-m1911a1.png | [reference1](https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection), [reference2](https://www.nationalww2museum.org/sites/default/files/styles/wide_large/public/2020-04/2016.189.001_3%20-%20Larry%20Decuers_0.jpg?h=dec22bcf) |
+| SIG Sauer P226 · classic unrailed 9 mm | item-p226.png | [reference1](https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg), [reference2](https://upload.wikimedia.org/wikipedia/commons/6/63/SIG_P226_img_1624.jpg) |
+| Beretta 92FS · black unrailed 9 mm | item-beretta92fs.png | [reference1](https://www.berettadefense.com/products/92fs-bdt/), [reference2](https://www.berettadefense.com/wp-content/uploads/2022/03/92fs_bdt_listing001-5.png) |
+| Glock 17 · Generation 2 | item-glock17.png | [reference1](https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17), [reference2](https://eu.glock.com/-/media/Global/EU/GLOCK-GmbH-2019/Newsletter-2022/GLOCK17-Gen1-Gen5/Newsletter-Generations-Animation_Gen2.ashx?q=90&iw=1000) |
+| 5.56×45 mm NATO cartridges | item-556x45.png | [reference1](https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington), [reference2](https://salw-guide.bicc.de/images/ammunition/004/q-01.png) |
+| .45 ACP · .45 Auto cartridges | item-45acp.png | [reference1](https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g), [reference2](https://geco-ammunition.com/resources/user_upload/product_images/article/2317714/2317714_geco_45_auto_full_metal_jacket_14-9g_ammunition.jpg) |
+
+Full per-image hashes, licenses and visualQA: [catalog audit](catalog-audit.json), [headwear manifest](headwear-asset-manifest.json), [device/encounter manifest](communications-asset-manifest.json), [Western manifest](western-asset-manifest.json). Exact generation prompts and photographed reference URLs are retained in headwear-prompts.json, communications-prompts.json and western-prompts.json. Encounter image: traffic-foreign-volunteers.png; its source context is the HRW eyewitness report above.
+
+## Verification
+
+- Full test suite: **883 passed,0 failed**. Includes migration, calls during four activity types, save/load during ringing, missing-device behavior, remote connection failure, one-time leads, expiration, merchant contact and non-guaranteed device stock, calibers/direct reserve reload, repeated rarity generation, headwear protection, all three target categories, recruitment and duplicate-reputation prevention.
+- TypeScript: passed. Asset validator:496 unique local images,193 canonical items,0 errors/0 warnings. Production build: passed. Repository has no configured lint command.
+- Browser:78 recorded checks, desktop 1440×1000 and mobile 390×844. All 20 new catalog entries load their actual 1536×1024 image; inventory,18 equippable entries, trading and loot use correct unique images and contain sizing. No document horizontal overflow, and no console warnings/errors were observed.
+- Actual UI radio scan, outgoing medical call, water delivery, merchant number acquisition, incoming ambush call with 103 minutes retained, answer/resume, foreign-group conversation and peaceful departure were exercised. Screenshots and DOM-backed evidence are in [qa/browser-evidence.json](qa/browser-evidence.json). Images were inspected visually before generation and again in rendered UI.
+- Rendering fixtures are explicit debug campaigns, used only in the separate 3002 preview. Their large staged merchant/loot inventories test rendering and are not evidence of normal stock distribution. The existing 3000 demo and user save were not replaced. Kiver-M appearing in a deliberately constructed rendering fixture does not create a normal acquisition path.
+
+Remaining historical uncertainties are disclosed above and in the model reports: exact TSh subvariant chronology, SFERA production/weight variation, Kiver-M date/rating/local availability, exact Colt 723 / Beretta 92FS introduction dates, device regional circulation and Western exact-model local presence. No reliable period camouflage ushanka was found. These limits were handled by conservative gates, omission or catalog-only visibility rather than invented certainty.
+
+The live 3000 demo returned HTTP 200 with exact installed hashes for all 21 new assets ([HTTP audit](http-audit.json)). [Scope audit](scope-audit.json) confirms the previous 173 items retain their statistics and images; only Portable receiver description/capability metadata changed. Final check logs are tests.txt, typecheck.txt, validation.txt and build.txt.

@@ -1,0 +1,750 @@
+[
+  {
+    "id": "nokia-5110",
+    "name": "Nokia 5110 · GSM 900",
+    "category": "Communications",
+    "description": "Consumer GSM 900 handset introduced in 1998, with monochrome display and replaceable cover. Calls need working cellular infrastructure; ownership does not guarantee a connection in damaged or remote areas. Regional 1999 circulation is a plausible civilian-trade inference, not a documented combatant-issue claim.",
+    "weight": 0.17,
+    "price": 700,
+    "rarity": 2,
+    "year": 1999,
+    "introductionYear": 1998,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-nokia-5110.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Nokia5110",
+      "Nokia 5110",
+      "5110"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/nokia-5110",
+      "https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf"
+    ]
+  },
+  {
+    "id": "startac-80",
+    "name": "Motorola StarTAC 80 · GSM 900",
+    "category": "Communications",
+    "description": "1997 single-band GSM 900 clamshell phone with a monochrome dot-matrix display in the lower body. This is the European GSM variant, not a US analog AMPS phone. Imported secondhand civilian stock is plausible but local conflict use is unverified. Calls depend on functioning network infrastructure.",
+    "weight": 0.112,
+    "price": 1100,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1997,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-startac-80.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Motorola StarTAC",
+      "StarTAC80",
+      "StarTAC 80 GSM900"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/startac-80"
+    ]
+  },
+  {
+    "id": "gp300-vhf",
+    "name": "Motorola Radius GP300 · VHF 16-channel",
+    "category": "Communications",
+    "description": "Early 1990s commercial analog VHF radio, selected 146–174 MHz sixteen-channel configuration without a display or keypad. Motorola documentation predates 1999. It monitors programmed compatible local analog channels; it cannot make GSM calls, decode encrypted signals, or receive arbitrary military frequencies. Imported professional/surplus acquisition is plausible, while unit-specific conflict deployment is unverified.",
+    "weight": 0.509,
+    "price": 900,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1991,
+    "sources": [
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "handheld-radio",
+    "communicationType": "radio",
+    "communicationCapabilities": [
+      "scan",
+      "local-radio"
+    ],
+    "communicationNetwork": "Analog VHF 146–174 MHz; 16 programmed channels",
+    "acquisitionProfile": "professional-communications",
+    "image": "/art/item-gp300-vhf.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "GP300",
+      "MotorolaGP300",
+      "Radius GP300 VHF"
+    ],
+    "references": [
+      "https://www.omnific.com.au/attached_files/gp300sheet.pdf",
+      "https://www.manualslib.com/manual/3985718/Motorola-Gp300.html",
+      "https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf",
+      "https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf"
+    ]
+  },
+  {
+    "id": "tsh4m-l",
+    "name": "TSh-4M-L summer tank-crew communications helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 0.95,
+    "price": 550,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 85,
+    "mobility": 0.02,
+    "subtype": "crew-headwear",
+    "description": "Black cotton-canvas summer padded tank-crew helmet with earphone pockets, forehead and crown cushioning, fastening flaps and wired vehicle-intercom headset. Padding reduces knocks against a vehicle interior; it is not ballistic armor and gives no bullet protection. The headset requires a compatible powered vehicle/intercom and is not a standalone radio. Approximate 0.95 kg summer-set burden; exact production introduction is not verified.",
+    "availabilityNote": "Late-Soviet/Russian crew equipment; plausible 1999 vehicle stores or specialist surplus. Exact TSh-4M-L subvariant introduction is unresolved; the 1999 game gate is not a claimed adoption date.",
+    "image": "/art/item-tsh4m-l.png",
+    "aliases": [
+      "TSh-4M-L",
+      "TSH-4M-L",
+      "ТШ-4М-Л"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://luchost.n4.biz/products",
+      "https://unicont.com/marine_electronics/assets/components/devices/TPA-1007/TPA-1007_manual_tech_2_ru.pdf",
+      "https://www.epicmilitaria.com/original-soviet-tanker-summer-helmet.html"
+    ],
+    "acquisitionProfile": "tank-crew-headwear"
+  },
+  {
+    "id": "sssh94-sfera-s",
+    "name": "SSSh-94 SFERA-S steel protective helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 3.4,
+    "price": 2600,
+    "rarity": 5,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.34,
+    "armorTier": 2,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 105,
+    "mobility": 0.1,
+    "subtype": "protection",
+    "description": "Steel SFERA-S helmet: segmented steel protective elements carried in a padded fabric assembly, with adjustable lacing and a chin cup. This is SSSh-94, not the lighter titanium STSh-81. Model dates to the mid-1990s; reported assembled weights vary roughly 3.2–3.5 kg. Pistol/fragment threat protection is represented by the existing abstract game tier, not a rifle-proof rating; the face remains uncovered.",
+    "availabilityNote": "Scarce specialist/MVD equipment in the 1999 campaign. References differ between 1994 design and 1995 production, and report differing measured weights. Game tier 2 is not a GOST certification.",
+    "image": "/art/item-sssh94-sfera-s.png",
+    "aliases": [
+      "SSSh-94",
+      "SSSh-94 Sfera-S",
+      "SFERA-S steel helmet",
+      "ССШ-94 СФЕРА-С"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://www.world-war-helmets.com/fiche/Casque-Russe-SSsh-94",
+      "https://nordicdefencereview.com/when-weight-equals-survival-inside-russias-heavy-assault-helmets/",
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://neva-target.ru/50262-shlem-zashchitnyy-sssh-94-sfera-s.html"
+    ],
+    "acquisitionProfile": "steel-specialist-headwear"
+  },
+  {
+    "id": "kiver-m",
+    "name": "FORT Kiver-M ballistic helmet · availability unverified",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.6,
+    "price": 2400,
+    "rarity": 6,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.2,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 95,
+    "mobility": 0.03,
+    "subtype": "protection",
+    "acquisitionProfile": "historical-unverified",
+    "description": "Specific FORT Kiver-M full-coverage composite law-enforcement helmet with deep ear/nape coverage, fabric cover and period visor mounting hardware. Shown without the optional face shield. A real security reference lists about 1.6 kg and Twaron construction; exact certified rating and campaign-period introduction could not be independently verified. Conservative game tier 1 is an explicit gameplay abstraction, not a certification or rifle-protection claim.",
+    "availabilityNote": "Catalog reference only: no verified campaign-period availability. Excluded from generated merchants, loot and starting kits. 1999 is catalog visibility only, not an invented introduction year.",
+    "image": "/art/item-kiver-m.png",
+    "aliases": [
+      "FORT Kiver-M",
+      "Kiver-M",
+      "ФОРТ Кивер-М"
+    ],
+    "lootEligible": false,
+    "startEligible": false,
+    "references": [
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://www.fort.ru/"
+    ]
+  },
+  {
+    "id": "pilotka-olive",
+    "name": "Olive cotton pilotka · Soviet surplus service cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.12,
+    "price": 65,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 70,
+    "subtype": "headwear",
+    "description": "Compact cotton-twill wedge side cap with folded side panels and a recessed crown crease. A plain used Soviet-surplus service cap with the detachable badge removed; not a helmet. Approximate garment weight and warmth are gameplay estimates. No ballistic protection.",
+    "availabilityNote": "Soviet surplus was retained and circulated after 1991. This item represents an unbadged older cotton cap, not a claim that every Russian unit wore this exact variant in 1999.",
+    "image": "/art/item-pilotka-olive.png",
+    "aliases": [
+      "Olive pilotka",
+      "Cotton pilotka",
+      "Soviet surplus service cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://servicebattalion.ca/museum-artifact/cap-wedge-military-russian-pilotka/",
+      "https://ar.culture.ru/en/subject/pilotka-5",
+      "https://www.russianwarrior.com/1994_uni_index_army.htm"
+    ]
+  },
+  {
+    "id": "cap-flora",
+    "name": "Russian Flora cotton field cap · 1998 pattern",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.16,
+    "price": 115,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "camouflage": 0.04,
+    "durability": 75,
+    "subtype": "headwear",
+    "description": "Original-pattern cotton field cap in horizontal organic Flora camouflage, with a short curved visor, side ventilation eyelets and fold-down ear/neck flap secured over the crown. Badge absent on this surplus example. Approximate garment burden and insulation only; no ballistic protection. Headwear camouflage is descriptive because the existing combat concealment calculation uses the clothing slot.",
+    "availabilityNote": "Flora pattern entered circulation around 1998; plausible mixed supply in 1999, without implying immediate universal issue. Excludes later digital EMR/VKPO patterns.",
+    "introductionYear": 1998,
+    "image": "/art/item-cap-flora.png",
+    "aliases": [
+      "Flora field cap",
+      "VSR-98 field cap",
+      "Russian Flora cotton field cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://www.russianwarrior.com/1998_Uniform_Eachday_summer.htm",
+      "https://www.armysurplus.sk/ciapka-polna-flora-vsr-98-rusko-original/"
+    ]
+  },
+  {
+    "id": "ushanka-military-grey",
+    "name": "Grey military ushanka · enlisted wool-pile surplus",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.35,
+    "price": 135,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 4,
+    "durability": 80,
+    "subtype": "headwear",
+    "description": "Structured enlisted winter ushanka: grey wool-cloth crown, woven wool-pile artificial fur, insulated lining and ear flaps held with cloth ties. This plain surplus example has its removable insignia removed. Different construction from the existing civilian ushanka; approximate garment weight and insulation are gameplay estimates. Warmth only, no ballistic protection.",
+    "availabilityNote": "Soviet GOST 1076-86 construction retained as late-Soviet/Russian surplus. No modern VKPO camouflage model is represented as Chechen-war issue.",
+    "image": "/art/item-ushanka-military-grey.png",
+    "aliases": [
+      "Grey military ushanka",
+      "GOST enlisted ushanka",
+      "Military winter ushanka"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://allgosts.ru/61/040/gost_1076-86",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/",
+      "https://ushanka.com/product/soviet-soldier-winter-hat/"
+    ]
+  },
+  {
+    "id": "beanie-charcoal",
+    "name": "Charcoal cuffed wool-blend beanie",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.13,
+    "price": 70,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 3,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Ordinary civilian heavy rib-knit wool-blend hat with a thick turned-up cuff and a shaped closed crown. Charcoal grey, unbranded and moderately worn. Plausible everyday late-1990s winter clothing; no named military-issue claim. Approximate garment weight and insulation only, with no ballistic protection.",
+    "availabilityNote": "Generic civilian garment reconstruction. The modern IWM shop photograph is a knit-construction reference, not evidence of this exact product's presence in Chechnya.",
+    "image": "/art/item-beanie-charcoal.png",
+    "aliases": [
+      "Charcoal beanie",
+      "Cuffed wool beanie"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast"
+    ]
+  },
+  {
+    "id": "beanie-surplus-olive",
+    "name": "Olive fine-knit surplus-style liner cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.08,
+    "price": 60,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 2,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Light unbranded wool-blend skull cap with fine stockinette knitting, a narrow ribbed lower edge and no folded cuff. A practical surplus-style garment distinct from the heavy civilian beanie. This is not a claimed official Russian model or a later VKPO fleece cap. Approximate garment burden and warmth only; no ballistic protection.",
+    "availabilityNote": "Generic period-compatible utility knitwear reconstruction, without an asserted issue date or unit affiliation. Reference supports knit construction rather than exact historical provenance.",
+    "image": "/art/item-beanie-surplus-olive.png",
+    "aliases": [
+      "Olive knit cap",
+      "Surplus-style liner cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/"
+    ]
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m16a2",
+    "name": "M16A2 · fixed-stock rifle",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.64,
+    "price": 13000,
+    "damage": 31,
+    "range": 400,
+    "precision": 0.79,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.92,
+    "introductionYear": 1983,
+    "mechanism": "Gas operated; rotating bolt; semi-auto / three-round burst",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Standard 20-inch rifle with integral A2 carry handle, round handguards and fixed A2 stock. Empty-magazine mass is included; carried ammunition adds weight separately.",
+    "aliases": [
+      "M16A2",
+      "Colt M16A2"
+    ],
+    "references": [
+      "https://asc.army.mil/docs/wsh2/1989-wsh.pdf",
+      "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=31489",
+      "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4"
+    ],
+    "image": "/art/item-m16a2.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m4a1",
+    "name": "M4A1 · early polymer-handguard carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.05,
+    "price": 14500,
+    "damage": 29,
+    "range": 300,
+    "precision": 0.76,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.99,
+    "introductionYear": 1994,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Early 14.5-inch configuration with detachable A2 carry handle, polymer handguards and narrow fiberlite telescoping stock. Does not depict later railed/SOPMOD accessories. Empty-magazine mass is included; cartridges remain separate.",
+    "aliases": [
+      "M4A1",
+      "Colt M4A1",
+      "early M4A1"
+    ],
+    "references": [
+      "https://www.army.mil/article/126553/beefier_carbines_en_route_to_soldiers",
+      "https://www.colt.com/timeline/",
+      "https://cpeground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M4A1-Carbine/"
+    ],
+    "image": "/art/item-m4a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "colt723",
+    "name": "Colt Model 723 · A1 field-sight carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 2.8,
+    "price": 15000,
+    "damage": 29,
+    "range": 250,
+    "precision": 0.74,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 1,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Selected late-1980s configuration: integral A1 field-sight carry handle, case-deflector upper, thin 14.5-inch barrel and narrow fiberlite stock. First-person issue evidence establishes existence by late 1988; exact introduction year and weight of this selected configuration remain approximate. Not an M4A1 or 727.",
+    "aliases": [
+      "Colt 723",
+      "RO723",
+      "Model 723",
+      "CAR-15 Model 723"
+    ],
+    "references": [
+      "https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine",
+      "https://www.youtube.com/watch?v=n6zfTYQ09Rs"
+    ],
+    "image": "/art/item-colt723.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m1911a1",
+    "name": "M1911A1 · WW2 USGI pattern",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "45acp",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "feed": 7,
+    "weight": 1.105,
+    "price": 6000,
+    "damage": 25,
+    "range": 40,
+    "precision": 0.71,
+    "reliability": 0.95,
+    "noise": 2,
+    "handling": 0.94,
+    "introductionYear": 1926,
+    "mechanism": "Short recoil; locked breech; single action",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. USGI M1911A1 pattern: short solid trigger, finger-relief frame cuts, arched mainspring housing and brown checkered plastic grips. No modern competition beavertail, skeletonized trigger or rail.",
+    "aliases": [
+      "M1911",
+      "M1911A1",
+      "1911",
+      "Colt M1911A1"
+    ],
+    "references": [
+      "https://www.history.navy.mil/our-collections/artifacts/arms-and-ordnance/small-arms/handguns/45-caliber-M1911A1-pistol-Moitoret.html",
+      "https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection",
+      "https://salw-guide.bicc.de/en/weapon/view/1/colt-m1911"
+    ],
+    "image": "/art/item-m1911a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "p226",
+    "name": "SIG Sauer P226 · classic unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.855,
+    "price": 7500,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.97,
+    "introductionYear": 1984,
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic original folded-carbon-steel-slide 9 mm variant with two-piece grips and an unrailed aluminum frame. Weight is an approximate configuration value, not the heavier modern stainless-slide MK25 specification.",
+    "aliases": [
+      "P226",
+      "SIG P226",
+      "SIG Sauer P226"
+    ],
+    "references": [
+      "https://www.sigsauer.com/blog/sig-sauer-to-celebrate-the-40th-anniversary-of-the-p226-in-2024",
+      "https://www.sigsauer.com/media/sigsauer/resources/OPERATORS_MANUAL_CLASSIC_LINE_PISTOLS_ENGLISH_1204276-01_REV00_LR.pdf",
+      "https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg"
+    ],
+    "image": "/art/item-p226.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "beretta92fs",
+    "name": "Beretta 92FS · black unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.975,
+    "price": 6800,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.96,
+    "mechanism": "Short recoil; falling locking block; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic black 92FS with open slide, slide-mounted safety/decocker, aluminum frame and no accessory rail. The FS retention change is a late-1980s development; exact F-to-FS introduction timing is not asserted. Manufacturer mass figures differ by configuration (roughly 0.945–0.975 kg with empty magazine).",
+    "aliases": [
+      "Beretta 92",
+      "Beretta 92FS",
+      "92FS",
+      "92 FS"
+    ],
+    "references": [
+      "https://www.berettadefense.com/products/92fs-bdt/",
+      "https://www.beretta.com/content/dam/beretta-usa/user-manuals/90_Series_Manual.pdf"
+    ],
+    "image": "/art/item-beretta92fs.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "glock17",
+    "name": "Glock 17 · Generation 2",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 17,
+    "weight": 0.625,
+    "price": 7400,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.75,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 1,
+    "introductionYear": 1988,
+    "mechanism": "Short recoil; locked breech; striker fired",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Generation 2 (1988–1998 manufacture): no finger grooves, no accessory rail and rear-only slide serrations. No Russian specialist-unit issue is assumed. Empty-magazine mass is an approximate period value.",
+    "aliases": [
+      "Glock 17",
+      "G17",
+      "Glock 17 Gen2",
+      "Glock 17 Generation 2"
+    ],
+    "references": [
+      "https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17",
+      "https://eu.glock.com/en/Explore-GLOCK/GLOCK-masterpieces",
+      "https://salw-guide.bicc.de/en/weapon/view/2/glock-17"
+    ],
+    "image": "/art/item-glock17.png"
+  },
+  {
+    "id": "556x45",
+    "name": "5.56×45 mm NATO cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported ball ammunition, shared by M16A2, M4A1 and Model 723. One compatible caliber abstraction covers period ball loadings; no free ammunition or magazine inventory item is granted with weapons. Exact 1999 regional stock is unverified.",
+    "weight": 0.012,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-556x45.png",
+    "cartridge": "5.56×45 mm NATO",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "5.56 NATO",
+      "5.56×45",
+      "5.56x45",
+      "556x45",
+      "5.56 mm cartridges"
+    ],
+    "references": [
+      "https://fnherstal.com/en/defence/ammunition/556x45mm/",
+      "https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington"
+    ]
+  },
+  {
+    "id": "45acp",
+    "name": ".45 ACP · .45 Auto cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported .45 ACP ball ammunition for the M1911A1. Not .45 Auto Rim, .45 GAP or .45 Colt. Cartridges are consumed directly from reserve; purchased weapons remain empty. Exact 1999 regional stock is unverified.",
+    "weight": 0.021,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-45acp.png",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      ".45 ACP",
+      ".45 Auto",
+      "45ACP",
+      "11.43×23",
+      "11.43x23"
+    ],
+    "references": [
+      "https://salw-guide.bicc.de/en/ammunition/view/6/45-acp",
+      "https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g"
+    ]
+  }
+]

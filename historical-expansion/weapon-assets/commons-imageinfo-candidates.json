@@ -1,0 +1,905 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "736906": {
+        "pageid": 736906,
+        "ns": 6,
+        "title": "File:WaltherP38 de Kar98.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 42290,
+            "width": 800,
+            "height": 533,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/WaltherP38_de_Kar98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:WaltherP38_de_Kar98.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=736906",
+            "sha1": "5b9add088296f1228e17c63cf17e8af50a0cac9f",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-04-27 18:42:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "WaltherP38 de Kar98",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Walther P38|Files with no machine-readable author|Files with no machine-readable source|License migration completed|Media missing infobox template",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "1074960": {
+        "pageid": 1074960,
+        "ns": 6,
+        "title": "File:Soviet machine gun PPSh-41 right side.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 105069,
+            "width": 1200,
+            "height": 317,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Soviet_machine_gun_PPSh-41_right_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Soviet_machine_gun_PPSh-41_right_side.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1074960",
+            "sha1": "8d40fd1c06ba19064d5096872f876d060b7d2ac5",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-08-21 00:18:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Soviet machine gun PPSh-41 right side",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D200|PPSh-41|Self-published work|Photographs taken on 2006-08-18|Military equipment in the U.S. Army Museum of Hawaii",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Soviet PPSh-41 \"Burp Gun\", World War II submachine gun produced in great numbers (6 million by war's end), first appearing in 1941.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "18 August 2006 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Makthorpe\" title=\"User:Makthorpe\">Makthorpe</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "2007349": {
+        "pageid": 2007349,
+        "ns": 6,
+        "title": "File:9A-91.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 260733,
+            "width": 1200,
+            "height": 779,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/9A-91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:9A-91.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=2007349",
+            "sha1": "2441beeb28799b485b472e54c1eeed06a154d72d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-04-27 11:41:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "9A-91",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon PowerShot Pro1|KBP 9A-91|License migration redundant|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "9 mm 9A91 special purpose rifle.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-10-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Remigiusz Wilk (<a href=\"//commons.wikimedia.org/wiki/User:REMOV\" title=\"User:REMOV\">REMOV</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "8955975": {
+        "pageid": 8955975,
+        "ns": 6,
+        "title": "File:1977 CZ-75.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1868027,
+            "width": 2238,
+            "height": 1507,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/1977_CZ-75.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:1977_CZ-75.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=8955975",
+            "sha1": "2ac134c833b802de3ce0f0d82fb784acae05e4aa",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-01-10 21:03:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1977 CZ-75",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|CZ 75|License migration redundant|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1977 Original CZ-75 (CZ75) \"Short Rail\" Pistol",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1-10-2010",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vidiot_savant&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vidiot savant (page does not exist)\">Vidiot savant</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "18296316": {
+        "pageid": 18296316,
+        "ns": 6,
+        "title": "File:SKS - Ryssland - AM.045810.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 450731,
+            "width": 2050,
+            "height": 900,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/SKS_-_Ryssland_-_AM.045810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:SKS_-_Ryssland_-_AM.045810.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=18296316",
+            "sha1": "c1274b3e73b565a5a1472ac3147f5403daf75f29",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-02-06 16:07:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SKS - Ryssland - AM.045810",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD other reasons|SKS|Images from the Swedish Army Museum|PD other reasons old|SKS Bayonets|Firearms in the Swedish Army Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "SKS Russian semi-automatic rifle (1945). Caliber 7.62x39mm. From the collections of Armémuseum (Swedish Army Museum), Stockholm, Sweden.",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Armémuseum (The Swedish Army Museum) through the Digital Museum (<a rel=\"nofollow\" class=\"external free\" href=\"http://www.digitaltmuseum.se\">http://www.digitaltmuseum.se</a>)",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Armémuseum (The Swedish Army Museum)",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"font-style:italic;\">This file is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> because Released into the public domain by copyright owner Armémuseum (Swedish Army Museum), Stockholm, Sweden. <a rel=\"nofollow\" class=\"external text\" href=\"http://kulturarvsdata.se/arme/object/html/AM045810\">Armémuseum: Automatgevär m/1943 Ryssland</a>. DigitaltMuseum. Retrieved on 06. februar 2012.</div>\n<hr>\n<p><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/40px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"26\" height=\"26\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/60px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></span></span> <small>This template <b>must not</b> be used to dedicate an uploader's own work to the public domain; <a href=\"//commons.wikimedia.org/wiki/Template:Cc-zero\" title=\"Template:Cc-zero\">CC0</a> should be used instead.</small>\n</p>\n<small>This work must carry <a href=\"//commons.wikimedia.org/wiki/Commons:Licensing#Interaction_of_US_and_non-US_copyright_law\" title=\"Commons:Licensing\">justifications</a> for free usability in both the United States and its country of origin.</small>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "76175754": {
+        "pageid": 76175754,
+        "ns": 6,
+        "title": "File:Tokarev TT-33-IMG 6551-white.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2247588,
+            "width": 5616,
+            "height": 3744,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tokarev_TT-33-IMG_6551-white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tokarev_TT-33-IMG_6551-white.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=76175754",
+            "sha1": "57f27b200074516e56156b62186b10e1b43c2742",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-01-28 21:38:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tokarev TT-33-IMG 6551-white",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CeCILL|Parachute Regiment and Airborne Forces Museum|TT pistol|Self-published work|Taken on missing SDC inception|Photographs taken on 2018-08-15",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Tokarev TT-30 pistol (7.62mm) on display at the Parachute Regiment and Airborne Forces Museum",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 15 August 2018, 17:51 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "You may select the license of your choice.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 fr",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 fr",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-fr",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "81871793": {
+        "pageid": 81871793,
+        "ns": 6,
+        "title": "File:ОЦ-14 \"Гроза\" (лёгкий штурмовой вариант).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3584530,
+            "width": 4360,
+            "height": 2076,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/%D0%9E%D0%A6-14_%22%D0%93%D1%80%D0%BE%D0%B7%D0%B0%22_%28%D0%BB%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%A6-14_%22%D0%93%D1%80%D0%BE%D0%B7%D0%B0%22_(%D0%BB%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=81871793",
+            "sha1": "2c0d1fbca6aff9555f8c1dacacf42c028de5b02d",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-09-04 13:52:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "ОЦ-14 \"Гроза\" (лёгкий штурмовой вариант)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "OC-14 Groza|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bullpup style Russian assault rifle specially developed by TsKIB SOO.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-09-04 23:41:49",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AIbrat&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AIbrat (page does not exist)\">AIbrat</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "116622690": {
+        "pageid": 116622690,
+        "ns": 6,
+        "title": "File:Nagant M1895 DoubleAction noBG.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 388435,
+            "width": 1200,
+            "height": 800,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Nagant_M1895_DoubleAction_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Nagant_M1895_DoubleAction_noBG.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=116622690",
+            "sha1": "f881247dcc609ad24fd7d6dfca8d5e9ea9412f05",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-04-03 11:02:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nagant M1895 DoubleAction noBG",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Nagant M1895|Revolvers on white background",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Nagant M1895, Russian service revolver (Double Action Version)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-05-02 12:36:05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a class=\"external free\" href=\"https://commons.wikimedia.org/wiki/File:Nagant_M1894.JPG\">https://commons.wikimedia.org/wiki/File:Nagant_M1894.JPG</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a class=\"external free\" href=\"https://commons.wikimedia.org/wiki/User:Atirador\">https://commons.wikimedia.org/wiki/User:Atirador</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "142321315": {
+        "pageid": 142321315,
+        "ns": 6,
+        "title": "File:Pp91 KEDR.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 123640,
+            "width": 749,
+            "height": 333,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pp91_KEDR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pp91_KEDR.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=142321315",
+            "sha1": "7d936ee57c0f89232c3c8996eb93ebc83cac0395",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-12-16 20:17:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pp91 KEDR",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PP-91 Kedr|Files with no machine-readable author|Author died more than 70 years ago public domain images|Media lacking author information|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Una imagen de un subfusil Pp91 KEDR",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-12-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://firearmcentral.fandom.com/wiki/PP-91\">https://firearmcentral.fandom.com/wiki/PP-91</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "151668618": {
+        "pageid": 151668618,
+        "ns": 6,
+        "title": "File:Sa vz. 61 Škorpion.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 605652,
+            "width": 2657,
+            "height": 1640,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sa_vz._61_%C5%A0korpion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sa_vz._61_%C5%A0korpion.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=151668618",
+            "sha1": "3a1750ec6995c911213dd6d24a49dc0d13e8d12c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-21 10:02:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sa vz. 61 Škorpion",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Sa vz. 61 Škorpion|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Samopal Sa vz. 61 Škorpion",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-08-20 09:48:15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Land68&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Land68 (page does not exist)\">Land68</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

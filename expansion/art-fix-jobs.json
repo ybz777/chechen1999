@@ -1,0 +1,68 @@
+[
+  {
+    "id": "item-145",
+    "category": "item",
+    "path": "/art/item-145-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single 14.5×114 mm metallic cartridge, brass long bottle-neck case and pointed copper-colored projectile, inert museum catalog representation. Absolutely no gun, mount, tripod, ammunition belt, hands or equipment. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-vgm93",
+    "category": "item",
+    "path": "/art/item-vgm93-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single complete 43 mm VGM-93 grenade-launcher ammunition round, short squat cylindrical olive body with rounded dark nose and flat base. No grenade launcher or tube, no fins, no separate parts. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-vog17",
+    "category": "item",
+    "path": "/art/item-vog17-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single complete 30 mm VOG-17 ammunition round, short olive cylindrical projectile and small brass cartridge base. No launcher, magazine, belt, fins or multiple rounds. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-rpg18-round",
+    "category": "item",
+    "path": "/art/item-rpg18-round-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single complete inert 64 mm RPG-18 rocket projectile represented as a museum object, slim olive cylindrical body, simple conical nose and compact tail, no launcher tube, handles, sights, grips or separate components. No cutaway or exploded view. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-rpoa-round",
+    "category": "item",
+    "path": "/art/item-rpoa-round-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single inert RPO-A munition allocation represented by a plain sealed olive transport cylinder. This is an inventory accounting illustration, not a firing-ready launcher: no grips, trigger, sights, barrel mouth, rear bell, loose rockets or weapons. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-mroa-round",
+    "category": "item",
+    "path": "/art/item-mroa-round-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single inert MRO-A munition allocation represented by a short sealed olive transport cylinder. Inventory accounting illustration, not a firing-ready weapon: no grip, trigger, sights, barrel mouth, rear bell or loose rocket. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-9m111",
+    "category": "item",
+    "path": "/art/item-9m111-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single sealed 9M111 missile launch/transport container, long slender olive canister with closed protective end caps. No missile protruding, no launcher tripod, rails, control box, weapons or separate components. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-120mm",
+    "category": "item",
+    "path": "/art/item-120mm-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single complete inert Soviet 120 mm HE mortar shell, olive teardrop-shaped steel body, small rounded fuze tip, narrowing rear tail stem and six compact tail fins. No copper bullet nose, launcher, tube, tripod, baseplate or extra components. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-mag-vss",
+    "category": "item",
+    "path": "/art/item-mag-vss-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single detached VSS Vintorez ten-round magazine only: short shallow-curved black metal box with feed lips at top. No firearm, scope, wooden stock, suppressor, hands, bullet or other object. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-mag-bizon",
+    "category": "item",
+    "path": "/art/item-mag-bizon-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One single detached PP-19 Bizon-2 9x18 helical magazine only: olive cylindrical horizontal canister with ribbing and small locking/feed projection at one end. No firearm, receiver, trigger, stock, barrel or other object. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  },
+  {
+    "id": "item-mroa",
+    "category": "item",
+    "path": "/art/item-mroa-v2.png",
+    "prompt": "Original game catalog illustration, NOT archival photography. One complete original MRO-A compact disposable launcher, a short olive cylindrical tube of consistent diameter, simple small carrying strap, original small folding grip/sight. Neither end has a flared bell or conical RPG-7 exhaust. No bipod, tripod, external loose rocket or wood shield. Show ENTIRE object with 15 percent margin on all sides, isolated centered against neutral matte charcoal background. Natural proportions, exact model-specific museum still life, landscape canvas for long objects. No labels, numbers, text, branding or watermark. Soft lighting, realistic painterly detail. One subject only. No operational instructions."
+  }
+]

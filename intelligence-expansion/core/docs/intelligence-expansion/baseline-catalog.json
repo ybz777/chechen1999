@@ -1,0 +1,5839 @@
+[
+  {
+    "id": "bread",
+    "name": "Flatbread",
+    "category": "Food",
+    "weight": 0.3,
+    "price": 25,
+    "sources": [
+      "civilian"
+    ],
+    "description": "A small loaf, wrapped in paper. Restores 24 hunger.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-bread.png",
+    "effect": "food",
+    "aliases": [
+      "Flatbread",
+      "bread"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "tin",
+    "name": "Tinned beans",
+    "category": "Food",
+    "weight": 0.5,
+    "price": 50,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "description": "Tinned beans. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-tin.png",
+    "effect": "food",
+    "aliases": [
+      "Tinned beans",
+      "tin"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "water",
+    "name": "Clean water · 1 L",
+    "category": "Water",
+    "weight": 1,
+    "price": 25,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Clean water · 1 L. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-water.png",
+    "effect": "water",
+    "aliases": [
+      "Clean water · 1 L",
+      "water"
+    ],
+    "subtype": "water",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "raw-water",
+    "name": "Untreated water",
+    "category": "Water",
+    "weight": 1,
+    "price": 5,
+    "sources": [
+      "forest"
+    ],
+    "description": "Untreated water for trade or professional supply services. Not safe to drink directly; no player crafting or boiling workflow.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-raw-water.png",
+    "aliases": [
+      "Untreated water",
+      "raw-water"
+    ],
+    "subtype": "water",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "bandage",
+    "name": "Sterile bandage",
+    "category": "Medical",
+    "weight": 0.1,
+    "price": 65,
+    "sources": [
+      "medical",
+      "federal"
+    ],
+    "description": "Sterile bandage. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-bandage.png",
+    "effect": "bandage",
+    "aliases": [
+      "Sterile bandage",
+      "bandage"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "medkit",
+    "name": "First aid kit",
+    "category": "Medical",
+    "weight": 0.6,
+    "price": 260,
+    "sources": [
+      "medical",
+      "federal"
+    ],
+    "description": "First aid kit. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-medkit.png",
+    "effect": "medical",
+    "aliases": [
+      "First aid kit",
+      "medkit"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "antibiotic",
+    "name": "Antibiotic course",
+    "category": "Medical",
+    "weight": 0.1,
+    "price": 180,
+    "sources": [
+      "medical"
+    ],
+    "description": "Antibiotic course. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-antibiotic.png",
+    "effect": "medical",
+    "aliases": [
+      "Antibiotic course",
+      "antibiotic"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "painkiller",
+    "name": "Analgesic tablets",
+    "category": "Medical",
+    "weight": 0.05,
+    "price": 90,
+    "sources": [
+      "medical"
+    ],
+    "description": "Analgesic tablets. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-painkiller.png",
+    "effect": "medical",
+    "aliases": [
+      "Analgesic tablets",
+      "painkiller"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "knife",
+    "name": "Utility knife",
+    "category": "Melee",
+    "weight": 0.3,
+    "price": 110,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Utility knife. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-knife.png",
+    "slot": "melee",
+    "damage": 9,
+    "aliases": [
+      "Utility knife",
+      "knife"
+    ],
+    "subtype": "melee",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "axe",
+    "name": "Wood axe",
+    "category": "Melee",
+    "weight": 1.8,
+    "price": 160,
+    "sources": [
+      "civilian",
+      "forest"
+    ],
+    "description": "Wood axe. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-axe.png",
+    "slot": "melee",
+    "damage": 16,
+    "aliases": [
+      "Wood axe",
+      "axe"
+    ],
+    "subtype": "melee",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "coat",
+    "name": "Wool coat",
+    "category": "Clothing",
+    "weight": 2,
+    "price": 150,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Wool coat. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-coat.png",
+    "slot": "clothing",
+    "protection": 0.03,
+    "aliases": [
+      "Wool coat",
+      "coat"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "warmth": 3
+  },
+  {
+    "id": "flora",
+    "name": "Flora field uniform",
+    "category": "Clothing",
+    "weight": 1.5,
+    "price": 280,
+    "sources": [
+      "federal"
+    ],
+    "description": "Flora field uniform. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-flora.png",
+    "slot": "clothing",
+    "aliases": [
+      "Flora field uniform",
+      "flora",
+      "Flora camouflage uniform"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "camouflage": 0.08
+  },
+  {
+    "id": "scarf",
+    "name": "Wool scarf",
+    "category": "Clothing",
+    "weight": 0.15,
+    "price": 35,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Wool scarf. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-scarf.png",
+    "slot": "face",
+    "aliases": [
+      "Wool scarf",
+      "scarf"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "goggles",
+    "name": "Dust goggles",
+    "category": "Clothing",
+    "weight": 0.2,
+    "price": 100,
+    "sources": [
+      "mechanic"
+    ],
+    "description": "Dust goggles. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-goggles.png",
+    "slot": "face",
+    "aliases": [
+      "Dust goggles",
+      "goggles"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "bag",
+    "name": "Canvas rucksack",
+    "category": "Backpack",
+    "weight": 0.9,
+    "price": 190,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Canvas rucksack. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-bag.png",
+    "slot": "backpack",
+    "capacity": 14,
+    "aliases": [
+      "Canvas rucksack",
+      "bag"
+    ],
+    "subtype": "backpack",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "large-bag",
+    "name": "Expedition pack",
+    "category": "Backpack",
+    "weight": 1.6,
+    "price": 460,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Expedition pack. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-large-bag.png",
+    "slot": "backpack",
+    "capacity": 23,
+    "aliases": [
+      "Expedition pack",
+      "large-bag"
+    ],
+    "subtype": "backpack",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "ssh68",
+    "name": "SSh-68 steel helmet",
+    "category": "Protection",
+    "weight": 1.3,
+    "price": 450,
+    "sources": [
+      "federal"
+    ],
+    "description": "SSh-68 steel helmet. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-ssh68.png",
+    "slot": "head",
+    "protection": 0.12,
+    "aliases": [
+      "SSh-68 steel helmet",
+      "ssh68",
+      "SSh-68",
+      "SSh 68"
+    ],
+    "subtype": "protection",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "coverage": [
+      "head"
+    ],
+    "armorTier": 1
+  },
+  {
+    "id": "6b5",
+    "name": "6B5 body armor",
+    "category": "Protection",
+    "weight": 8.5,
+    "price": 1800,
+    "sources": [
+      "federal"
+    ],
+    "description": "6B5 body armor. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-6b5-v2.png",
+    "slot": "armor",
+    "protection": 0.32,
+    "aliases": [
+      "6B5 body armor",
+      "6b5"
+    ],
+    "subtype": "protection",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "coverage": [
+      "torso"
+    ],
+    "armorTier": 2
+  },
+  {
+    "id": "6b23",
+    "name": "6B23 body armor",
+    "category": "Protection",
+    "weight": 7.9,
+    "price": 2900,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Post-1999 armor. Adoption sources differ between 2003 and 2004; conservatively gated to 2004 and scarce specialist supply.",
+    "rarity": 5,
+    "year": 2004,
+    "image": "/art/item-6b23-v2.png",
+    "slot": "armor",
+    "protection": 0.4,
+    "aliases": [
+      "6B23 body armor",
+      "6b23"
+    ],
+    "subtype": "protection",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "coverage": [
+      "torso"
+    ],
+    "armorTier": 3
+  },
+  {
+    "id": "pm",
+    "name": "Makarov PM",
+    "category": "Weapon",
+    "weight": 0.73,
+    "price": 1350,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Makarov PM. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-pm.png",
+    "slot": "sidearm",
+    "ammo": "9x18",
+    "damage": 20,
+    "aliases": [
+      "Makarov PM",
+      "pm",
+      "Makarov pistol",
+      "PM"
+    ],
+    "subtype": "sidearm",
+    "role": "sidearm",
+    "feed": 8,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "range": 40,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 2
+  },
+  {
+    "id": "aps",
+    "name": "Stechkin APS",
+    "category": "Weapon",
+    "weight": 1.22,
+    "price": 2300,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Stechkin APS. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 5,
+    "year": 1999,
+    "image": "/art/item-aps.png",
+    "slot": "sidearm",
+    "ammo": "9x18",
+    "damage": 23,
+    "aliases": [
+      "Stechkin APS",
+      "aps"
+    ],
+    "subtype": "sidearm",
+    "role": "sidearm",
+    "feed": 20,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 40,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 2
+  },
+  {
+    "id": "akm",
+    "name": "AKM",
+    "category": "Weapon",
+    "weight": 3.1,
+    "price": 2600,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "AKM. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-akm.png",
+    "slot": "primary",
+    "ammo": "762x39",
+    "damage": 32,
+    "aliases": [
+      "AKM",
+      "akm"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "akms",
+    "name": "AKMS",
+    "category": "Weapon",
+    "weight": 3.3,
+    "price": 2800,
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "AKMS. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-akms-v2.png",
+    "slot": "primary",
+    "ammo": "762x39",
+    "damage": 32,
+    "aliases": [
+      "AKMS",
+      "akms"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "ak74",
+    "name": "AK-74",
+    "category": "Weapon",
+    "weight": 3.3,
+    "price": 2900,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "description": "AK-74. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-ak74.png",
+    "slot": "primary",
+    "ammo": "545",
+    "damage": 30,
+    "aliases": [
+      "AK-74",
+      "ak74"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "aks74",
+    "name": "AKS-74",
+    "category": "Weapon",
+    "weight": 3,
+    "price": 3100,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "description": "AKS-74. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-aks74.png",
+    "slot": "primary",
+    "ammo": "545",
+    "damage": 30,
+    "aliases": [
+      "AKS-74",
+      "aks74"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "ak74m",
+    "name": "AK-74M",
+    "category": "Weapon",
+    "weight": 3.6,
+    "price": 3400,
+    "sources": [
+      "federal"
+    ],
+    "description": "AK-74M. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-ak74m.png",
+    "slot": "primary",
+    "ammo": "545",
+    "damage": 31,
+    "aliases": [
+      "AK-74M",
+      "ak74m"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "aks74u",
+    "name": "AKS-74U",
+    "category": "Weapon",
+    "weight": 2.7,
+    "price": 2850,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AKS-74U. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-aks74u.png",
+    "slot": "primary",
+    "ammo": "545",
+    "damage": 26,
+    "aliases": [
+      "AKS-74U",
+      "aks74u"
+    ],
+    "subtype": "rifle",
+    "role": "rifle",
+    "feed": 30,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 150,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "svd",
+    "name": "Dragunov SVD",
+    "category": "Weapon",
+    "weight": 4.3,
+    "price": 5100,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Dragunov SVD. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 5,
+    "year": 1999,
+    "image": "/art/item-svd.png",
+    "slot": "primary",
+    "ammo": "762r",
+    "damage": 48,
+    "aliases": [
+      "Dragunov SVD",
+      "svd"
+    ],
+    "subtype": "precision",
+    "role": "precision",
+    "feed": 10,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 600,
+    "precision": 0.84,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "mosin",
+    "name": "Mosin–Nagant",
+    "category": "Weapon",
+    "weight": 4,
+    "price": 2100,
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Mosin–Nagant. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-mosin.png",
+    "slot": "primary",
+    "ammo": "762r",
+    "damage": 39,
+    "aliases": [
+      "Mosin–Nagant",
+      "mosin"
+    ],
+    "subtype": "precision",
+    "role": "precision",
+    "feed": 5,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 450,
+    "precision": 0.8,
+    "reliability": 0.985,
+    "noise": 4
+  },
+  {
+    "id": "rpk74",
+    "name": "RPK-74",
+    "category": "Weapon",
+    "weight": 4.7,
+    "price": 4700,
+    "sources": [
+      "federal"
+    ],
+    "description": "RPK-74. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 5,
+    "year": 1999,
+    "image": "/art/item-rpk74.png",
+    "slot": "primary",
+    "ammo": "545",
+    "damage": 36,
+    "aliases": [
+      "RPK-74",
+      "rpk74"
+    ],
+    "subtype": "machine-gun",
+    "role": "machine-gun",
+    "feed": 45,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "pkm",
+    "name": "PKM",
+    "category": "Weapon",
+    "weight": 7.5,
+    "price": 6500,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PKM. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 6,
+    "year": 1999,
+    "image": "/art/item-pkm.png",
+    "slot": "primary",
+    "ammo": "762r",
+    "damage": 41,
+    "aliases": [
+      "PKM",
+      "pkm"
+    ],
+    "subtype": "machine-gun",
+    "role": "machine-gun",
+    "feed": 100,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.72,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "shotgun",
+    "name": "Double-barrel hunting shotgun",
+    "category": "Weapon",
+    "weight": 3.1,
+    "price": 1100,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Double-barrel hunting shotgun. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-shotgun.png",
+    "slot": "primary",
+    "ammo": "12g",
+    "damage": 28,
+    "aliases": [
+      "Double-barrel hunting shotgun",
+      "shotgun"
+    ],
+    "subtype": "shotgun",
+    "role": "shotgun",
+    "feed": 2,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "range": 60,
+    "precision": 0.62,
+    "reliability": 0.97,
+    "noise": 4
+  },
+  {
+    "id": "9x18",
+    "name": "9×18 mm cartridges",
+    "category": "Ammunition",
+    "weight": 0.01,
+    "price": 12,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "9×18 mm cartridges. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-9x18.png",
+    "aliases": [
+      "9×18 mm cartridges",
+      "9x18"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "762x39",
+    "name": "7.62×39 mm cartridges",
+    "category": "Ammunition",
+    "weight": 0.016,
+    "price": 15,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "7.62×39 mm cartridges. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-762x39.png",
+    "aliases": [
+      "7.62×39 mm cartridges",
+      "762x39"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "545",
+    "name": "5.45×39 mm cartridges",
+    "category": "Ammunition",
+    "weight": 0.011,
+    "price": 15,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "5.45×39 mm cartridges. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-545.png",
+    "aliases": [
+      "5.45×39 mm cartridges",
+      "545"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "762r",
+    "name": "7.62×54R cartridges",
+    "category": "Ammunition",
+    "weight": 0.024,
+    "price": 22,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "7.62×54R cartridges. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-762r.png",
+    "aliases": [
+      "7.62×54R cartridges",
+      "762r"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "12g",
+    "name": "12-gauge shells",
+    "category": "Ammunition",
+    "weight": 0.04,
+    "price": 18,
+    "sources": [
+      "civilian"
+    ],
+    "description": "12-gauge shells. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-12g.png",
+    "aliases": [
+      "12-gauge shells",
+      "12g"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "rgd5",
+    "name": "RGD-5 grenade",
+    "category": "Explosive",
+    "weight": 0.31,
+    "price": 700,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "description": "RGD-5 grenade. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-rgd5.png",
+    "aliases": [
+      "RGD-5 grenade",
+      "rgd5",
+      "RGD-5"
+    ],
+    "subtype": "explosive",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false
+  },
+  {
+    "id": "rpg7",
+    "name": "RPG-7 launcher",
+    "category": "Launcher",
+    "weight": 6.3,
+    "price": 7200,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "description": "RPG-7 launcher. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 6,
+    "year": 1999,
+    "image": "/art/item-rpg7.png",
+    "slot": "primary",
+    "ammo": "pg7",
+    "damage": 75,
+    "aliases": [
+      "RPG-7 launcher",
+      "rpg7",
+      "RPG-7"
+    ],
+    "subtype": "rocket",
+    "role": "rocket",
+    "feed": 1,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 300,
+    "precision": 0.6,
+    "reliability": 0.94,
+    "noise": 5
+  },
+  {
+    "id": "pg7",
+    "name": "PG-7 rocket",
+    "category": "Ammunition",
+    "weight": 2.2,
+    "price": 1700,
+    "sources": [
+      "federal",
+      "ichkeria"
+    ],
+    "description": "PG-7 rocket. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 5,
+    "year": 1999,
+    "image": "/art/item-pg7.png",
+    "aliases": [
+      "PG-7 rocket",
+      "pg7",
+      "PG-7"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false
+  },
+  {
+    "id": "gp25",
+    "name": "GP-25 launcher",
+    "category": "Launcher",
+    "weight": 1.5,
+    "price": 3300,
+    "sources": [
+      "federal"
+    ],
+    "description": "GP-25 launcher. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 5,
+    "year": 1999,
+    "image": "/art/item-gp25.png",
+    "slot": "utility",
+    "ammo": "vog25",
+    "damage": 45,
+    "aliases": [
+      "GP-25 launcher",
+      "gp25",
+      "GP-25"
+    ],
+    "subtype": "grenade-launcher",
+    "role": "grenade-launcher",
+    "feed": 1,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "range": 150,
+    "precision": 0.62,
+    "reliability": 0.95,
+    "noise": 4,
+    "compatibleWith": [
+      "akm",
+      "akms",
+      "ak74",
+      "aks74",
+      "ak74m"
+    ]
+  },
+  {
+    "id": "vog25",
+    "name": "VOG-25 round",
+    "category": "Ammunition",
+    "weight": 0.25,
+    "price": 550,
+    "sources": [
+      "federal"
+    ],
+    "description": "VOG-25 round. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 4,
+    "year": 1999,
+    "image": "/art/item-vog25-v2.png",
+    "aliases": [
+      "VOG-25 round",
+      "vog25"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false
+  },
+  {
+    "id": "toolkit",
+    "name": "Mechanic’s toolkit",
+    "category": "Tools",
+    "weight": 2.5,
+    "price": 440,
+    "sources": [
+      "mechanic"
+    ],
+    "description": "Mechanic’s toolkit. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-toolkit.png",
+    "slot": "utility",
+    "aliases": [
+      "Mechanic’s toolkit",
+      "toolkit"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "scrap",
+    "name": "Salvaged metal",
+    "category": "Materials",
+    "weight": 0.8,
+    "price": 40,
+    "sources": [
+      "mechanic",
+      "industrial"
+    ],
+    "description": "Salvaged metal. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-scrap-v2.png",
+    "aliases": [
+      "Salvaged metal",
+      "scrap"
+    ],
+    "subtype": "materials",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "cloth",
+    "name": "Clean cloth",
+    "category": "Materials",
+    "weight": 0.2,
+    "price": 15,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Clean cloth. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-cloth-v2.png",
+    "aliases": [
+      "Clean cloth",
+      "cloth"
+    ],
+    "subtype": "materials",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "fuel",
+    "name": "Petrol · 1 L",
+    "category": "Fuel",
+    "weight": 0.75,
+    "price": 65,
+    "sources": [
+      "mechanic"
+    ],
+    "description": "Petrol · 1 L. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-fuel.png",
+    "aliases": [
+      "Petrol · 1 L",
+      "fuel"
+    ],
+    "subtype": "fuel",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "filter",
+    "name": "Water filter",
+    "category": "Tools",
+    "weight": 0.3,
+    "price": 220,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "description": "Water filter. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-filter.png",
+    "slot": "utility",
+    "aliases": [
+      "Water filter",
+      "filter"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "matches",
+    "name": "Dry matches",
+    "category": "Tools",
+    "weight": 0.02,
+    "price": 15,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Dry matches. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-matches.png",
+    "aliases": [
+      "Dry matches",
+      "matches"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "pot",
+    "name": "Cooking pot",
+    "category": "Tools",
+    "weight": 0.6,
+    "price": 75,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Cooking pot. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-pot.png",
+    "aliases": [
+      "Cooking pot",
+      "pot"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "torch",
+    "name": "Battery torch",
+    "category": "Tools",
+    "weight": 0.3,
+    "price": 180,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Battery torch. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-torch.png",
+    "slot": "utility",
+    "aliases": [
+      "Battery torch",
+      "torch"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "battery",
+    "name": "Dry batteries",
+    "category": "Materials",
+    "weight": 0.1,
+    "price": 40,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Dry batteries. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-battery.png",
+    "aliases": [
+      "Dry batteries",
+      "battery"
+    ],
+    "subtype": "materials",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "radio",
+    "name": "Portable receiver",
+    "category": "Communications",
+    "weight": 0.7,
+    "price": 600,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Receive-only portable radio. It can scan abstract channel categories; it cannot place telephone calls or communicate without compatible external equipment.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-radio.png",
+    "slot": "utility",
+    "communicationType": "receiver",
+    "communicationCapabilities": [
+      "scan"
+    ],
+    "aliases": [
+      "Portable receiver",
+      "radio"
+    ],
+    "subtype": "communications",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "map",
+    "name": "Regional paper map",
+    "category": "Documents",
+    "weight": 0.05,
+    "price": 170,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Regional paper map. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-map.png",
+    "aliases": [
+      "Regional paper map",
+      "map"
+    ],
+    "subtype": "documents",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "papers",
+    "name": "Identity papers",
+    "category": "Documents",
+    "weight": 0.02,
+    "price": 0,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Identity papers. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-papers.png",
+    "aliases": [
+      "Identity papers",
+      "papers"
+    ],
+    "subtype": "documents",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "letter",
+    "name": "Sealed family letter",
+    "category": "Quest",
+    "weight": 0.01,
+    "price": 0,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Sealed family letter. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-letter.png",
+    "aliases": [
+      "Sealed family letter",
+      "letter"
+    ],
+    "subtype": "quest",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "watch",
+    "name": "Mechanical watch",
+    "category": "Valuables",
+    "weight": 0.1,
+    "price": 380,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Mechanical watch. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 3,
+    "year": 1999,
+    "image": "/art/item-watch.png",
+    "aliases": [
+      "Mechanical watch",
+      "watch"
+    ],
+    "subtype": "valuables",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "soap",
+    "name": "Laundry soap",
+    "category": "Supplies",
+    "weight": 0.1,
+    "price": 25,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Laundry soap. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-soap.png",
+    "aliases": [
+      "Laundry soap",
+      "soap"
+    ],
+    "subtype": "supplies",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "blanket",
+    "name": "Wool blanket",
+    "category": "Supplies",
+    "weight": 1.5,
+    "price": 140,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Wool blanket. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-blanket.png",
+    "aliases": [
+      "Wool blanket",
+      "blanket"
+    ],
+    "subtype": "supplies",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "rope",
+    "name": "Climbing rope",
+    "category": "Tools",
+    "weight": 1,
+    "price": 240,
+    "sources": [
+      "forest",
+      "specialist"
+    ],
+    "description": "Climbing rope. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-rope.png",
+    "aliases": [
+      "Climbing rope",
+      "rope"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "boots",
+    "name": "Leather boots",
+    "category": "Supplies",
+    "weight": 1.2,
+    "price": 210,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Leather boots. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-boots.png",
+    "aliases": [
+      "Leather boots",
+      "boots"
+    ],
+    "subtype": "supplies",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "slot": "footwear",
+    "warmth": 1
+  },
+  {
+    "id": "tea",
+    "name": "Loose black tea",
+    "category": "Food",
+    "weight": 0.1,
+    "price": 50,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Loose black tea. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-tea.png",
+    "aliases": [
+      "Loose black tea",
+      "tea"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "raw": true
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar packet",
+    "category": "Food",
+    "weight": 0.2,
+    "price": 30,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Sugar packet. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-sugar.png",
+    "effect": "food",
+    "aliases": [
+      "Sugar packet",
+      "sugar"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "rice",
+    "name": "Dry rice",
+    "category": "Food",
+    "weight": 0.5,
+    "price": 45,
+    "sources": [
+      "civilian"
+    ],
+    "description": "Dry rice. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-rice.png",
+    "effect": "food",
+    "aliases": [
+      "Dry rice",
+      "rice"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "splint",
+    "name": "Wooden splint",
+    "category": "Medical",
+    "weight": 0.4,
+    "price": 60,
+    "sources": [
+      "medical"
+    ],
+    "description": "Wooden splint. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-splint.png",
+    "effect": "medical",
+    "aliases": [
+      "Wooden splint",
+      "splint"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "wire",
+    "name": "Copper wire",
+    "category": "Materials",
+    "weight": 0.2,
+    "price": 30,
+    "sources": [
+      "industrial",
+      "mechanic"
+    ],
+    "description": "Copper wire. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-wire.png",
+    "aliases": [
+      "Copper wire",
+      "wire"
+    ],
+    "subtype": "materials",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "spares",
+    "name": "Vehicle spares",
+    "category": "Materials",
+    "weight": 1,
+    "price": 200,
+    "sources": [
+      "mechanic"
+    ],
+    "description": "Vehicle spares. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-spares.png",
+    "aliases": [
+      "Vehicle spares",
+      "spares"
+    ],
+    "subtype": "materials",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "compass",
+    "name": "Field compass",
+    "category": "Tools",
+    "weight": 0.1,
+    "price": 160,
+    "sources": [
+      "specialist",
+      "federal"
+    ],
+    "description": "Field compass. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-compass.png",
+    "slot": "utility",
+    "aliases": [
+      "Field compass",
+      "compass"
+    ],
+    "subtype": "tools",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "ration",
+    "name": "Field ration",
+    "category": "Food",
+    "weight": 0.8,
+    "price": 120,
+    "sources": [
+      "federal"
+    ],
+    "description": "Fictionalized early-conflict military food bundle. Exact 1999 packaging and contents are unverified; this is not a modern IRP represented as archival evidence.",
+    "rarity": 2,
+    "year": 1999,
+    "image": "/art/item-ration.png",
+    "effect": "food",
+    "aliases": [
+      "Field ration",
+      "ration"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "gauze",
+    "name": "Gauze roll",
+    "category": "Medical",
+    "weight": 0.1,
+    "price": 40,
+    "sources": [
+      "medical"
+    ],
+    "description": "Gauze roll. Availability depends on provenance, scarcity and the current date.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-gauze.png",
+    "effect": "bandage",
+    "aliases": [
+      "Gauze roll",
+      "gauze"
+    ],
+    "subtype": "medical",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "rye",
+    "name": "Rye bread",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.4,
+    "price": 30,
+    "nutrition": 28,
+    "shelfDays": 4,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-rye.png",
+    "aliases": [
+      "Rye bread",
+      "rye"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "potatoes",
+    "name": "Raw potatoes",
+    "category": "Food",
+    "description": "Raw produce for trade; cannot be consumed directly. Purchase prepared meals from vendors.",
+    "weight": 1,
+    "price": 28,
+    "nutrition": 0,
+    "shelfDays": 12,
+    "raw": true,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-potatoes.png",
+    "aliases": [
+      "Raw potatoes",
+      "potatoes"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.9,
+    "price": 22,
+    "nutrition": 9,
+    "shelfDays": 10,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-cabbage.png",
+    "aliases": [
+      "Cabbage",
+      "cabbage"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "carrots",
+    "name": "Carrots",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.4,
+    "price": 20,
+    "nutrition": 7,
+    "shelfDays": 9,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-carrots.png",
+    "aliases": [
+      "Carrots",
+      "carrots"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "onions",
+    "name": "Onions",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.3,
+    "price": 18,
+    "nutrition": 4,
+    "shelfDays": 20,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-onions.png",
+    "aliases": [
+      "Onions",
+      "onions"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "beets",
+    "name": "Raw beets",
+    "category": "Food",
+    "description": "Raw produce for trade; cannot be consumed directly. Purchase prepared meals from vendors.",
+    "weight": 0.5,
+    "price": 20,
+    "nutrition": 0,
+    "shelfDays": 14,
+    "raw": true,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-beets.png",
+    "aliases": [
+      "Raw beets",
+      "beets"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "buckwheat",
+    "name": "Prepared buckwheat porridge",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.4,
+    "price": 45,
+    "nutrition": 30,
+    "shelfDays": 1,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-buckwheat.png",
+    "aliases": [
+      "Prepared buckwheat porridge",
+      "buckwheat"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "pickle",
+    "name": "Pickled cucumbers",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.45,
+    "price": 50,
+    "nutrition": 10,
+    "shelfDays": 40,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-pickle.png",
+    "aliases": [
+      "Pickled cucumbers",
+      "pickle"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "fish-tin",
+    "name": "Canned fish",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.25,
+    "price": 75,
+    "nutrition": 24,
+    "shelfDays": 240,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-fish-tin.png",
+    "aliases": [
+      "Canned fish",
+      "fish-tin"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "eggs",
+    "name": "Raw eggs",
+    "category": "Food",
+    "description": "Raw produce for trade; cannot be consumed directly. Purchase prepared meals from vendors.",
+    "weight": 0.24,
+    "price": 35,
+    "nutrition": 0,
+    "shelfDays": 7,
+    "raw": true,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-eggs.png",
+    "aliases": [
+      "Raw eggs",
+      "eggs"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "kefir",
+    "name": "Kefir",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.5,
+    "price": 45,
+    "nutrition": 16,
+    "shelfDays": 2,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-kefir.png",
+    "aliases": [
+      "Kefir",
+      "kefir"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "galnash",
+    "name": "Zhizhig-galnash · prepared meal",
+    "category": "Food",
+    "description": "Prepared boiled meat and dough dumplings with broth and garlic sauce. Cultural dish reference; vendor availability and portion size are fictional.",
+    "weight": 0.65,
+    "price": 110,
+    "nutrition": 44,
+    "shelfDays": 1,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-galnash.png",
+    "aliases": [
+      "Zhizhig-galnash · prepared meal",
+      "galnash"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "chocolate",
+    "name": "Alyonka-style milk chocolate · original wrapper",
+    "category": "Food",
+    "description": "Milk chocolate inspired by a Soviet-era product category. Alyonka history predates 1999; this original wrapper is not an exact historical package.",
+    "weight": 0.1,
+    "price": 80,
+    "nutrition": 17,
+    "shelfDays": 120,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-chocolate.png",
+    "aliases": [
+      "Alyonka-style milk chocolate · original wrapper",
+      "chocolate"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "wafers",
+    "name": "Vanilla wafers",
+    "category": "Food",
+    "description": "Period-appropriate food category. Nutrition, price and shelf life are gameplay approximations.",
+    "weight": 0.15,
+    "price": 35,
+    "nutrition": 14,
+    "shelfDays": 60,
+    "raw": false,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "image": "/art/item-wafers.png",
+    "aliases": [
+      "Vanilla wafers",
+      "wafers"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "shirt",
+    "name": "Cotton shirt",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.3,
+    "price": 45,
+    "slot": "clothing",
+    "warmth": 1,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-shirt.png",
+    "aliases": [
+      "Cotton shirt",
+      "shirt"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "trousers",
+    "name": "Wool trousers",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.6,
+    "price": 80,
+    "slot": "clothing",
+    "warmth": 2,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-trousers.png",
+    "aliases": [
+      "Wool trousers",
+      "trousers"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "skirt",
+    "name": "Long wool skirt",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.5,
+    "price": 70,
+    "slot": "clothing",
+    "warmth": 2,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-skirt.png",
+    "aliases": [
+      "Long wool skirt",
+      "skirt"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "dress",
+    "name": "Patterned cotton dress",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.5,
+    "price": 85,
+    "slot": "clothing",
+    "warmth": 1,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-dress.png",
+    "aliases": [
+      "Patterned cotton dress",
+      "dress"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "sweater",
+    "name": "Patched wool sweater",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.6,
+    "price": 90,
+    "slot": "clothing",
+    "warmth": 3,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-sweater.png",
+    "aliases": [
+      "Patched wool sweater",
+      "sweater"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "work-coat",
+    "name": "Mechanic work clothes",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 1.1,
+    "price": 130,
+    "slot": "clothing",
+    "warmth": 2,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-work-coat.png",
+    "aliases": [
+      "Mechanic work clothes",
+      "work-coat"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "medical-coat",
+    "name": "Medical work coat",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.5,
+    "price": 95,
+    "slot": "clothing",
+    "warmth": 1,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-medical-coat.png",
+    "aliases": [
+      "Medical work coat",
+      "medical-coat"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "padded-jacket",
+    "name": "Quilted winter jacket",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 1.3,
+    "price": 160,
+    "slot": "clothing",
+    "warmth": 4,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-padded-jacket.png",
+    "aliases": [
+      "Quilted winter jacket",
+      "padded-jacket"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "felt-boots",
+    "name": "Valenki felt boots",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 1.2,
+    "price": 125,
+    "slot": "footwear",
+    "warmth": 4,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-felt-boots.png",
+    "aliases": [
+      "Valenki felt boots",
+      "felt-boots"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "child-coat",
+    "name": "Child-sized winter coat · trade good",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.5,
+    "price": 90,
+    "warmth": 4,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-child-coat.png",
+    "aliases": [
+      "Child-sized winter coat · trade good",
+      "child-coat"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "elderly-cardigan",
+    "name": "Hand-knit cardigan",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.6,
+    "price": 80,
+    "slot": "clothing",
+    "warmth": 3,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-elderly-cardigan.png",
+    "aliases": [
+      "Hand-knit cardigan",
+      "elderly-cardigan"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "gloves",
+    "name": "Patched wool gloves",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.12,
+    "price": 30,
+    "slot": "hands",
+    "warmth": 2,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-gloves.png",
+    "aliases": [
+      "Patched wool gloves",
+      "gloves"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "headscarf",
+    "name": "Wool headscarf",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.15,
+    "price": 40,
+    "slot": "face",
+    "warmth": 2,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-headscarf.png",
+    "aliases": [
+      "Wool headscarf",
+      "headscarf"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "ushanka",
+    "name": "Civilian ushanka",
+    "category": "Clothing",
+    "description": "Late-1990s civilian clothing reconstruction. Warmth and social presentation are gameplay approximations. Child-sized clothing is a trade good, not adult equipment.",
+    "weight": 0.25,
+    "price": 60,
+    "slot": "head",
+    "warmth": 3,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "image": "/art/item-ushanka.png",
+    "aliases": [
+      "Civilian ushanka",
+      "ushanka"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "mag-akm",
+    "name": "AKM steel magazine",
+    "category": "Magazine",
+    "weight": 0.33,
+    "price": 90,
+    "capacity": 30,
+    "magazineFor": [
+      "akm",
+      "akms"
+    ],
+    "ammo": "762x39",
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-mag-akm.png",
+    "aliases": [
+      "AKM steel magazine",
+      "mag-akm"
+    ],
+    "subtype": "magazine",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "mag-ak74",
+    "name": "AK-74 magazine",
+    "category": "Magazine",
+    "weight": 0.23,
+    "price": 100,
+    "capacity": 30,
+    "magazineFor": [
+      "ak74",
+      "aks74",
+      "ak74m",
+      "aks74u",
+      "aek971",
+      "rpk74",
+      "rpk74m"
+    ],
+    "ammo": "545",
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-mag-ak74.png",
+    "aliases": [
+      "AK-74 magazine",
+      "mag-ak74"
+    ],
+    "subtype": "magazine",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "mag-svd",
+    "name": "SVD ten-round magazine",
+    "category": "Magazine",
+    "weight": 0.2,
+    "price": 140,
+    "capacity": 10,
+    "magazineFor": [
+      "svd",
+      "svu"
+    ],
+    "ammo": "762r",
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-mag-svd.png",
+    "aliases": [
+      "SVD ten-round magazine",
+      "mag-svd"
+    ],
+    "subtype": "magazine",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "afghanka",
+    "name": "M88 field uniform",
+    "category": "Clothing",
+    "weight": 1.5,
+    "price": 240,
+    "slot": "clothing",
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "ichkeria",
+      "specialist"
+    ],
+    "warmth": 2,
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-afghanka.png",
+    "aliases": [
+      "M88 field uniform",
+      "afghanka"
+    ],
+    "subtype": "clothing",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true,
+    "camouflage": 0.05
+  },
+  {
+    "id": "condensed-milk",
+    "name": "Sweetened condensed milk",
+    "category": "Food",
+    "weight": 0.4,
+    "price": 65,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "nutrition": 22,
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-condensed-milk.png",
+    "aliases": [
+      "Sweetened condensed milk",
+      "condensed-milk"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "hardtack",
+    "name": "Galety crackers",
+    "category": "Food",
+    "weight": 0.2,
+    "price": 35,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "effect": "food",
+    "nutrition": 22,
+    "description": "Retained original project illustration; period category. No claim of exact dated packaging or deployment.",
+    "image": "/art/item-hardtack.png",
+    "aliases": [
+      "Galety crackers",
+      "hardtack"
+    ],
+    "subtype": "food",
+    "feed": 0,
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": true
+  },
+  {
+    "id": "6b7",
+    "name": "6B7 aramid helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.2,
+    "price": 1800,
+    "year": 2000,
+    "rarity": 4,
+    "protection": 0.3,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "mobility": 0.02,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Original 6B7 composite helmet, adopted in 2000. Fragment and pistol protection is an abstract game tier; no universal rifle protection.",
+    "image": "/art/item-6b7.png",
+    "aliases": [
+      "6B7 aramid helmet",
+      "6b7"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "protection",
+    "feed": 0
+  },
+  {
+    "id": "altyn",
+    "name": "Altyn assault helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 3.5,
+    "price": 3400,
+    "year": 1999,
+    "rarity": 5,
+    "protection": 0.42,
+    "armorTier": 2,
+    "coverage": [
+      "head"
+    ],
+    "mobility": 0.12,
+    "sources": [
+      "specialist"
+    ],
+    "description": "Heavy titanium assault helmet with visor, restricted specialist acquisition. Altyn is not synonymous with the visually similar K6-3. Exact variant ballistic rating unverified; game tier only.",
+    "image": "/art/item-altyn.png",
+    "aliases": [
+      "Altyn assault helmet",
+      "altyn"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 110,
+    "subtype": "protection",
+    "feed": 0
+  },
+  {
+    "id": "stahlhelm",
+    "name": "Stahlhelm M40 · collector surplus",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.35,
+    "price": 900,
+    "year": 1999,
+    "rarity": 6,
+    "protection": 0.12,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "sources": [
+      "specialist"
+    ],
+    "description": "German M40 steel helmet, a collector object, not standard Chechen-war equipment. Fictional private collector supply only; poor protection model.",
+    "image": "/art/item-stahlhelm.png",
+    "aliases": [
+      "Stahlhelm M40 · collector surplus",
+      "stahlhelm",
+      "Stahlhelm",
+      "M40 Stahlhelm"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 75,
+    "subtype": "protection",
+    "feed": 0
+  },
+  {
+    "id": "pso1",
+    "name": "PSO-1 telescopic sight",
+    "category": "Optics",
+    "slot": "optic",
+    "weight": 0.62,
+    "price": 1900,
+    "year": 1999,
+    "rarity": 4,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "compatibleWith": [
+      "svd",
+      "svu",
+      "vss",
+      "as-val"
+    ],
+    "description": "Original four-power Soviet side-mount sight. Compatible listed platforms gain a modest aimed precision and observation modifier; no crafting or gun modification.",
+    "image": "/art/item-pso1.png",
+    "aliases": [
+      "PSO-1 telescopic sight",
+      "pso1",
+      "PSO-1"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "optics",
+    "feed": 0
+  },
+  {
+    "id": "mp443",
+    "name": "MP-443 Grach",
+    "weight": 0.95,
+    "price": 2200,
+    "year": 2003,
+    "ammo": "9x19",
+    "damage": 24,
+    "range": 60,
+    "precision": 0.7,
+    "role": "sidearm",
+    "feed": 17,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "sidearm",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "MP-443 Grach. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-mp443-grach-olive-v4.png",
+    "aliases": [
+      "MP-443 Grach",
+      "mp443",
+      "MP-443",
+      "Grach",
+      "PYa"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 95,
+    "subtype": "sidearm"
+  },
+  {
+    "id": "gsh18",
+    "name": "GSh-18",
+    "weight": 0.59,
+    "price": 2700,
+    "year": 2003,
+    "ammo": "9x19",
+    "damage": 23,
+    "range": 60,
+    "precision": 0.71,
+    "role": "sidearm",
+    "feed": 18,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "sidearm",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "GSh-18. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-gsh18-olive-v4.png",
+    "aliases": [
+      "GSh-18",
+      "gsh18"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 95,
+    "subtype": "sidearm"
+  },
+  {
+    "id": "bizon",
+    "name": "PP-19 Bizon-2 · 9×18",
+    "weight": 2.1,
+    "price": 2800,
+    "year": 1999,
+    "ammo": "9x18",
+    "damage": 20,
+    "range": 100,
+    "precision": 0.65,
+    "role": "smg",
+    "feed": 64,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 3,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PP-19 Bizon-2 · 9×18. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-pp19-bizon2-olive-v4.png",
+    "aliases": [
+      "PP-19 Bizon-2 · 9×18",
+      "bizon",
+      "PP-19",
+      "PP-19 Bizon",
+      "Bizon-2"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "smg"
+  },
+  {
+    "id": "ks23",
+    "name": "KS-23",
+    "weight": 3.85,
+    "price": 3200,
+    "year": 1999,
+    "ammo": "23mm",
+    "damage": 45,
+    "range": 80,
+    "precision": 0.63,
+    "role": "shotgun",
+    "feed": 3,
+    "rarity": 4,
+    "reliability": 0.92,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "KS-23. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-ks23.png",
+    "aliases": [
+      "KS-23",
+      "ks23"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "shotgun"
+  },
+  {
+    "id": "as-val",
+    "name": "AS Val",
+    "weight": 2.5,
+    "price": 6200,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 35,
+    "range": 300,
+    "precision": 0.8,
+    "role": "rifle",
+    "feed": 20,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AS Val. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-as-val.png",
+    "aliases": [
+      "AS Val",
+      "as-val"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "rifle"
+  },
+  {
+    "id": "aek971",
+    "name": "AEK-971",
+    "weight": 3.3,
+    "price": 5800,
+    "year": 2000,
+    "ammo": "545",
+    "damage": 33,
+    "range": 400,
+    "precision": 0.79,
+    "role": "rifle",
+    "feed": 30,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Balanced-action trial design from the 1980s. Conservative game supply begins in 2000, tiny specialist batches, not broad 1999 issue. Not the later A-545.",
+    "image": "/art/item-aek971.png",
+    "aliases": [
+      "AEK-971",
+      "aek971"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "rifle"
+  },
+  {
+    "id": "sv98",
+    "name": "SV-98 · original laminate stock",
+    "weight": 6.2,
+    "price": 7200,
+    "year": 2000,
+    "ammo": "762r",
+    "damage": 55,
+    "range": 800,
+    "precision": 0.91,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Original late-1990s bolt-action design with green laminate stock. Conservative restricted supply from 2000; not a later aluminum-stock SV-98M.",
+    "image": "/art/item-sv98.png",
+    "aliases": [
+      "SV-98 · original laminate stock",
+      "sv98"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "svu",
+    "name": "Dragunov SVU · OTs-03",
+    "weight": 4.4,
+    "price": 6500,
+    "year": 1999,
+    "ammo": "762r",
+    "damage": 46,
+    "range": 600,
+    "precision": 0.85,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Dragunov SVU · OTs-03. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-svu.png",
+    "aliases": [
+      "Dragunov SVU · OTs-03",
+      "svu",
+      "Dragunov SVU",
+      "OTs-03"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "vsk94",
+    "name": "VSK-94",
+    "weight": 2.8,
+    "price": 5900,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 39,
+    "range": 300,
+    "precision": 0.82,
+    "role": "precision",
+    "feed": 20,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "VSK-94. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-vsk94.png",
+    "aliases": [
+      "VSK-94",
+      "vsk94"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "vss",
+    "name": "VSS Vintorez",
+    "weight": 2.6,
+    "price": 6800,
+    "year": 1999,
+    "ammo": "9x39",
+    "damage": 41,
+    "range": 400,
+    "precision": 0.88,
+    "role": "precision",
+    "feed": 10,
+    "rarity": 5,
+    "reliability": 0.95,
+    "noise": 1,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "VSS Vintorez. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-vss.png",
+    "aliases": [
+      "VSS Vintorez",
+      "vss"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 90,
+    "subtype": "precision"
+  },
+  {
+    "id": "asvk",
+    "name": "ASVK · 6S8 system",
+    "weight": 12.5,
+    "price": 13000,
+    "year": 2013,
+    "ammo": "127",
+    "damage": 80,
+    "range": 1200,
+    "precision": 0.9,
+    "role": "anti-materiel",
+    "feed": 5,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "ASVK in the adopted 6S8 system. Gated to 2013; earlier SVN/KSVK trials are not silently treated as this adopted model.",
+    "image": "/art/item-asvk.png",
+    "aliases": [
+      "ASVK · 6S8 system",
+      "asvk",
+      "ASVK",
+      "6S8"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "anti-materiel"
+  },
+  {
+    "id": "rpk74m",
+    "name": "RPK-74M",
+    "weight": 5.2,
+    "price": 4800,
+    "year": 1999,
+    "ammo": "545",
+    "damage": 35,
+    "range": 600,
+    "precision": 0.76,
+    "role": "machine-gun",
+    "feed": 45,
+    "rarity": 4,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RPK-74M. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-rpk74m.png",
+    "aliases": [
+      "RPK-74M",
+      "rpk74m"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "pk",
+    "name": "PK",
+    "weight": 9,
+    "price": 4300,
+    "year": 1999,
+    "ammo": "762r",
+    "damage": 45,
+    "range": 700,
+    "precision": 0.7,
+    "role": "machine-gun",
+    "feed": 100,
+    "rarity": 4,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PK. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-pk.png",
+    "aliases": [
+      "PK",
+      "pk"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "pkp",
+    "name": "PKP Pecheneg",
+    "weight": 8.2,
+    "price": 7300,
+    "year": 2001,
+    "ammo": "762r",
+    "damage": 48,
+    "range": 800,
+    "precision": 0.77,
+    "role": "machine-gun",
+    "feed": 100,
+    "rarity": 5,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "PKP Pecheneg. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-pkp.png",
+    "aliases": [
+      "PKP Pecheneg",
+      "pkp"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "machine-gun"
+  },
+  {
+    "id": "dshk",
+    "name": "DShK heavy machine gun",
+    "weight": 22,
+    "price": 10500,
+    "year": 1999,
+    "ammo": "127",
+    "damage": 65,
+    "range": 1000,
+    "precision": 0.71,
+    "role": "heavy-machine-gun",
+    "feed": 50,
+    "rarity": 6,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "DShK on field mount. Equipped primary is an intentional crew deployment token: 22 kg burden, system and mount about 157 kg. Needs two living crew or a parked vehicle and a stationary position.",
+    "crew": 2,
+    "realWeight": 157,
+    "image": "/art/item-dshk.png",
+    "aliases": [
+      "DShK heavy machine gun",
+      "dshk",
+      "DSHK",
+      "DShK"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "heavy-machine-gun"
+  },
+  {
+    "id": "kpv",
+    "name": "KPV heavy machine gun",
+    "weight": 24,
+    "price": 12500,
+    "year": 1999,
+    "ammo": "145",
+    "damage": 75,
+    "range": 1200,
+    "precision": 0.7,
+    "role": "heavy-machine-gun",
+    "feed": 40,
+    "rarity": 6,
+    "reliability": 0.93,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Weapon",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "KPV 14.5 mm heavy weapon. Crew deployment token: 24 kg game burden, bare gun about 49.1 kg, mount additional. Needs crew/vehicle and a stationary position.",
+    "crew": 2,
+    "realWeight": 49.1,
+    "image": "/art/item-kpv.png",
+    "aliases": [
+      "KPV heavy machine gun",
+      "kpv"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 115,
+    "subtype": "heavy-machine-gun"
+  },
+  {
+    "id": "gp34",
+    "name": "GP-34 under-barrel launcher",
+    "weight": 1.4,
+    "price": 3300,
+    "year": 2009,
+    "ammo": "vog25",
+    "damage": 58,
+    "range": 150,
+    "precision": 0.64,
+    "role": "grenade-launcher",
+    "feed": 1,
+    "rarity": 4,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "utility",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Later under-barrel model, conservative 2009 availability. Requires a compatible equipped AK and a VOG-25 round.",
+    "compatibleWith": [
+      "ak74",
+      "aks74",
+      "ak74m",
+      "akm",
+      "akms"
+    ],
+    "image": "/art/item-gp34.png",
+    "aliases": [
+      "GP-34 under-barrel launcher",
+      "gp34"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "gm94",
+    "name": "GM-94",
+    "weight": 5,
+    "price": 7000,
+    "year": 2005,
+    "ammo": "vgm93",
+    "damage": 65,
+    "range": 200,
+    "precision": 0.65,
+    "role": "grenade-launcher",
+    "feed": 3,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "GM-94. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-gm94.png",
+    "aliases": [
+      "GM-94",
+      "gm94"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "rg6",
+    "name": "RG-6 · 6G30",
+    "weight": 5.6,
+    "price": 5900,
+    "year": 1999,
+    "ammo": "vog25",
+    "damage": 62,
+    "range": 200,
+    "precision": 0.62,
+    "role": "grenade-launcher",
+    "feed": 6,
+    "rarity": 5,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RG-6 · 6G30. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "image": "/art/item-rg6.png",
+    "aliases": [
+      "RG-6 · 6G30",
+      "rg6"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "grenade-launcher"
+  },
+  {
+    "id": "ags17",
+    "name": "AGS-17 Plamya",
+    "weight": 18,
+    "price": 10000,
+    "year": 1999,
+    "ammo": "vog17",
+    "damage": 52,
+    "range": 600,
+    "precision": 0.6,
+    "role": "automatic-grenade",
+    "feed": 29,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AGS-17 Plamya. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "crew": 2,
+    "realWeight": 31,
+    "image": "/art/item-ags17.png",
+    "aliases": [
+      "AGS-17 Plamya",
+      "ags17"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "automatic-grenade"
+  },
+  {
+    "id": "ags30",
+    "name": "AGS-30 Atlant",
+    "weight": 16.5,
+    "price": 12000,
+    "year": 1999,
+    "ammo": "vog17",
+    "damage": 55,
+    "range": 650,
+    "precision": 0.64,
+    "role": "automatic-grenade",
+    "feed": 29,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "AGS-30 Atlant. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "crew": 2,
+    "image": "/art/item-ags30.png",
+    "aliases": [
+      "AGS-30 Atlant",
+      "ags30"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "automatic-grenade"
+  },
+  {
+    "id": "rpg18",
+    "name": "RPG-18 Mukha",
+    "weight": 1.3,
+    "price": 3400,
+    "year": 1999,
+    "ammo": "rpg18-round",
+    "damage": 90,
+    "range": 200,
+    "precision": 0.57,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 4,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Single-use 64 mm launcher. Game separates a sealed munition from its tube for inventory accounting; both are consumed on firing. Not reloadable after use.",
+    "singleUse": true,
+    "image": "/art/item-rpg18.png",
+    "aliases": [
+      "RPG-18 Mukha",
+      "rpg18"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "rpoa",
+    "name": "RPO-A Shmel",
+    "weight": 5,
+    "price": 5600,
+    "year": 1999,
+    "ammo": "rpoa-round",
+    "damage": 110,
+    "range": 300,
+    "precision": 0.59,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 5,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "RPO-A Shmel. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "singleUse": true,
+    "image": "/art/item-rpoa.png",
+    "aliases": [
+      "RPO-A Shmel",
+      "rpoa",
+      "RPO-A",
+      "Shmel"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "mroa",
+    "name": "MRO-A",
+    "weight": 2.3,
+    "price": 5100,
+    "year": 2002,
+    "ammo": "mroa-round",
+    "damage": 85,
+    "range": 250,
+    "precision": 0.6,
+    "role": "rocket",
+    "feed": 1,
+    "rarity": 5,
+    "reliability": 0.97,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "MRO-A. Original model; statistics are gameplay approximations. Limited faction supply, never routine civilian stock.",
+    "singleUse": true,
+    "image": "/art/item-mroa-v2.png",
+    "aliases": [
+      "MRO-A",
+      "mroa"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 80,
+    "subtype": "rocket"
+  },
+  {
+    "id": "fagot",
+    "name": "9K111 Fagot · 9P135 launcher",
+    "weight": 12.5,
+    "price": 14000,
+    "year": 1999,
+    "ammo": "9m111",
+    "damage": 130,
+    "range": 1000,
+    "precision": 0.76,
+    "role": "guided",
+    "feed": 1,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Launcher",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "9K111 system represented by reusable 9P135 tripod, sight and control assembly; separate 9M111 container required. Stationary crew deployment abstraction; no free missiles.",
+    "crew": 2,
+    "minimumRange": 70,
+    "image": "/art/item-fagot.png",
+    "aliases": [
+      "9K111 Fagot · 9P135 launcher",
+      "fagot",
+      "9K111",
+      "9K111 Fagot",
+      "AT-4 Spigot"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "guided"
+  },
+  {
+    "id": "pmn3",
+    "name": "PMN-3 anti-personnel mine",
+    "category": "Mine",
+    "weight": 0.6,
+    "price": 1800,
+    "year": 1999,
+    "rarity": 5,
+    "damage": 48,
+    "sources": [
+      "specialist",
+      "federal"
+    ],
+    "description": "Distinct mine category. Abstract single-placement ambush option against personnel, not an anti-tank mine. Historical regional presence of this exact model remains uncertain; specialist source only.",
+    "image": "/art/item-pmn3.png",
+    "aliases": [
+      "PMN-3 anti-personnel mine",
+      "pmn3"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "mine",
+    "feed": 0
+  },
+  {
+    "id": "sani",
+    "name": "2S12 Sani · crew deployment",
+    "weight": 12,
+    "price": 16000,
+    "year": 1999,
+    "ammo": "120mm",
+    "damage": 150,
+    "range": 1500,
+    "precision": 0.52,
+    "role": "mortar",
+    "feed": 1,
+    "rarity": 6,
+    "reliability": 0.94,
+    "noise": 4,
+    "slot": "primary",
+    "category": "Mortar",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Primary-slot crew deployment abstraction for a 120 mm 2S12 system. 12 kg personal game burden represents control/transport allocation; actual mortar about 210 kg with transport additional. Requires stationary open terrain, two crew or parked transport, separate shells.",
+    "crew": 2,
+    "minimumRange": 80,
+    "realWeight": 210,
+    "image": "/art/item-sani.png",
+    "aliases": [
+      "2S12 Sani · crew deployment",
+      "sani",
+      "2S12",
+      "2S12 Sani"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 120,
+    "subtype": "mortar"
+  },
+  {
+    "id": "9x19",
+    "name": "9×19 mm cartridge",
+    "weight": 0.012,
+    "price": 12,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9x19.png",
+    "aliases": [
+      "9×19 mm cartridge",
+      "9x19"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "9x39",
+    "name": "9×39 mm SP-5 cartridge",
+    "weight": 0.023,
+    "price": 35,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9x39.png",
+    "aliases": [
+      "9×39 mm SP-5 cartridge",
+      "9x39"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "23mm",
+    "name": "23×75 mm KS-23 shell",
+    "weight": 0.1,
+    "price": 75,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-23mm.png",
+    "aliases": [
+      "23×75 mm KS-23 shell",
+      "23mm"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "127",
+    "name": "12.7×108 mm cartridge",
+    "weight": 0.13,
+    "price": 55,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-127.png",
+    "aliases": [
+      "12.7×108 mm cartridge",
+      "127"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "145",
+    "name": "14.5×114 mm cartridge",
+    "weight": 0.2,
+    "price": 75,
+    "year": 1999,
+    "rarity": 3,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-145-v2.png",
+    "aliases": [
+      "14.5×114 mm cartridge",
+      "145"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "vgm93",
+    "name": "43 mm VGM-93 grenade",
+    "weight": 0.25,
+    "price": 160,
+    "year": 2005,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-vgm93-v2.png",
+    "aliases": [
+      "43 mm VGM-93 grenade",
+      "vgm93"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "vog17",
+    "name": "30 mm VOG-17 grenade",
+    "weight": 0.35,
+    "price": 100,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-vog17-v2.png",
+    "aliases": [
+      "30 mm VOG-17 grenade",
+      "vog17"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "rpg18-round",
+    "name": "RPG-18 sealed munition allocation",
+    "weight": 1.3,
+    "price": 1500,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-rpg18-round-v2.png",
+    "aliases": [
+      "RPG-18 sealed munition allocation",
+      "rpg18-round"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "rpoa-round",
+    "name": "RPO-A sealed munition allocation",
+    "weight": 6,
+    "price": 2300,
+    "year": 1999,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-rpoa-round-v2.png",
+    "aliases": [
+      "RPO-A sealed munition allocation",
+      "rpoa-round"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "mroa-round",
+    "name": "MRO-A sealed munition allocation",
+    "weight": 2.3,
+    "price": 2000,
+    "year": 2002,
+    "rarity": 4,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-mroa-round-v2.png",
+    "aliases": [
+      "MRO-A sealed munition allocation",
+      "mroa-round"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "9m111",
+    "name": "9M111 missile in container",
+    "weight": 13,
+    "price": 4800,
+    "year": 1999,
+    "rarity": 6,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-9m111-v2.png",
+    "aliases": [
+      "9M111 missile in container",
+      "9m111"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "120mm",
+    "name": "120 mm mortar shell",
+    "weight": 16,
+    "price": 1400,
+    "year": 1999,
+    "rarity": 6,
+    "category": "Ammunition",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Compatible ammunition only for explicitly listed systems. Quantities represent individual rounds; no universal ammunition. Prices and scarcity are game approximations.",
+    "image": "/art/item-120mm-v2.png",
+    "aliases": [
+      "120 mm mortar shell",
+      "120mm"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "ammunition",
+    "feed": 0
+  },
+  {
+    "id": "mag-val",
+    "name": "AS Val / VSK-94 twenty-round magazine",
+    "ammo": "9x39",
+    "capacity": 20,
+    "magazineFor": [
+      "as-val",
+      "vsk94"
+    ],
+    "weight": 0.2,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-val.png",
+    "aliases": [
+      "AS Val / VSK-94 twenty-round magazine",
+      "mag-val"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine",
+    "feed": 0
+  },
+  {
+    "id": "mag-vss",
+    "name": "VSS ten-round magazine",
+    "ammo": "9x39",
+    "capacity": 10,
+    "magazineFor": [
+      "vss"
+    ],
+    "weight": 0.16,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-vss-v3.png",
+    "aliases": [
+      "VSS ten-round magazine",
+      "mag-vss"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine",
+    "feed": 0
+  },
+  {
+    "id": "mag-sv98",
+    "name": "SV-98 ten-round magazine",
+    "ammo": "762r",
+    "capacity": 10,
+    "magazineFor": [
+      "sv98"
+    ],
+    "weight": 0.3,
+    "year": 2000,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-sv98.png",
+    "aliases": [
+      "SV-98 ten-round magazine",
+      "mag-sv98"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine",
+    "feed": 0
+  },
+  {
+    "id": "mag-bizon",
+    "name": "Bizon-2 helical magazine",
+    "ammo": "9x18",
+    "capacity": 64,
+    "magazineFor": [
+      "bizon"
+    ],
+    "weight": 0.55,
+    "year": 1999,
+    "price": 280,
+    "rarity": 4,
+    "category": "Magazine",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "description": "Model-specific detachable magazine; preserves loaded rounds across exchanges.",
+    "image": "/art/item-mag-bizon-v2.png",
+    "aliases": [
+      "Bizon-2 helical magazine",
+      "mag-bizon"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "durability": 100,
+    "subtype": "magazine",
+    "feed": 0
+  },
+  {
+    "id": "toz34",
+    "name": "TOZ-34 · 12-gauge",
+    "category": "Weapon",
+    "slot": "primary",
+    "ammo": "12g",
+    "weight": 3.2,
+    "damage": 32,
+    "range": 60,
+    "precision": 0.67,
+    "reliability": 0.97,
+    "durability": 110,
+    "noise": 4,
+    "feed": 2,
+    "role": "shotgun",
+    "price": 1350,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "description": "Original Soviet over-and-under, two-shot sporting shotgun with wooden stock and two triggers; no modern MP-branded variant. Effective range, damage and reliability are game approximations. Reloads from compatible 12-gauge shells.",
+    "image": "/art/item-toz34.png",
+    "aliases": [
+      "TOZ-34 · 12-gauge",
+      "toz34",
+      "TOZ-34"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "rifle"
+  },
+  {
+    "id": "izh27",
+    "name": "IZh-27 · 12-gauge",
+    "category": "Weapon",
+    "slot": "primary",
+    "ammo": "12g",
+    "weight": 3.3,
+    "damage": 34,
+    "range": 65,
+    "precision": 0.66,
+    "reliability": 0.97,
+    "durability": 110,
+    "noise": 4,
+    "feed": 2,
+    "role": "shotgun",
+    "price": 1350,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "description": "Original Soviet over-and-under, two-shot sporting shotgun with wooden stock and two triggers; no modern MP-branded variant. Effective range, damage and reliability are game approximations. Reloads from compatible 12-gauge shells.",
+    "image": "/art/item-izh27.png",
+    "aliases": [
+      "IZh-27 · 12-gauge",
+      "izh27",
+      "Izh-27"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "rifle"
+  },
+  {
+    "id": "walther-p38",
+    "name": "Walther P38 · steel frame",
+    "category": "Weapon",
+    "description": "Rare private historical-surplus acquisition. Regional conflict use is unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "feed": 8,
+    "weight": 0.84,
+    "price": 2500,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.75,
+    "reliability": 0.96,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1938,
+    "acquisitionProfile": "collection",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×19 mm Parabellum",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-walther-p38.jpg",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Walther P38 · steel frame",
+      "walther-p38",
+      "Walther P38"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/walther-p38-eng/"
+    ]
+  },
+  {
+    "id": "borz",
+    "name": "Borz · Chechen K6-92-pattern · 9×18",
+    "category": "Weapon",
+    "description": "Locally made K6-92-pattern copy associated with mid-1990s Chechen production, 30-round selected configuration. The Borz name also covers other workshop designs; low reliability and physical parameters are game approximations. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 30,
+    "weight": 1.96,
+    "price": 3067,
+    "damage": 19,
+    "range": 60,
+    "precision": 0.58,
+    "reliability": 0.73,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1995,
+    "acquisitionProfile": "local",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-borz.png",
+    "noise": 3,
+    "durability": 65,
+    "handling": 0.8,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Borz · Chechen K6-92-pattern · 9×18",
+      "borz",
+      "Borz"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/armenia-submachine-guns/k6-92-eng/"
+    ]
+  },
+  {
+    "id": "ppsh41",
+    "name": "PPSh-41 · 71-round drum",
+    "category": "Weapon",
+    "description": "Legacy Soviet firearm. Occasional militia cache or old collection; not routine federal issue. Damage, precision, range, reliability and handling are game abstractions. Inventory mass includes the empty drum (approximately 1 kg); loaded cartridges add their own weight. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "762x25",
+    "feed": 71,
+    "weight": 4.63,
+    "price": 3067,
+    "damage": 24,
+    "range": 150,
+    "precision": 0.7,
+    "reliability": 0.93,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1941,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "7.62×25 mm Tokarev",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-ppsh41.jpg",
+    "noise": 3,
+    "durability": 110,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "PPSh-41 · 71-round drum",
+      "ppsh41",
+      "PPSh-41"
+    ],
+    "references": [
+      "https://api.pageplace.de/preview/DT0400.9781941998243_A35500730/preview-9781941998243_A35500730.pdf"
+    ]
+  },
+  {
+    "id": "tt33",
+    "name": "TT-33 Tokarev",
+    "category": "Weapon",
+    "description": "Original Soviet 7.62×25 configuration. Occasional legacy sidearm, collection or militia supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "762x25",
+    "feed": 8,
+    "weight": 0.85,
+    "price": 2000,
+    "damage": 25,
+    "range": 50,
+    "precision": 0.73,
+    "reliability": 0.96,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1933,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Short recoil; locked breech; single action",
+    "cartridge": "7.62×25 mm Tokarev",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-tt33-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "TT-33 Tokarev",
+      "tt33"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/"
+    ]
+  },
+  {
+    "id": "nagant1895",
+    "name": "Nagant M1895 revolver",
+    "category": "Weapon",
+    "description": "Seven-round original cylinder and 7.62×38 mmR cartridge. Gate loading is modeled as one cartridge per reload action. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "762x38r",
+    "feed": 7,
+    "weight": 0.8,
+    "price": 2500,
+    "damage": 16,
+    "range": 40,
+    "precision": 0.68,
+    "reliability": 0.975,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1895,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Gas-seal revolver; double action",
+    "cartridge": "7.62×38 mmR Nagant",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-nagant-m1895-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "single cartridge through loading gate",
+    "reloadRounds": 1,
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Nagant M1895 revolver",
+      "nagant1895"
+    ],
+    "references": [
+      "https://www.forgottenweapons.com/other-handguns/m1895-nagant/"
+    ]
+  },
+  {
+    "id": "sks",
+    "name": "SKS · Soviet fixed magazine",
+    "category": "Weapon",
+    "description": "Fixed ten-round magazine; loose-cartridge/stripper-clip reload abstraction. Occasional rural or militia legacy supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "762x39",
+    "feed": 10,
+    "weight": 3.85,
+    "price": 3067,
+    "damage": 31,
+    "range": 300,
+    "precision": 0.8,
+    "reliability": 0.975,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1949,
+    "acquisitionProfile": "legacy",
+    "mechanism": "Gas operated; tilting bolt; semi-automatic",
+    "cartridge": "7.62×39 mm",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-sks-olive-v4.png",
+    "noise": 4,
+    "durability": 120,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "fixed magazine; loose rounds/stripper clip abstraction",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "SKS · Soviet fixed magazine",
+      "sks",
+      "SKS"
+    ],
+    "references": [
+      "https://collection.nam.ac.uk/detail.php?acc=1963-12-251--94"
+    ]
+  },
+  {
+    "id": "ots14",
+    "name": "OTs-14 Groza-4 · 9×39",
+    "category": "Weapon",
+    "description": "Very rare Groza-4 compact rifle configuration, without an included grenade launcher. Limited police/security issue; poor handling and uncertain local unit allocation. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "9x39",
+    "feed": 20,
+    "weight": 2.7,
+    "price": 4600,
+    "damage": 33,
+    "range": 200,
+    "precision": 0.69,
+    "reliability": 0.91,
+    "rarity": 6,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "restricted",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×39 mm",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-ots14.png",
+    "noise": 4,
+    "durability": 90,
+    "handling": 0.72,
+    "mobility": 0.06,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "OTs-14 Groza-4 · 9×39",
+      "ots14",
+      "OTs-14 Groza-4",
+      "OTs-14",
+      "Groza",
+      "Groza-4"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/oc-14-groza-eng/"
+    ]
+  },
+  {
+    "id": "skorpion",
+    "name": "vz. 61 Škorpion · 7.65 mm",
+    "category": "Weapon",
+    "description": "Original 7.65×17 mm Browning/.32 ACP variant. Exceptional private/foreign-surplus source; conflict-specific presence is unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "765x17",
+    "feed": 20,
+    "weight": 1.3,
+    "price": 3833,
+    "damage": 15,
+    "range": 75,
+    "precision": 0.68,
+    "reliability": 0.95,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1961,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Closed-bolt blowback; select fire",
+    "cartridge": "7.65×17 mm Browning (.32 ACP)",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-vz61-skorpion-olive-v4.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "vz. 61 Škorpion · 7.65 mm",
+      "skorpion",
+      "vz. 61 Škorpion",
+      "Skorpion",
+      "vz61",
+      "vz. 61"
+    ],
+    "references": [
+      "https://www.army.cz/assets/multimedia-a-knihovna/casopisy/a-report/ar1_2016.pdf"
+    ]
+  },
+  {
+    "id": "cz75",
+    "name": "CZ 75 · original pre-B",
+    "category": "Weapon",
+    "description": "Original pre-B 15-round 9×19 model. Exceptional private import; no claim of ordinary Chechen or federal issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "feed": 15,
+    "weight": 1.12,
+    "price": 2500,
+    "damage": 24,
+    "range": 50,
+    "precision": 0.8,
+    "reliability": 0.975,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1975,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×19 mm Parabellum",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-cz75-preb-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "CZ 75 · original pre-B",
+      "cz75",
+      "CZ 75"
+    ],
+    "references": [
+      "https://www.czub.cz/download/2321/yearbook.pdf"
+    ]
+  },
+  {
+    "id": "pm63",
+    "name": "PM-63 RAK · 9×18",
+    "category": "Weapon",
+    "description": "Polish 9×18 variant with a 25-round magazine. Rare foreign-surplus/black-market acquisition; local use unverified. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 25,
+    "weight": 1.6,
+    "price": 3833,
+    "damage": 20,
+    "range": 100,
+    "precision": 0.67,
+    "reliability": 0.93,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1965,
+    "acquisitionProfile": "foreign",
+    "mechanism": "Open-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-pm63-rak-olive-v4.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "PM-63 RAK · 9×18",
+      "pm63",
+      "PM-63 RAK"
+    ],
+    "references": [
+      "https://excitapolonia.pl/en/museum-of-technics/department_small_arms/pm-63"
+    ]
+  },
+  {
+    "id": "kedr",
+    "name": "PP-91 Kedr",
+    "category": "Weapon",
+    "description": "Russian police/security firearm in serial production from 1994. Restricted security contacts and equipment caches, not routine infantry issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18",
+    "feed": 30,
+    "weight": 1.55,
+    "price": 3067,
+    "damage": 20,
+    "range": 100,
+    "precision": 0.72,
+    "reliability": 0.96,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "mechanism": "Closed-bolt blowback; select fire",
+    "cartridge": "9×18 mm Makarov",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-kedr.jpg",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "PP-91 Kedr",
+      "kedr"
+    ],
+    "references": [
+      "https://zmgun.ru/history"
+    ]
+  },
+  {
+    "id": "klin",
+    "name": "PP-9 Klin · PMM configuration",
+    "category": "Weapon",
+    "description": "Strengthened Kedr derivative. This catalog configuration uses scarce high-pressure 9×18 PMM; it cannot feed an ordinary PM or Kedr. Standard PM loading is historically possible but not modeled for this configuration. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x18pmm",
+    "feed": 30,
+    "weight": 1.55,
+    "price": 3833,
+    "damage": 23,
+    "range": 125,
+    "precision": 0.7,
+    "reliability": 0.94,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "mechanism": "Delayed blowback; grooved chamber; select fire",
+    "cartridge": "9×18 mm PMM",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-klin.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "PP-9 Klin · PMM configuration",
+      "klin",
+      "PP-9 Klin"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pp-91-kedr-klin-eng/"
+    ]
+  },
+  {
+    "id": "sr1",
+    "name": "SR-1 Vektor · original 9×21",
+    "category": "Weapon",
+    "description": "Original SR-1, also called Gyurza/Vektor; 1996 restricted FSB/FSO introduction. No modern SR1MP rails, no 9×19 assignment; highly rare in-game security supply. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x21",
+    "feed": 18,
+    "weight": 0.9,
+    "price": 3000,
+    "damage": 29,
+    "range": 75,
+    "precision": 0.78,
+    "reliability": 0.96,
+    "rarity": 6,
+    "year": 1999,
+    "introductionYear": 1996,
+    "acquisitionProfile": "security",
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "cartridge": "9×21 mm Russian Gyurza",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-sr1-vektor-olive-v4.png",
+    "noise": 2,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "SR-1 Vektor · original 9×21",
+      "sr1",
+      "SR-1 Vektor",
+      "SR-1",
+      "Gyurza",
+      "Vektor"
+    ],
+    "references": [
+      "https://www.rostec.ru/media/news/zmei-v-kobure-ot-gyurzy-do-poloza/"
+    ]
+  },
+  {
+    "id": "sr2",
+    "name": "SR-2 Veresk · original",
+    "category": "Weapon",
+    "description": "Original Veresk, not later SR-2M/MP. Presented in 1999; world generation conservatively begins in 2000 because local 1999 delivery is unverified. Highly rare security sources. Damage, precision, range, reliability and handling are game abstractions.",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "smg",
+    "ammo": "9x21",
+    "feed": 30,
+    "weight": 1.61,
+    "price": 4600,
+    "damage": 27,
+    "range": 150,
+    "precision": 0.75,
+    "reliability": 0.93,
+    "rarity": 6,
+    "year": 2000,
+    "introductionYear": 1999,
+    "acquisitionProfile": "security",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×21 mm Russian Gyurza",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-sr2.png",
+    "noise": 3,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "SR-2 Veresk · original",
+      "sr2",
+      "SR-2 Veresk"
+    ],
+    "references": [
+      "https://modernfirearms.net/ru/pistolety-pulemety/rossija-pistolety-pulemety/sr-2-veresk/"
+    ]
+  },
+  {
+    "id": "9a91",
+    "name": "9A-91 · 9×39",
+    "category": "Weapon",
+    "description": "Compact 9×39 police/security rifle. Small-scale production from 1994; restricted contacts and rare equipment caches. No claim of routine war-zone issue. Damage, precision, range, reliability and handling are game abstractions. Exact conflict-specific holdings are unverified; acquisition is a scarce fictional reconstruction.",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "9x39",
+    "feed": 20,
+    "weight": 2.1,
+    "price": 3833,
+    "damage": 32,
+    "range": 200,
+    "precision": 0.73,
+    "reliability": 0.95,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "restricted",
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "cartridge": "9×39 mm",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9a91-early-olive-v4.png",
+    "noise": 4,
+    "durability": 100,
+    "handling": 0.92,
+    "mobility": 0,
+    "reloadStyle": "detachable magazine; separate cartridges",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9A-91 · 9×39",
+      "9a91",
+      "9A-91"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/9a-91-eng/"
+    ]
+  },
+  {
+    "id": "762x25",
+    "name": "7.62×25 mm Tokarev cartridges",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.011,
+    "price": 18,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1930,
+    "acquisitionProfile": "legacy",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762x25.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.62×25 mm Tokarev cartridges",
+      "762x25"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "762x38r",
+    "name": "7.62×38 mmR Nagant cartridges",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.011,
+    "price": 24,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1895,
+    "acquisitionProfile": "legacy",
+    "sources": [
+      "civilian",
+      "ichkeria",
+      "specialist"
+    ],
+    "image": "/art/item-762x38r.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.62×38 mmR Nagant cartridges",
+      "762x38r"
+    ],
+    "references": [
+      "https://www.forgottenweapons.com/other-handguns/m1895-nagant/"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "765x17",
+    "name": "7.65×17 mm Browning · .32 ACP",
+    "category": "Ammunition",
+    "description": "Separate cartridge stack. No ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.008,
+    "price": 24,
+    "rarity": 4,
+    "year": 1999,
+    "introductionYear": 1899,
+    "acquisitionProfile": "foreign",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-765x17.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "7.65×17 mm Browning · .32 ACP",
+      "765x17"
+    ],
+    "references": [
+      "https://www.army.cz/assets/multimedia-a-knihovna/casopisy/a-report/ar1_2016.pdf"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "9x21",
+    "name": "9×21 mm Russian Gyurza cartridges",
+    "category": "Ammunition",
+    "description": "Russian 9×21 cartridge family for SR-1 and SR-2, distinct from 9×21 IMI. SP-10/SP-11 loading differences are abstracted into one compatible caliber record. Cartridges remain separate inventory entries; no free ammunition is granted with a purchased or discovered weapon.",
+    "weight": 0.012,
+    "price": 45,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1996,
+    "acquisitionProfile": "security",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9x21.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9×21 mm Russian Gyurza cartridges",
+      "9x21",
+      "SP-10",
+      "SP-11"
+    ],
+    "references": [
+      "https://elements.rostec.ru/media/news/kalashnikov-postavil-minoborony-rossii-partiyu-patronov-9kh21-mm-/"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "9x18pmm",
+    "name": "9×18 mm PMM cartridges",
+    "category": "Ammunition",
+    "description": "High-pressure PMM ammunition. Only the modeled Klin configuration accepts it; incompatible with ordinary PM, APS, Kedr and Borz.",
+    "weight": 0.01,
+    "price": 30,
+    "rarity": 5,
+    "year": 1999,
+    "introductionYear": 1994,
+    "acquisitionProfile": "police",
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "image": "/art/item-9x18pmm.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "9×18 mm PMM cartridges",
+      "9x18pmm"
+    ],
+    "references": [
+      "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pp-91-kedr-klin-eng/"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "nokia-5110",
+    "name": "Nokia 5110 · GSM 900",
+    "category": "Communications",
+    "description": "Consumer GSM 900 handset introduced in 1998, with monochrome display and replaceable cover. Calls need working cellular infrastructure; ownership does not guarantee a connection in damaged or remote areas. Regional 1999 circulation is a plausible civilian-trade inference, not a documented combatant-issue claim.",
+    "weight": 0.17,
+    "price": 700,
+    "rarity": 2,
+    "year": 1999,
+    "introductionYear": 1998,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-nokia-5110.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Nokia 5110 · GSM 900",
+      "nokia-5110",
+      "Nokia5110",
+      "Nokia 5110",
+      "5110"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/nokia-5110",
+      "https://www.mobilgyujtemeny.hu/letolt/User%20manual/Nokia/nokia_5110_usermanual_en.pdf"
+    ],
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "startac-80",
+    "name": "Motorola StarTAC 80 · GSM 900",
+    "category": "Communications",
+    "description": "1997 single-band GSM 900 clamshell phone with a monochrome dot-matrix display in the lower body. This is the European GSM variant, not a US analog AMPS phone. Imported secondhand civilian stock is plausible but local conflict use is unverified. Calls depend on functioning network infrastructure.",
+    "weight": 0.112,
+    "price": 1100,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1997,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "mobile-phone",
+    "communicationType": "phone",
+    "communicationCapabilities": [
+      "calls"
+    ],
+    "communicationNetwork": "GSM 900",
+    "acquisitionProfile": "civilian-communications",
+    "image": "/art/item-startac-80.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Motorola StarTAC 80 · GSM 900",
+      "startac-80",
+      "Motorola StarTAC",
+      "StarTAC80",
+      "StarTAC 80 GSM900"
+    ],
+    "references": [
+      "https://www.mobilephonemuseum.com/phone-detail/startac-80"
+    ],
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "gp300-vhf",
+    "name": "Motorola Radius GP300 · VHF 16-channel",
+    "category": "Communications",
+    "description": "Early 1990s commercial analog VHF radio, selected 146–174 MHz sixteen-channel configuration without a display or keypad. Motorola documentation predates 1999. It monitors programmed compatible local analog channels; it cannot make GSM calls, decode encrypted signals, or receive arbitrary military frequencies. Imported professional/surplus acquisition is plausible, while unit-specific conflict deployment is unverified.",
+    "weight": 0.509,
+    "price": 900,
+    "rarity": 3,
+    "year": 1999,
+    "introductionYear": 1991,
+    "sources": [
+      "specialist"
+    ],
+    "slot": "utility",
+    "subtype": "handheld-radio",
+    "communicationType": "radio",
+    "communicationCapabilities": [
+      "scan",
+      "local-radio"
+    ],
+    "communicationNetwork": "Analog VHF 146–174 MHz; 16 programmed channels",
+    "acquisitionProfile": "professional-communications",
+    "image": "/art/item-gp300-vhf.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Motorola Radius GP300 · VHF 16-channel",
+      "gp300-vhf",
+      "GP300",
+      "MotorolaGP300",
+      "Radius GP300 VHF"
+    ],
+    "references": [
+      "https://www.omnific.com.au/attached_files/gp300sheet.pdf",
+      "https://www.manualslib.com/manual/3985718/Motorola-Gp300.html",
+      "https://www.repeater-builder.com/motorola/parts-catalogs/gp300-parts-catalog.pdf",
+      "https://region4b.ntc.gov.ph/wp-content/uploads/2022/01/RCE_12312021.pdf"
+    ],
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "tsh4m-l",
+    "name": "TSh-4M-L summer tank-crew communications helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 0.95,
+    "price": 550,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 85,
+    "mobility": 0.02,
+    "subtype": "crew-headwear",
+    "description": "Black cotton-canvas summer padded tank-crew helmet with earphone pockets, forehead and crown cushioning, fastening flaps and wired vehicle-intercom headset. Padding reduces knocks against a vehicle interior; it is not ballistic armor and gives no bullet protection. The headset requires a compatible powered vehicle/intercom and is not a standalone radio. Approximate 0.95 kg summer-set burden; exact production introduction is not verified.",
+    "availabilityNote": "Late-Soviet/Russian crew equipment; plausible 1999 vehicle stores or specialist surplus. Exact TSh-4M-L subvariant introduction is unresolved; the 1999 game gate is not a claimed adoption date.",
+    "image": "/art/item-tsh4m-l.png",
+    "aliases": [
+      "TSh-4M-L summer tank-crew communications helmet",
+      "tsh4m-l",
+      "TSh-4M-L",
+      "TSH-4M-L",
+      "ТШ-4М-Л"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://luchost.n4.biz/products",
+      "https://unicont.com/marine_electronics/assets/components/devices/TPA-1007/TPA-1007_manual_tech_2_ru.pdf",
+      "https://www.epicmilitaria.com/original-soviet-tanker-summer-helmet.html"
+    ],
+    "acquisitionProfile": "tank-crew-headwear",
+    "feed": 0
+  },
+  {
+    "id": "sssh94-sfera-s",
+    "name": "SSSh-94 SFERA-S steel protective helmet",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 3.4,
+    "price": 2600,
+    "rarity": 5,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.34,
+    "armorTier": 2,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 105,
+    "mobility": 0.1,
+    "subtype": "protection",
+    "description": "Steel SFERA-S helmet: segmented steel protective elements carried in a padded fabric assembly, with adjustable lacing and a chin cup. This is SSSh-94, not the lighter titanium STSh-81. Model dates to the mid-1990s; reported assembled weights vary roughly 3.2–3.5 kg. Pistol/fragment threat protection is represented by the existing abstract game tier, not a rifle-proof rating; the face remains uncovered.",
+    "availabilityNote": "Scarce specialist/MVD equipment in the 1999 campaign. References differ between 1994 design and 1995 production, and report differing measured weights. Game tier 2 is not a GOST certification.",
+    "image": "/art/item-sssh94-sfera-s.png",
+    "aliases": [
+      "SSSh-94 SFERA-S steel protective helmet",
+      "sssh94-sfera-s",
+      "SSSh-94",
+      "SSSh-94 Sfera-S",
+      "SFERA-S steel helmet",
+      "ССШ-94 СФЕРА-С"
+    ],
+    "lootEligible": true,
+    "startEligible": false,
+    "references": [
+      "https://www.world-war-helmets.com/fiche/Casque-Russe-SSsh-94",
+      "https://nordicdefencereview.com/when-weight-equals-survival-inside-russias-heavy-assault-helmets/",
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://neva-target.ru/50262-shlem-zashchitnyy-sssh-94-sfera-s.html"
+    ],
+    "acquisitionProfile": "steel-specialist-headwear",
+    "feed": 0
+  },
+  {
+    "id": "kiver-m",
+    "name": "FORT Kiver-M ballistic helmet · availability unverified",
+    "category": "Protection",
+    "slot": "head",
+    "weight": 1.6,
+    "price": 2400,
+    "rarity": 6,
+    "year": 1999,
+    "sources": [
+      "specialist"
+    ],
+    "protection": 0.2,
+    "armorTier": 1,
+    "coverage": [
+      "head"
+    ],
+    "warmth": 1,
+    "durability": 95,
+    "mobility": 0.03,
+    "subtype": "protection",
+    "acquisitionProfile": "historical-unverified",
+    "description": "Specific FORT Kiver-M full-coverage composite law-enforcement helmet with deep ear/nape coverage, fabric cover and period visor mounting hardware. Shown without the optional face shield. A real security reference lists about 1.6 kg and Twaron construction; exact certified rating and campaign-period introduction could not be independently verified. Conservative game tier 1 is an explicit gameplay abstraction, not a certification or rifle-protection claim.",
+    "availabilityNote": "Catalog reference only: no verified campaign-period availability. Excluded from generated merchants, loot and starting kits. 1999 is catalog visibility only, not an invented introduction year.",
+    "image": "/art/item-kiver-m.png",
+    "aliases": [
+      "FORT Kiver-M ballistic helmet · availability unverified",
+      "kiver-m",
+      "FORT Kiver-M",
+      "Kiver-M",
+      "ФОРТ Кивер-М"
+    ],
+    "lootEligible": false,
+    "startEligible": false,
+    "references": [
+      "https://chop-gard.ru/d/cpetssredstva_ispolzuyemyye_v_okhrannoy_deyatelnosti.pdf",
+      "https://www.fort.ru/"
+    ],
+    "feed": 0
+  },
+  {
+    "id": "pilotka-olive",
+    "name": "Olive cotton pilotka · Soviet surplus service cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.12,
+    "price": 65,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "durability": 70,
+    "subtype": "headwear",
+    "description": "Compact cotton-twill wedge side cap with folded side panels and a recessed crown crease. A plain used Soviet-surplus service cap with the detachable badge removed; not a helmet. Approximate garment weight and warmth are gameplay estimates. No ballistic protection.",
+    "availabilityNote": "Soviet surplus was retained and circulated after 1991. This item represents an unbadged older cotton cap, not a claim that every Russian unit wore this exact variant in 1999.",
+    "image": "/art/item-pilotka-olive.png",
+    "aliases": [
+      "Olive cotton pilotka · Soviet surplus service cap",
+      "pilotka-olive",
+      "Olive pilotka",
+      "Cotton pilotka",
+      "Soviet surplus service cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://servicebattalion.ca/museum-artifact/cap-wedge-military-russian-pilotka/",
+      "https://ar.culture.ru/en/subject/pilotka-5",
+      "https://www.russianwarrior.com/1994_uni_index_army.htm"
+    ],
+    "feed": 0
+  },
+  {
+    "id": "cap-flora",
+    "name": "Russian Flora cotton field cap · 1998 pattern",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.16,
+    "price": 115,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 1,
+    "camouflage": 0.04,
+    "durability": 75,
+    "subtype": "headwear",
+    "description": "Original-pattern cotton field cap in horizontal organic Flora camouflage, with a short curved visor, side ventilation eyelets and fold-down ear/neck flap secured over the crown. Badge absent on this surplus example. Approximate garment burden and insulation only; no ballistic protection. Headwear camouflage is descriptive because the existing combat concealment calculation uses the clothing slot.",
+    "availabilityNote": "Flora pattern entered circulation around 1998; plausible mixed supply in 1999, without implying immediate universal issue. Excludes later digital EMR/VKPO patterns.",
+    "introductionYear": 1998,
+    "image": "/art/item-cap-flora.png",
+    "aliases": [
+      "Russian Flora cotton field cap · 1998 pattern",
+      "cap-flora",
+      "Flora field cap",
+      "VSR-98 field cap",
+      "Russian Flora cotton field cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://www.russianwarrior.com/1998_Uniform_Eachday_summer.htm",
+      "https://www.armysurplus.sk/ciapka-polna-flora-vsr-98-rusko-original/"
+    ],
+    "feed": 0
+  },
+  {
+    "id": "ushanka-military-grey",
+    "name": "Grey military ushanka · enlisted wool-pile surplus",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.35,
+    "price": 135,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 4,
+    "durability": 80,
+    "subtype": "headwear",
+    "description": "Structured enlisted winter ushanka: grey wool-cloth crown, woven wool-pile artificial fur, insulated lining and ear flaps held with cloth ties. This plain surplus example has its removable insignia removed. Different construction from the existing civilian ushanka; approximate garment weight and insulation are gameplay estimates. Warmth only, no ballistic protection.",
+    "availabilityNote": "Soviet GOST 1076-86 construction retained as late-Soviet/Russian surplus. No modern VKPO camouflage model is represented as Chechen-war issue.",
+    "image": "/art/item-ushanka-military-grey.png",
+    "aliases": [
+      "Grey military ushanka · enlisted wool-pile surplus",
+      "ushanka-military-grey",
+      "Grey military ushanka",
+      "GOST enlisted ushanka",
+      "Military winter ushanka"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://allgosts.ru/61/040/gost_1076-86",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/",
+      "https://ushanka.com/product/soviet-soldier-winter-hat/"
+    ],
+    "feed": 0
+  },
+  {
+    "id": "beanie-charcoal",
+    "name": "Charcoal cuffed wool-blend beanie",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.13,
+    "price": 70,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 3,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Ordinary civilian heavy rib-knit wool-blend hat with a thick turned-up cuff and a shaped closed crown. Charcoal grey, unbranded and moderately worn. Plausible everyday late-1990s winter clothing; no named military-issue claim. Approximate garment weight and insulation only, with no ballistic protection.",
+    "availabilityNote": "Generic civilian garment reconstruction. The modern IWM shop photograph is a knit-construction reference, not evidence of this exact product's presence in Chechnya.",
+    "image": "/art/item-beanie-charcoal.png",
+    "aliases": [
+      "Charcoal cuffed wool-blend beanie",
+      "beanie-charcoal",
+      "Charcoal beanie",
+      "Cuffed wool beanie"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast"
+    ],
+    "feed": 0
+  },
+  {
+    "id": "beanie-surplus-olive",
+    "name": "Olive fine-knit surplus-style liner cap",
+    "category": "Clothing",
+    "slot": "head",
+    "weight": 0.08,
+    "price": 60,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "federal"
+    ],
+    "protection": 0,
+    "armorTier": 0,
+    "coverage": [],
+    "warmth": 2,
+    "durability": 65,
+    "subtype": "headwear",
+    "description": "Light unbranded wool-blend skull cap with fine stockinette knitting, a narrow ribbed lower edge and no folded cuff. A practical surplus-style garment distinct from the heavy civilian beanie. This is not a claimed official Russian model or a later VKPO fleece cap. Approximate garment burden and warmth only; no ballistic protection.",
+    "availabilityNote": "Generic period-compatible utility knitwear reconstruction, without an asserted issue date or unit affiliation. Reference supports knit construction rather than exact historical provenance.",
+    "image": "/art/item-beanie-surplus-olive.png",
+    "aliases": [
+      "Olive fine-knit surplus-style liner cap",
+      "beanie-surplus-olive",
+      "Olive knit cap",
+      "Surplus-style liner cap"
+    ],
+    "lootEligible": true,
+    "startEligible": true,
+    "references": [
+      "https://shop.iwm.org.uk/products/navy-merino-wool-beanie-historic-hms-belfast",
+      "https://sovietuniform.com/soviet-military-ushanka-hat-history/"
+    ],
+    "feed": 0
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m16a2",
+    "name": "M16A2 · fixed-stock rifle",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.64,
+    "price": 13000,
+    "damage": 31,
+    "range": 400,
+    "precision": 0.79,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.92,
+    "introductionYear": 1983,
+    "mechanism": "Gas operated; rotating bolt; semi-auto / three-round burst",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Standard 20-inch rifle with integral A2 carry handle, round handguards and fixed A2 stock. Empty-magazine mass is included; carried ammunition adds weight separately.",
+    "aliases": [
+      "M16A2 · fixed-stock rifle",
+      "m16a2",
+      "M16A2",
+      "Colt M16A2"
+    ],
+    "references": [
+      "https://asc.army.mil/docs/wsh2/1989-wsh.pdf",
+      "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=31489",
+      "https://salw-guide.bicc.de/en/weapon/view/27/ar-15-m16-m4"
+    ],
+    "image": "/art/item-m16a2.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m4a1",
+    "name": "M4A1 · early polymer-handguard carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 3.05,
+    "price": 14500,
+    "damage": 29,
+    "range": 300,
+    "precision": 0.76,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 0.99,
+    "introductionYear": 1994,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Early 14.5-inch configuration with detachable A2 carry handle, polymer handguards and narrow fiberlite telescoping stock. Does not depict later railed/SOPMOD accessories. Empty-magazine mass is included; cartridges remain separate.",
+    "aliases": [
+      "M4A1 · early polymer-handguard carbine",
+      "m4a1",
+      "M4A1",
+      "Colt M4A1",
+      "early M4A1"
+    ],
+    "references": [
+      "https://www.army.mil/article/126553/beefier_carbines_en_route_to_soldiers",
+      "https://www.colt.com/timeline/",
+      "https://cpeground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M4A1-Carbine/"
+    ],
+    "image": "/art/item-m4a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "colt723",
+    "name": "Colt Model 723 · A1 field-sight carbine",
+    "slot": "primary",
+    "role": "rifle",
+    "subtype": "rifle",
+    "ammo": "556x45",
+    "cartridge": "5.56×45 mm NATO",
+    "feed": 30,
+    "weight": 2.8,
+    "price": 15000,
+    "damage": 29,
+    "range": 250,
+    "precision": 0.74,
+    "reliability": 0.96,
+    "noise": 4,
+    "handling": 1,
+    "mechanism": "Gas operated; rotating bolt; select fire",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Selected late-1980s configuration: integral A1 field-sight carry handle, case-deflector upper, thin 14.5-inch barrel and narrow fiberlite stock. First-person issue evidence establishes existence by late 1988; exact introduction year and weight of this selected configuration remain approximate. Not an M4A1 or 727.",
+    "aliases": [
+      "Colt Model 723 · A1 field-sight carbine",
+      "colt723",
+      "Colt 723",
+      "RO723",
+      "Model 723",
+      "CAR-15 Model 723"
+    ],
+    "references": [
+      "https://media.bravocompanymfg.com/entry/the-sucd-hunter-carbine",
+      "https://www.youtube.com/watch?v=n6zfTYQ09Rs"
+    ],
+    "image": "/art/item-colt723.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "m1911a1",
+    "name": "M1911A1 · WW2 USGI pattern",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "45acp",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "feed": 7,
+    "weight": 1.105,
+    "price": 6000,
+    "damage": 25,
+    "range": 40,
+    "precision": 0.71,
+    "reliability": 0.95,
+    "noise": 2,
+    "handling": 0.94,
+    "introductionYear": 1926,
+    "mechanism": "Short recoil; locked breech; single action",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. USGI M1911A1 pattern: short solid trigger, finger-relief frame cuts, arched mainspring housing and brown checkered plastic grips. No modern competition beavertail, skeletonized trigger or rail.",
+    "aliases": [
+      "M1911A1 · WW2 USGI pattern",
+      "m1911a1",
+      "M1911",
+      "M1911A1",
+      "1911",
+      "Colt M1911A1"
+    ],
+    "references": [
+      "https://www.history.navy.mil/our-collections/artifacts/arms-and-ordnance/small-arms/handguns/45-caliber-M1911A1-pistol-Moitoret.html",
+      "https://www.nationalww2museum.org/war/articles/spoils-war-wallace-c-strobel-collection",
+      "https://salw-guide.bicc.de/en/weapon/view/1/colt-m1911"
+    ],
+    "image": "/art/item-m1911a1.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "p226",
+    "name": "SIG Sauer P226 · classic unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.855,
+    "price": 7500,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.97,
+    "introductionYear": 1984,
+    "mechanism": "Short recoil; locked breech; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic original folded-carbon-steel-slide 9 mm variant with two-piece grips and an unrailed aluminum frame. Weight is an approximate configuration value, not the heavier modern stainless-slide MK25 specification.",
+    "aliases": [
+      "SIG Sauer P226 · classic unrailed 9 mm",
+      "p226",
+      "P226",
+      "SIG P226",
+      "SIG Sauer P226"
+    ],
+    "references": [
+      "https://www.sigsauer.com/blog/sig-sauer-to-celebrate-the-40th-anniversary-of-the-p226-in-2024",
+      "https://www.sigsauer.com/media/sigsauer/resources/OPERATORS_MANUAL_CLASSIC_LINE_PISTOLS_ENGLISH_1204276-01_REV00_LR.pdf",
+      "https://commons.wikimedia.org/wiki/File:SIG_P226_img_1624.jpg"
+    ],
+    "image": "/art/item-p226.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "beretta92fs",
+    "name": "Beretta 92FS · black unrailed 9 mm",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 15,
+    "weight": 0.975,
+    "price": 6800,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.77,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 0.96,
+    "mechanism": "Short recoil; falling locking block; DA/SA",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Classic black 92FS with open slide, slide-mounted safety/decocker, aluminum frame and no accessory rail. The FS retention change is a late-1980s development; exact F-to-FS introduction timing is not asserted. Manufacturer mass figures differ by configuration (roughly 0.945–0.975 kg with empty magazine).",
+    "aliases": [
+      "Beretta 92FS · black unrailed 9 mm",
+      "beretta92fs",
+      "Beretta 92",
+      "Beretta 92FS",
+      "92FS",
+      "92 FS"
+    ],
+    "references": [
+      "https://www.berettadefense.com/products/92fs-bdt/",
+      "https://www.beretta.com/content/dam/beretta-usa/user-manuals/90_Series_Manual.pdf"
+    ],
+    "image": "/art/item-beretta92fs.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "detachable magazine; cartridges consumed from reserve",
+    "id": "glock17",
+    "name": "Glock 17 · Generation 2",
+    "slot": "sidearm",
+    "role": "sidearm",
+    "subtype": "sidearm",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 17,
+    "weight": 0.625,
+    "price": 7400,
+    "damage": 23,
+    "range": 50,
+    "precision": 0.75,
+    "reliability": 0.975,
+    "noise": 2,
+    "handling": 1,
+    "introductionYear": 1988,
+    "mechanism": "Short recoil; locked breech; striker fired",
+    "description": "Exceptionally rare private black-market acquisition. Exact-model circulation in 1999 Chechnya is unverified; this is a fictional individual transfer, not standard faction equipment. Damage, range, precision, reliability, handling and price are game abstractions. Generation 2 (1988–1998 manufacture): no finger grooves, no accessory rail and rear-only slide serrations. No Russian specialist-unit issue is assumed. Empty-magazine mass is an approximate period value.",
+    "aliases": [
+      "Glock 17 · Generation 2",
+      "glock17",
+      "Glock 17",
+      "G17",
+      "Glock 17 Gen2",
+      "Glock 17 Generation 2"
+    ],
+    "references": [
+      "https://eu.glock.com/en/Newsletter/Evolution-of-GLOCK17",
+      "https://eu.glock.com/en/Explore-GLOCK/GLOCK-masterpieces",
+      "https://salw-guide.bicc.de/en/weapon/view/2/glock-17"
+    ],
+    "image": "/art/item-glock17.png"
+  },
+  {
+    "id": "556x45",
+    "name": "5.56×45 mm NATO cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported ball ammunition, shared by M16A2, M4A1 and Model 723. One compatible caliber abstraction covers period ball loadings; no free ammunition or magazine inventory item is granted with weapons. Exact 1999 regional stock is unverified.",
+    "weight": 0.012,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-556x45.png",
+    "cartridge": "5.56×45 mm NATO",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "5.56×45 mm NATO cartridges",
+      "556x45",
+      "5.56 NATO",
+      "5.56×45",
+      "5.56x45",
+      "5.56 mm cartridges"
+    ],
+    "references": [
+      "https://fnherstal.com/en/defence/ammunition/556x45mm/",
+      "https://salw-guide.bicc.de/en/ammunition/view/4/556-x-45mm-223-remington"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "45acp",
+    "name": ".45 ACP · .45 Auto cartridges",
+    "category": "Ammunition",
+    "description": "Exceptionally rare imported .45 ACP ball ammunition for the M1911A1. Not .45 Auto Rim, .45 GAP or .45 Colt. Cartridges are consumed directly from reserve; purchased weapons remain empty. Exact 1999 regional stock is unverified.",
+    "weight": 0.021,
+    "price": 45,
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "image": "/art/item-45acp.png",
+    "cartridge": ".45 ACP · 11.43×23 mm",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      ".45 ACP · .45 Auto cartridges",
+      "45acp",
+      ".45 ACP",
+      ".45 Auto",
+      "45ACP",
+      "11.43×23",
+      "11.43x23"
+    ],
+    "references": [
+      "https://salw-guide.bicc.de/en/ammunition/view/6/45-acp",
+      "https://geco-ammunition.com/en/ammunition/products-overview/pistol-revolver-cartridges/geco-full-metal-jacket-pr/geco-45-auto-full-metal-jacket-149g"
+    ],
+    "subtype": "ammunition",
+    "feed": 0,
+    "durability": 100
+  },
+  {
+    "id": "rubles",
+    "name": "Rubles",
+    "category": "Currency",
+    "weight": 0,
+    "price": 1,
+    "sources": [
+      "civilian",
+      "federal",
+      "ichkeria"
+    ],
+    "description": "Quantified cash. The carried stack mirrors the dashboard wallet exactly. Stored cash is separate; collecting cash loot credits this wallet once.",
+    "rarity": 1,
+    "year": 1999,
+    "image": "/art/item-rubles.png",
+    "lootEligible": true,
+    "startEligible": false,
+    "aliases": [
+      "Rubles",
+      "rubles"
+    ],
+    "subtype": "currency",
+    "feed": 0,
+    "durability": 100
+  }
+]

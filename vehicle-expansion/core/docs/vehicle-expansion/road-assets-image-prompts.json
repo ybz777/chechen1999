@@ -1,0 +1,56 @@
+{
+  "toolMode": "built-in image_gen",
+  "generationMode": "new original scene/product images after inspection of real references; no source photograph pixels packaged",
+  "prompts": [
+    {
+      "id": "road-vehicle-obstruction",
+      "category": "event",
+      "path": "/art/road-vehicle-obstruction.png",
+      "references": [
+        "lada2106-museum.jpg",
+        "vedeno-forest.jpg"
+      ],
+      "prompt": "Use case: historical-scene. Generate original fictional realistic cinematic survival-game artwork, Chechnya late autumn 1999, 1536x1024 landscape 3:2. A temporary simple road obstruction on a quiet lowland rural road: one weathered wooden horizontal barrier across the road on plain trestles, a modest unmarked plywood roadside hut, an undamaged cream-colored period Lada VAZ-2106 civilian four-door sedan waiting a few meters behind the barrier. Accurate2106 long boxy four-door body, chrome bumpers with black overriders, four round headlamps in two paired black rectangular surrounds, long fine horizontal chrome grille, simple steel wheels and narrow tires, ordinary mirrors; not a moderncar, Niva,2105square-headlightcar or armoredvehicle. Driver faintly visible inside, calm waiting, no armedguards or confrontation. Full car visible with clear margins; wideeye-level view from roadside foreground with barrier visually blocking route but no accident. Damp worn asphalt and muddy verges, sparse birch trees with remaining brown leaves, distant low Caucasus foothills and modest brick village houses, cold flat overcast light. Muted olive,charcoal,weathered brown colors; photorealistic painterly detail matching existinggameevents. No injury,blood,explosion,weapons,flags,insignia,readabletext,logo,watermark or unrelatedvehicle. Fictional scenario, not an archival photo or exact realincident."
+    },
+    {
+      "id": "road-vehicle-breakdown",
+      "category": "event",
+      "path": "/art/road-vehicle-breakdown.png",
+      "references": [
+        "lada2106-museum.jpg",
+        "vedeno-forest.jpg"
+      ],
+      "prompt": "Use case: historical-scene. Original fictional realistic cinematic game artwork in Chechnya, late autumn 1999, 1536x1024 landscape 3:2. A single faded pale-blue Lada VAZ-2106 sedan stopped safely on a muddy shoulder beside a quiet narrow rural road. Bonnet propped open at about70degrees, hinged by windshield, visibly revealing a modest period longitudinal inline-four carbureted engine bay; ordinary mechanical trouble, not a crash. Faithful boxy four-door2106 proportions, distinct four round headlamps in two paired black rectangular surrounds, fine chrome horizontal grille, slim chrome frontbumper with blackoverriders, amber small corner indicators, simple pressedsteel wheels and modestblacktires. Correct oldstyleframed windows and narrowA-pillars; no2105rectangularlights,noNiva,noFord,nosportsbody. All visible parts and whole car including raised bonnet, bumpers and wheels fully within frame with generousmargins, front-left threequartereye-level view. Empty foreground and no people. Wet wornasphalt curves away into a late autumn  woodland of mostlybare beech/birch, damp brownleaves and low misty wooded hills. Cold muted olive,charcoal,paleblue/brown tones and softovercastlight, photorealistic painterlyquality matching gameevents. No smoke/fire,explosion,crashdamage,missingwheels,weapons,signs,logos,readabletext,watermark or unrelatedprops. Fictional quietbreakdown scene, not archivalphotography."
+    },
+    {
+      "id": "road-abandoned-vehicle",
+      "category": "event",
+      "path": "/art/road-abandoned-vehicle.png",
+      "references": [
+        "uaz469-history-1.webp",
+        "uaz469-history-2.webp"
+      ],
+      "prompt": "Use case: historical-scene. Original fictional realistic cinematic survival-game event image in Chechnya,late autumn 1999, 1536x1024 landscape 3:2. A worn apparently deserted original UAZ-469 utility off-road vehicle parked by a modest neglected village repair yard, unmarked low brick workshop and rusted corrugatedmetal gate, damp fallenleaves and muddy wheelruts. No one present. Full accurate UAZ-469 visible in front-left threequarterview with amplemargins, olivepaint and plain faded gray-olive canvas softtop, flat nearlyvertical two-pane windshield with centraldivider and topmountedwipers, four short exposedhingedmetaldoors, separate roundedfenders over tall rugged narrowsteelwheeltires, simplelonghood, round headlights, correct two horizontal rounded rectangular meshgrille openings and lower narrowairslots, plain blacksteelbumper. No modern UAZHunter body, plasticbumper,Jeepseven-slotgrille, LandRover,GAZ69or genericwreck. Small surface rust anddust, canvas wrinkles, one driverdoor slightlyajar; allwheels andbodyintact, not smashed or burned. Quiet uncertainavailability ratherthan freeownership. Wideeye-levelcomposition with lowwoodedfoothills and baredeciduoustrees behindworkshop. Mutedolive,charcoal,rustbrown palette, softcoldovercastlight, realistic painterly materialdetail consistent with existinggameevents. Noexplosions,damageaction,injuries,people,weapons,insignia,flags,readabletext,watermark or extra vehicles. Fictionalsetting, not a documentedabandonment."
+    },
+    {
+      "id": "road-civilian-ride",
+      "category": "event",
+      "path": "/art/road-civilian-ride.png",
+      "references": [
+        "uaz452v-commons.jpg",
+        "vedeno-forest.jpg"
+      ],
+      "prompt": "Use case: historical-scene. Original fictional realistic cinematic survivalgameeventimage, forest road in Chechnya late autumn 1999, 1536x1024 landscape 3:2. One civilian period UAZ-452V passenger minibus has stopped on a quiet muddyforestroad. An adult civilian driver in an ordinary darkwoolcoat and plainknitcap stands beside driverdoor, talking respectfully with one adulttraveler wearing a simple canvasrucksack and practicalsurpluscoat, calm neutral negotiation about a ride, emptyhands and naturalnonthreateningposture. Whole complete cream-gray UAZvan is visible behind and slightly beside them, accurate old roundedcab-overbreadloafprofile, flatfront with tworoundseparateheadlights, twosmallroundamberturnsignals below, centraltrapezoidmeshgrille and rectangularplainfreshairventabove, simple thinblacksteelbumper, oldsteelwheels, tallnarrowtires, onebroad roundedwindshield with traditionalwipers, narrowfrontdoor sideventwindow and rowoflarge rectangularpassengerwindows alongside; passengerbody not panelcargovan,noambulancecross,noRAF,noVW,noFord,no modern LEDlamps, bullbars or plasticbumper. Oldpaint slightlyweathered withmudatlowerpanels. Eye-levelwidecomposition shows wholepeopleincludingfeet and vanbumpers,wheels androof fullyuncropped withclearmargins. Slenderbarebeech/birch woodland,faintmist,brown leafcarpet,puddles and distantwoodedCaucasusfoothills. Mutedolive,charcoal,graybrownpalette, soft cold diffusedlight, photographicpainterlyrealism consistent with game. No combat,injury,weapons,flags,insignia,logos,readabletext,watermark,smartphones or unnecessaryprops. Fictionalroadconversation, no claim of documentedride or guaranteedride."
+    },
+    {
+      "id": "item-fuel-diesel",
+      "itemId": "fuel-diesel",
+      "category": "item",
+      "path": "/art/item-fuel-diesel.png",
+      "references": [
+        "jerrycan-metal20L.jpg"
+      ],
+      "prompt": "Use case: product-mockup. Generate one original photorealistic historical catalogillustration, 1536x1024 landscape 3:2. Isolated full Soviet-style20litre stampedsteel jerrycan illustrating a dieseltradecommodity for a late1990s survivalgame. The physical container is illustrative; the game trades ONE LITRE perunit and the picture mustnot imply a20litre reward: do not show quantitytext,numerals or a liquidfillgauge. Accurate period rectangular pressedmetalcan with slightlyroundedcorners, large deepstampedX-reinforcingribs on broadface, centralverticalwelded seam atedge, slopedtopshoulder, threeparallel archedpressedsteel carryinghandles allowing groupcarrying, correct squat lever-latching metalfiller cap withhingedretainer atuppercorner and securingpin, nomodernplasticscrewcap,nospout,nocylinder,nobottle. Weathered gray-olivepaint with mildchips atcorners andseams and realisticmetalhardware, robustordinarysurpluscan notheavilyrustedbrokencontainer. Entirecan includinghandles,capandbasefullyvisible with12percentfree margins, slightlyhighfrontthreequarterview, uprightcan on militaryolivewoven canvas, neutralunclutteredbackground and softdiffusedstudiolight, modestcontactshadow. Visuallydistinct fromtheexisting smallpetrolbottle. Nopeople,hands,props,logos,inventedmarkings,watermarks,textoverlay,flames orweapons. Generatedproductillustration, not archivalphoto."
+    }
+  ]
+}
