@@ -1,0 +1,1553 @@
+{
+  "phrase.2e4d91d1e9bf5f": "Armed resistance; injury and death possible",
+  "traffic.patrol.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.patrol.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.30444f05781571": "Conducting document checks",
+  "traffic.patrol.behavior": {
+    "ref": "phrase.30444f05781571"
+  },
+  "phrase.0758f67299f163": "AK-74 rifles and steel helmets",
+  "traffic.patrol.equipment": {
+    "ref": "phrase.0758f67299f163"
+  },
+  "phrase.f0ff2b4a376c96": "federal armed traffic",
+  "traffic.patrol.category": {
+    "ref": "phrase.f0ff2b4a376c96"
+  },
+  "traffic.convoy.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.16b97f86d7d98c": "Ural trucks and BTR-80",
+  "traffic.convoy.vehicle": {
+    "ref": "phrase.16b97f86d7d98c"
+  },
+  "phrase.a8c85d96bb71d7": "Moving under escort",
+  "traffic.convoy.behavior": {
+    "ref": "phrase.a8c85d96bb71d7"
+  },
+  "phrase.30cefca1b2b7d1": "Rifles, machine gun and armored vehicle support",
+  "traffic.convoy.equipment": {
+    "ref": "phrase.30cefca1b2b7d1"
+  },
+  "traffic.convoy.category": {
+    "ref": "phrase.f0ff2b4a376c96"
+  },
+  "traffic.logistics.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.ecd1429d64632e": "Ural-4320",
+  "traffic.logistics.vehicle": {
+    "ref": "phrase.ecd1429d64632e"
+  },
+  "phrase.68a5efe90fdcdc": "Delivering fuel and stores",
+  "traffic.logistics.behavior": {
+    "ref": "phrase.68a5efe90fdcdc"
+  },
+  "phrase.29e9e80703a954": "Rifle escort",
+  "traffic.logistics.equipment": {
+    "ref": "phrase.29e9e80703a954"
+  },
+  "traffic.logistics.category": {
+    "ref": "phrase.f0ff2b4a376c96"
+  },
+  "traffic.courier.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.courier.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.e2fdb948d2f5a4": "Avoiding main roads",
+  "traffic.courier.behavior": {
+    "ref": "phrase.e2fdb948d2f5a4"
+  },
+  "phrase.57aad7b0a9c5bc": "AKM rifles",
+  "traffic.courier.equipment": {
+    "ref": "phrase.57aad7b0a9c5bc"
+  },
+  "phrase.a09bb9140125fe": "ichkeria armed traffic",
+  "traffic.courier.category": {
+    "ref": "phrase.a09bb9140125fe"
+  },
+  "traffic.local-post.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.aad4bc6a9e5d5c": "UAZ-469",
+  "traffic.local-post.vehicle": {
+    "ref": "phrase.aad4bc6a9e5d5c"
+  },
+  "phrase.6d097d0b3c3403": "Traveling between posts",
+  "traffic.local-post.behavior": {
+    "ref": "phrase.6d097d0b3c3403"
+  },
+  "phrase.c03a0d0296da22": "Rifles and radio",
+  "traffic.local-post.equipment": {
+    "ref": "phrase.c03a0d0296da22"
+  },
+  "phrase.e3713de0a73911": "local armed traffic",
+  "traffic.local-post.category": {
+    "ref": "phrase.e3713de0a73911"
+  },
+  "phrase.2a7401480e40ea": "Civilian livelihood; violence severely damages aid access",
+  "traffic.produce.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.f479f750d69591": "GAZ light truck",
+  "traffic.produce.vehicle": {
+    "ref": "phrase.f479f750d69591"
+  },
+  "phrase.327bde07b1c1c8": "Taking vegetables to market",
+  "traffic.produce.behavior": {
+    "ref": "phrase.327bde07b1c1c8"
+  },
+  "phrase.f226a4fa4a7fc7": "No visible weapons",
+  "traffic.produce.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "phrase.28a94c40848a03": "Civilian civilian",
+  "traffic.produce.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.commercial.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.1dc221e68a525c": "Izh delivery van",
+  "traffic.commercial.vehicle": {
+    "ref": "phrase.1dc221e68a525c"
+  },
+  "phrase.a0fe65071c4097": "Delivering household goods",
+  "traffic.commercial.behavior": {
+    "ref": "phrase.a0fe65071c4097"
+  },
+  "phrase.ae8ab39827940d": "Tools; uncertain personal weapons",
+  "traffic.commercial.equipment": {
+    "ref": "phrase.ae8ab39827940d"
+  },
+  "phrase.c267fbd1266895": "Civilian industrial",
+  "traffic.commercial.category": {
+    "ref": "phrase.c267fbd1266895"
+  },
+  "traffic.travelers.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "traffic.travelers.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.df97ed8cca3a46": "Seeking family and shelter",
+  "traffic.travelers.behavior": {
+    "ref": "phrase.df97ed8cca3a46"
+  },
+  "traffic.travelers.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.travelers.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.caravan.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.5f382dea42669f": "Two worn Ladas",
+  "traffic.caravan.vehicle": {
+    "ref": "phrase.5f382dea42669f"
+  },
+  "phrase.8cc5a003e813f9": "Trading along secondary routes",
+  "traffic.caravan.behavior": {
+    "ref": "phrase.8cc5a003e813f9"
+  },
+  "phrase.da349f16dd637e": "Possible armed guards",
+  "traffic.caravan.equipment": {
+    "ref": "phrase.da349f16dd637e"
+  },
+  "phrase.ace69a3e3d15b0": "Civilian specialist",
+  "traffic.caravan.category": {
+    "ref": "phrase.ace69a3e3d15b0"
+  },
+  "traffic.smuggler.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.smuggler.vehicle": {
+    "ref": "phrase.aad4bc6a9e5d5c"
+  },
+  "phrase.acc0531601c630": "Waiting for a quiet crossing",
+  "traffic.smuggler.behavior": {
+    "ref": "phrase.acc0531601c630"
+  },
+  "phrase.afc279fc2cb247": "Concealed rifles; uncertain allegiance",
+  "traffic.smuggler.equipment": {
+    "ref": "phrase.afc279fc2cb247"
+  },
+  "traffic.smuggler.category": {
+    "ref": "phrase.a09bb9140125fe"
+  },
+  "traffic.medical.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.2a73c37c385ca2": "UAZ-452 medical van",
+  "traffic.medical.vehicle": {
+    "ref": "phrase.2a73c37c385ca2"
+  },
+  "phrase.06ee62941a3b36": "Supplying an overcrowded clinic",
+  "traffic.medical.behavior": {
+    "ref": "phrase.06ee62941a3b36"
+  },
+  "phrase.7d0082ea9db8d9": "Civilian medical equipment",
+  "traffic.medical.equipment": {
+    "ref": "phrase.7d0082ea9db8d9"
+  },
+  "phrase.076210bd8cb128": "Civilian medical",
+  "traffic.medical.category": {
+    "ref": "phrase.076210bd8cb128"
+  },
+  "traffic.bus.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.d4b81f8b26a22b": "PAZ-3205 bus",
+  "traffic.bus.vehicle": {
+    "ref": "phrase.d4b81f8b26a22b"
+  },
+  "phrase.8e7baf538edf59": "Seeking an open route to relatives",
+  "traffic.bus.behavior": {
+    "ref": "phrase.8e7baf538edf59"
+  },
+  "phrase.a49d79a3eea1ea": "Ordinary passengers",
+  "traffic.bus.equipment": {
+    "ref": "phrase.a49d79a3eea1ea"
+  },
+  "traffic.bus.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.private-car.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.47dafbeef0f680": "Lada-2106",
+  "traffic.private-car.vehicle": {
+    "ref": "phrase.47dafbeef0f680"
+  },
+  "phrase.465793165e497c": "Returning to relatives with household baggage",
+  "traffic.private-car.behavior": {
+    "ref": "phrase.465793165e497c"
+  },
+  "traffic.private-car.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.private-car.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.food-delivery.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.749cf21e9c6542": "Bread delivery van",
+  "traffic.food-delivery.vehicle": {
+    "ref": "phrase.749cf21e9c6542"
+  },
+  "phrase.67bdfa3e5a0a0e": "Delivering rye loaves before the afternoon market",
+  "traffic.food-delivery.behavior": {
+    "ref": "phrase.67bdfa3e5a0a0e"
+  },
+  "phrase.8d0b9d50179a82": "Bread crates; no visible weapons",
+  "traffic.food-delivery.equipment": {
+    "ref": "phrase.8d0b9d50179a82"
+  },
+  "traffic.food-delivery.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.fuel-tanker.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.424b70565b5ab3": "GAZ-53 tanker",
+  "traffic.fuel-tanker.vehicle": {
+    "ref": "phrase.424b70565b5ab3"
+  },
+  "phrase.6496c4bb2ba529": "Supplying heating fuel to households",
+  "traffic.fuel-tanker.behavior": {
+    "ref": "phrase.6496c4bb2ba529"
+  },
+  "phrase.030d50e764cf7f": "Hazardous cargo; uncertain protection",
+  "traffic.fuel-tanker.equipment": {
+    "ref": "phrase.030d50e764cf7f"
+  },
+  "phrase.bb44a98af47c4b": "Civilian mechanic",
+  "traffic.fuel-tanker.category": {
+    "ref": "phrase.bb44a98af47c4b"
+  },
+  "traffic.tool-transport.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.e485ca4d2bf84f": "Flatbed truck",
+  "traffic.tool-transport.vehicle": {
+    "ref": "phrase.e485ca4d2bf84f"
+  },
+  "phrase.90fb8a7140538b": "Taking tools and timber to a repair crew",
+  "traffic.tool-transport.behavior": {
+    "ref": "phrase.90fb8a7140538b"
+  },
+  "phrase.ae7c0d2360cba6": "Heavy tools",
+  "traffic.tool-transport.equipment": {
+    "ref": "phrase.ae7c0d2360cba6"
+  },
+  "traffic.tool-transport.category": {
+    "ref": "phrase.c267fbd1266895"
+  },
+  "traffic.livestock.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.a56e55e1f1c393": "On foot with sheep",
+  "traffic.livestock.vehicle": {
+    "ref": "phrase.a56e55e1f1c393"
+  },
+  "phrase.ddb0aed11cd12d": "Moving livestock to winter shelter",
+  "traffic.livestock.behavior": {
+    "ref": "phrase.ddb0aed11cd12d"
+  },
+  "traffic.livestock.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.livestock.category": {
+    "ref": "phrase.28a94c40848a03"
+  },
+  "traffic.repair-crew.risk": {
+    "ref": "phrase.2a7401480e40ea"
+  },
+  "phrase.9f0afbc4510c0a": "UAZ-452 utility van",
+  "traffic.repair-crew.vehicle": {
+    "ref": "phrase.9f0afbc4510c0a"
+  },
+  "phrase.5be9a4025cd82e": "Repairing local communications and vehicle faults",
+  "traffic.repair-crew.behavior": {
+    "ref": "phrase.5be9a4025cd82e"
+  },
+  "phrase.765101d77dcce0": "Radio and mechanical tools",
+  "traffic.repair-crew.equipment": {
+    "ref": "phrase.765101d77dcce0"
+  },
+  "traffic.repair-crew.category": {
+    "ref": "phrase.bb44a98af47c4b"
+  },
+  "phrase.39a794f0bcd27d": "Civilian lives and livelihoods; violence damages aid access",
+  "traffic.family-car.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "phrase.9b2703aa4bd81b": "Lada 2105",
+  "traffic.family-car.vehicle": {
+    "ref": "phrase.9b2703aa4bd81b"
+  },
+  "phrase.d8cc8f997862ba": "A family searches for relatives with bedding tied on the roof",
+  "traffic.family-car.behavior": {
+    "ref": "phrase.d8cc8f997862ba"
+  },
+  "traffic.family-car.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "phrase.e03f9065b9bf7b": "Civilian traffic",
+  "traffic.family-car.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.civilian-van.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "phrase.be3e1a9c97f40e": "RAF minibus",
+  "traffic.civilian-van.vehicle": {
+    "ref": "phrase.be3e1a9c97f40e"
+  },
+  "phrase.81af48233c593e": "Neighbors share a trip with household parcels",
+  "traffic.civilian-van.behavior": {
+    "ref": "phrase.81af48233c593e"
+  },
+  "traffic.civilian-van.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.civilian-van.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.refugee-vehicle.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "phrase.0292ffdc114eab": "GAZ van",
+  "traffic.refugee-vehicle.vehicle": {
+    "ref": "phrase.0292ffdc114eab"
+  },
+  "phrase.c7b243b2c0fb10": "Families carry quilts and identity papers toward shelter",
+  "traffic.refugee-vehicle.behavior": {
+    "ref": "phrase.c7b243b2c0fb10"
+  },
+  "traffic.refugee-vehicle.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.refugee-vehicle.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.single-traveler.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.single-traveler.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.d820d9ab48d88c": "A traveler carries a satchel and looks for a safe road",
+  "traffic.single-traveler.behavior": {
+    "ref": "phrase.d820d9ab48d88c"
+  },
+  "traffic.single-traveler.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.single-traveler.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.civilian-group.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.civilian-group.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.576a6cd512e23c": "Neighbors bring provisions from a nearby market",
+  "traffic.civilian-group.behavior": {
+    "ref": "phrase.576a6cd512e23c"
+  },
+  "traffic.civilian-group.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.civilian-group.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.shelter-family.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.shelter-family.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.64721f8ea01fb2": "Adults and children carry bedding toward a relief point",
+  "traffic.shelter-family.behavior": {
+    "ref": "phrase.64721f8ea01fb2"
+  },
+  "traffic.shelter-family.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.shelter-family.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.workers.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.workers.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.6d498a5629de83": "Workers travel with repair tools and packed meals",
+  "traffic.workers.behavior": {
+    "ref": "phrase.6d498a5629de83"
+  },
+  "phrase.4ba010176083d7": "Hand tools",
+  "traffic.workers.equipment": {
+    "ref": "phrase.4ba010176083d7"
+  },
+  "traffic.workers.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.messenger.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.messenger.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.b04dfd46d6c5eb": "A messenger carries letters and directions between relatives",
+  "traffic.messenger.behavior": {
+    "ref": "phrase.b04dfd46d6c5eb"
+  },
+  "traffic.messenger.equipment": {
+    "ref": "phrase.b4e929d8bcfe04"
+  },
+  "traffic.messenger.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.wounded-traveler.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.wounded-traveler.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.eecba86be6c038": "An injured traveler seeks a clinic; no graphic injury is shown",
+  "traffic.wounded-traveler.behavior": {
+    "ref": "phrase.eecba86be6c038"
+  },
+  "phrase.e98d8a791409a1": "A makeshift dressing",
+  "traffic.wounded-traveler.equipment": {
+    "ref": "phrase.e98d8a791409a1"
+  },
+  "traffic.wounded-traveler.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.foot-trader.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "phrase.fb2c0f60b4d3da": "Handcart",
+  "traffic.foot-trader.vehicle": {
+    "ref": "phrase.fb2c0f60b4d3da"
+  },
+  "phrase.f3944829201a7a": "A trader brings bread and household wares to town",
+  "traffic.foot-trader.behavior": {
+    "ref": "phrase.f3944829201a7a"
+  },
+  "phrase.0c9b88634b4555": "Ordinary goods",
+  "traffic.foot-trader.equipment": {
+    "ref": "phrase.0c9b88634b4555"
+  },
+  "traffic.foot-trader.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.displaced-group.risk": {
+    "ref": "phrase.39a794f0bcd27d"
+  },
+  "traffic.displaced-group.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.cdc9e7660d80cc": "A small group seeks a place to sleep with personal possessions",
+  "traffic.displaced-group.behavior": {
+    "ref": "phrase.cdc9e7660d80cc"
+  },
+  "traffic.displaced-group.equipment": {
+    "ref": "phrase.f226a4fa4a7fc7"
+  },
+  "traffic.displaced-group.category": {
+    "ref": "phrase.e03f9065b9bf7b"
+  },
+  "traffic.infantry-large.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.infantry-large.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.bcb8db366a2489": "A rifle section checks a junction before proceeding",
+  "traffic.infantry-large.behavior": {
+    "ref": "phrase.bcb8db366a2489"
+  },
+  "phrase.6e29cf519beac2": "AK-74 rifles, PKM and medical bag",
+  "traffic.infantry-large.equipment": {
+    "ref": "phrase.6e29cf519beac2"
+  },
+  "phrase.5248ab9531c5f7": "Armed traffic",
+  "traffic.infantry-large.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.checkpoint-group.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.checkpoint-group.vehicle": {
+    "ref": "phrase.aad4bc6a9e5d5c"
+  },
+  "phrase.4d08577d86de51": "A detail visits a nearby document post",
+  "traffic.checkpoint-group.behavior": {
+    "ref": "phrase.4d08577d86de51"
+  },
+  "phrase.6d3a9fc2dc83d3": "AKS-74U carbines and radio",
+  "traffic.checkpoint-group.equipment": {
+    "ref": "phrase.6d3a9fc2dc83d3"
+  },
+  "traffic.checkpoint-group.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.ammo-transport.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.bd1e1d3ae13a83": "KamAZ truck",
+  "traffic.ammo-transport.vehicle": {
+    "ref": "phrase.bd1e1d3ae13a83"
+  },
+  "phrase.c5add9f7e294b2": "An escorted load carries marked military stores",
+  "traffic.ammo-transport.behavior": {
+    "ref": "phrase.c5add9f7e294b2"
+  },
+  "phrase.3df807db285db3": "Rifles and ammunition boxes",
+  "traffic.ammo-transport.equipment": {
+    "ref": "phrase.3df807db285db3"
+  },
+  "traffic.ammo-transport.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.military-medical.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.a08a3730f398af": "UAZ-452 ambulance",
+  "traffic.military-medical.vehicle": {
+    "ref": "phrase.a08a3730f398af"
+  },
+  "phrase.ac56396b4c3ad6": "A protected detail accompanies patients to a military clinic",
+  "traffic.military-medical.behavior": {
+    "ref": "phrase.ac56396b4c3ad6"
+  },
+  "phrase.f7a98b03ad3d1f": "Crew sidearms and medical bags",
+  "traffic.military-medical.equipment": {
+    "ref": "phrase.f7a98b03ad3d1f"
+  },
+  "traffic.military-medical.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.military-escort.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.military-escort.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.12858ce4dc14ad": "The escort pauses near a supply route",
+  "traffic.military-escort.behavior": {
+    "ref": "phrase.12858ce4dc14ad"
+  },
+  "phrase.00273b5ffa596c": "AK-74 rifles and a support gun",
+  "traffic.military-escort.equipment": {
+    "ref": "phrase.00273b5ffa596c"
+  },
+  "traffic.military-escort.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.light-armed.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.light-armed.vehicle": {
+    "ref": "phrase.aad4bc6a9e5d5c"
+  },
+  "phrase.e46654dea88543": "Armed passengers move between isolated posts",
+  "traffic.light-armed.behavior": {
+    "ref": "phrase.e46654dea88543"
+  },
+  "phrase.cf1d331acfb0ac": "Carbines and steel helmets",
+  "traffic.light-armed.equipment": {
+    "ref": "phrase.cf1d331acfb0ac"
+  },
+  "traffic.light-armed.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.recon-patrol.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.recon-patrol.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.97eea44f3fbdf1": "Observers move cautiously ahead of heavier traffic",
+  "traffic.recon-patrol.behavior": {
+    "ref": "phrase.97eea44f3fbdf1"
+  },
+  "phrase.2f80c6ef620cb7": "Rifles, optical sight and binoculars",
+  "traffic.recon-patrol.equipment": {
+    "ref": "phrase.2f80c6ef620cb7"
+  },
+  "traffic.recon-patrol.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.irregular-group.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.irregular-group.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.6e1dc7bb159ff6": "A loosely equipped group avoids major checkpoints",
+  "traffic.irregular-group.behavior": {
+    "ref": "phrase.6e1dc7bb159ff6"
+  },
+  "phrase.d61243f5770df0": "Mixed AKM rifles and civilian coats",
+  "traffic.irregular-group.equipment": {
+    "ref": "phrase.d61243f5770df0"
+  },
+  "phrase.d624c878497a3e": "Local Chechen irregular armed traffic",
+  "traffic.irregular-group.category": {
+    "ref": "phrase.d624c878497a3e"
+  },
+  "traffic.federal-section.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.federal-section.vehicle": {
+    "ref": "phrase.ecd1429d64632e"
+  },
+  "phrase.f6cb69f0282020": "A section travels with bedrolls and ration sacks",
+  "traffic.federal-section.behavior": {
+    "ref": "phrase.f6cb69f0282020"
+  },
+  "phrase.746eef04989ddf": "AK-74 rifles and field bags",
+  "traffic.federal-section.equipment": {
+    "ref": "phrase.746eef04989ddf"
+  },
+  "traffic.federal-section.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.bmp1.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.ec9b7625a9c11c": "BMP-1",
+  "traffic.bmp1.vehicle": {
+    "ref": "phrase.ec9b7625a9c11c"
+  },
+  "phrase.171fbfede0c77e": "A guarded BMP-1 passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bmp1.behavior": {
+    "ref": "phrase.171fbfede0c77e"
+  },
+  "phrase.69b7c1aeaed241": "Crew carbines, sidearms, field stores; armored protection",
+  "traffic.bmp1.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bmp1.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "phrase.d840a9199897cc": "Period system; location restricted, rare fictional movement",
+  "traffic.bmp1.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.bmp2.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.bd41e9b0b69f5b": "BMP-2",
+  "traffic.bmp2.vehicle": {
+    "ref": "phrase.bd41e9b0b69f5b"
+  },
+  "phrase.5382f62fbd1d3e": "A guarded BMP-2 passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bmp2.behavior": {
+    "ref": "phrase.5382f62fbd1d3e"
+  },
+  "traffic.bmp2.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bmp2.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.bmp2.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.mtlb.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.c7582d7f700c45": "MT-LB",
+  "traffic.mtlb.vehicle": {
+    "ref": "phrase.c7582d7f700c45"
+  },
+  "phrase.dad54ba2800ee8": "A guarded MT-LB passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.mtlb.behavior": {
+    "ref": "phrase.dad54ba2800ee8"
+  },
+  "traffic.mtlb.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.mtlb.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.mtlb.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.btr60.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.9146493f88187a": "BTR-60",
+  "traffic.btr60.vehicle": {
+    "ref": "phrase.9146493f88187a"
+  },
+  "phrase.395847d23c55c6": "A guarded BTR-60 passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.btr60.behavior": {
+    "ref": "phrase.395847d23c55c6"
+  },
+  "traffic.btr60.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.btr60.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.btr60.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.btr80.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.0fcc2958259a40": "BTR-80",
+  "traffic.btr80.vehicle": {
+    "ref": "phrase.0fcc2958259a40"
+  },
+  "phrase.87de05e267f3c8": "A guarded BTR-80 passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.btr80.behavior": {
+    "ref": "phrase.87de05e267f3c8"
+  },
+  "traffic.btr80.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.btr80.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.btr80.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.btr80a.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.9f870f5fc5c2fa": "BTR-80A",
+  "traffic.btr80a.vehicle": {
+    "ref": "phrase.9f870f5fc5c2fa"
+  },
+  "phrase.6fb6464c9a2d24": "A guarded BTR-80A passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.btr80a.behavior": {
+    "ref": "phrase.6fb6464c9a2d24"
+  },
+  "traffic.btr80a.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.btr80a.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.btr80a.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.bmp3.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.4a63929408238d": "BMP-3",
+  "traffic.bmp3.vehicle": {
+    "ref": "phrase.4a63929408238d"
+  },
+  "phrase.252ec2a5a4911f": "A guarded BMP-3 passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bmp3.behavior": {
+    "ref": "phrase.252ec2a5a4911f"
+  },
+  "traffic.bmp3.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bmp3.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "phrase.626b1ba6063694": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+  "traffic.bmp3.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.btr82a.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.9d166dd4f0c9f6": "BTR-82A",
+  "traffic.btr82a.vehicle": {
+    "ref": "phrase.9d166dd4f0c9f6"
+  },
+  "phrase.abf157c17d5b55": "A guarded BTR-82A passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.btr82a.behavior": {
+    "ref": "phrase.abf157c17d5b55"
+  },
+  "traffic.btr82a.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.btr82a.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.btr82a.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.2s4.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.18557ddbda7938": "2S4 Tyulpan",
+  "traffic.2s4.vehicle": {
+    "ref": "phrase.18557ddbda7938"
+  },
+  "phrase.0ba85eaf7426d8": "A guarded 2S4 Tyulpan passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s4.behavior": {
+    "ref": "phrase.0ba85eaf7426d8"
+  },
+  "traffic.2s4.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s4.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s4.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.2s1.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.ff49671b96dba5": "2S1 Gvozdika",
+  "traffic.2s1.vehicle": {
+    "ref": "phrase.ff49671b96dba5"
+  },
+  "phrase.4d275e5d173ad8": "A guarded 2S1 Gvozdika passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s1.behavior": {
+    "ref": "phrase.4d275e5d173ad8"
+  },
+  "traffic.2s1.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s1.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s1.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.2s3.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.22e8c0a284c391": "2S3 Akatsiya",
+  "traffic.2s3.vehicle": {
+    "ref": "phrase.22e8c0a284c391"
+  },
+  "phrase.11d618ab6fa494": "A guarded 2S3 Akatsiya passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s3.behavior": {
+    "ref": "phrase.11d618ab6fa494"
+  },
+  "traffic.2s3.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s3.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s3.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.2s19.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.41541bb6357c9f": "2S19 Msta-S",
+  "traffic.2s19.vehicle": {
+    "ref": "phrase.41541bb6357c9f"
+  },
+  "phrase.36e3b2c1ca52db": "A guarded 2S19 Msta-S passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s19.behavior": {
+    "ref": "phrase.36e3b2c1ca52db"
+  },
+  "traffic.2s19.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s19.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s19.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.2s7.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.2d85eb8a773ae8": "2S7 Pion",
+  "traffic.2s7.vehicle": {
+    "ref": "phrase.2d85eb8a773ae8"
+  },
+  "phrase.99559a408e0c35": "A guarded 2S7 Pion passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s7.behavior": {
+    "ref": "phrase.99559a408e0c35"
+  },
+  "traffic.2s7.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s7.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s7.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.2s7m.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.5bc32b370c6023": "2S7M Malka",
+  "traffic.2s7m.vehicle": {
+    "ref": "phrase.5bc32b370c6023"
+  },
+  "phrase.95f48f650cce5c": "A guarded 2S7M Malka passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.2s7m.behavior": {
+    "ref": "phrase.95f48f650cce5c"
+  },
+  "traffic.2s7m.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.2s7m.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.2s7m.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.bm21.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.89c114f7bd5899": "BM-21 Grad",
+  "traffic.bm21.vehicle": {
+    "ref": "phrase.89c114f7bd5899"
+  },
+  "phrase.555881b6c59a50": "A guarded BM-21 Grad passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bm21.behavior": {
+    "ref": "phrase.555881b6c59a50"
+  },
+  "traffic.bm21.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bm21.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.bm21.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.bm27.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.ba059695c43422": "BM-27 Uragan",
+  "traffic.bm27.vehicle": {
+    "ref": "phrase.ba059695c43422"
+  },
+  "phrase.8fda651ea7db00": "A guarded BM-27 Uragan passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bm27.behavior": {
+    "ref": "phrase.8fda651ea7db00"
+  },
+  "traffic.bm27.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bm27.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.bm27.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.bm30.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.31215135f534eb": "BM-30 Smerch",
+  "traffic.bm30.vehicle": {
+    "ref": "phrase.31215135f534eb"
+  },
+  "phrase.b87167acd2677d": "A guarded BM-30 Smerch passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.bm30.behavior": {
+    "ref": "phrase.b87167acd2677d"
+  },
+  "traffic.bm30.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.bm30.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.bm30.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.tos1a.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.797e45c957de1c": "TOS-1A Solntsepyok",
+  "traffic.tos1a.vehicle": {
+    "ref": "phrase.797e45c957de1c"
+  },
+  "phrase.8d858c75670f91": "A guarded TOS-1A Solntsepyok passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.tos1a.behavior": {
+    "ref": "phrase.8d858c75670f91"
+  },
+  "traffic.tos1a.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.tos1a.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.tos1a.verification": {
+    "ref": "phrase.626b1ba6063694"
+  },
+  "traffic.shilka.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.4e2e934647c2e3": "ZSU-23-4 Shilka",
+  "traffic.shilka.vehicle": {
+    "ref": "phrase.4e2e934647c2e3"
+  },
+  "phrase.dc3f8ee07fb497": "A guarded ZSU-23-4 Shilka passes on a military route; its mounted weapon is not recoverable personal loot",
+  "traffic.shilka.behavior": {
+    "ref": "phrase.dc3f8ee07fb497"
+  },
+  "traffic.shilka.equipment": {
+    "ref": "phrase.69b7c1aeaed241"
+  },
+  "traffic.shilka.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.shilka.verification": {
+    "ref": "phrase.d840a9199897cc"
+  },
+  "traffic.kamaz-supply.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.623be3460fe1c0": "KamAZ-4310",
+  "traffic.kamaz-supply.vehicle": {
+    "ref": "phrase.623be3460fe1c0"
+  },
+  "phrase.9e486881ca2f70": "Stores and field supplies move under a rifle escort",
+  "traffic.kamaz-supply.behavior": {
+    "ref": "phrase.9e486881ca2f70"
+  },
+  "phrase.9cb50a477e1828": "Rifles and ration boxes",
+  "traffic.kamaz-supply.equipment": {
+    "ref": "phrase.9cb50a477e1828"
+  },
+  "traffic.kamaz-supply.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.command-uaz.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "phrase.a5fd3b41fb0bb3": "UAZ-469 command vehicle",
+  "traffic.command-uaz.vehicle": {
+    "ref": "phrase.a5fd3b41fb0bb3"
+  },
+  "phrase.bc47296208fc42": "A radio operator and officer move between military posts",
+  "traffic.command-uaz.behavior": {
+    "ref": "phrase.bc47296208fc42"
+  },
+  "phrase.ded7f9356e95b7": "Radio, sidearms and carbines",
+  "traffic.command-uaz.equipment": {
+    "ref": "phrase.ded7f9356e95b7"
+  },
+  "traffic.command-uaz.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "traffic.abandoned-bmp.risk": {
+    "ref": "phrase.2e4d91d1e9bf5f"
+  },
+  "traffic.abandoned-bmp.vehicle": {
+    "ref": "phrase.ec9b7625a9c11c"
+  },
+  "phrase.b8ab25304f1b90": "An empty disabled vehicle and scattered field stores are visible; the state of nearby personnel is uncertain",
+  "traffic.abandoned-bmp.behavior": {
+    "ref": "phrase.b8ab25304f1b90"
+  },
+  "phrase.663cfa15d20f4f": "No active crew observed; recovery activity uncertain",
+  "traffic.abandoned-bmp.equipment": {
+    "ref": "phrase.663cfa15d20f4f"
+  },
+  "traffic.abandoned-bmp.category": {
+    "ref": "phrase.5248ab9531c5f7"
+  },
+  "phrase.de83835f9bc450": "Affiliation is uncertain; peaceful discussion, cooperation or conflict depends on the encounter",
+  "traffic.foreign-volunteers.risk": {
+    "ref": "phrase.de83835f9bc450"
+  },
+  "traffic.foreign-volunteers.vehicle": {
+    "ref": "phrase.6e3612acede47e"
+  },
+  "phrase.0f8115828342c2": "A small foreign volunteer group seeks a local guide and a quiet route",
+  "traffic.foreign-volunteers.behavior": {
+    "ref": "phrase.0f8115828342c2"
+  },
+  "phrase.de237b6cfd7bc5": "Locally acquired AKM rifles, worn civilian coats and basic supplies; no assumed Western firearms",
+  "traffic.foreign-volunteers.equipment": {
+    "ref": "phrase.de237b6cfd7bc5"
+  },
+  "phrase.f57151c6117742": "Foreign volunteer armed traffic",
+  "traffic.foreign-volunteers.category": {
+    "ref": "phrase.f57151c6117742"
+  },
+  "phrase.d241a48b71d067": "Foreign fighters in late1999 independently described by HRW eyewitness interviews. Exact forest road encounter and these spawn locations are fictional setting inferences.",
+  "traffic.foreign-volunteers.verification": {
+    "ref": "phrase.d241a48b71d067"
+  },
+  "term.civilian": {
+    "ref": "phrase.748f556ff0b046"
+  },
+  "term.federal": {
+    "ref": "phrase.b74e6b8e7391a6"
+  },
+  "term.forest": {
+    "ref": "phrase.619a2ccf126ce8"
+  },
+  "term.medical": {
+    "ref": "phrase.948dbde67a8ef9"
+  },
+  "phrase.6c8a739536961b": "mechanic",
+  "term.mechanic": {
+    "ref": "phrase.6c8a739536961b"
+  },
+  "phrase.ace72b3572c18d": "specialist",
+  "term.specialist": {
+    "ref": "phrase.ace72b3572c18d"
+  },
+  "term.head": {
+    "ref": "phrase.9f2e6d33a3717e"
+  },
+  "term.torso": {
+    "ref": "phrase.2c9e8e214d6f28"
+  },
+  "term.ichkeria": {
+    "ref": "phrase.c88ef5db960c53"
+  },
+  "phrase.8ff09c475dc48a": "industrial",
+  "term.industrial": {
+    "ref": "phrase.8ff09c475dc48a"
+  },
+  "phrase.59ad1b2fc74287": "scan",
+  "term.scan": {
+    "ref": "phrase.59ad1b2fc74287"
+  },
+  "phrase.3b08a411a8b54c": "GSM 900",
+  "item.nokia-5110.communicationNetwork": {
+    "ref": "phrase.3b08a411a8b54c"
+  },
+  "phrase.f46f5990ebfadc": "calls",
+  "term.calls": {
+    "ref": "phrase.f46f5990ebfadc"
+  },
+  "item.startac-80.communicationNetwork": {
+    "ref": "phrase.3b08a411a8b54c"
+  },
+  "phrase.5ac5f53d7e8f5f": "Analog VHF 146–174 MHz; 16 programmed channels",
+  "item.gp300-vhf.communicationNetwork": {
+    "ref": "phrase.5ac5f53d7e8f5f"
+  },
+  "phrase.11a3392c9b9982": "local-radio",
+  "term.local-radio": {
+    "ref": "phrase.11a3392c9b9982"
+  },
+  "phrase.317b32c143692b": "normal",
+  "phrase.96879611650f80": "active",
+  "phrase.5a452459503be7": "position",
+  "phrase.7696fff84f2647": "reward",
+  "phrase.725fed9d1ae909": "choose",
+  "phrase.74e892c91130da": "observe",
+  "phrase.fac6a3243ed470": "engage",
+  "phrase.d74ff0ee8da3b9": "pass",
+  "phrase.8f383ccddc6f17": "hostile",
+  "phrase.511639a4a9a23c": "reaction",
+  "phrase.2ba137ba3df58b": "arrival",
+  "phrase.587919b2899b73": "incapacitated",
+  "phrase.140bedbf9c3f6d": "none",
+  "phrase.facf8b54e5c0b8": "alone",
+  "phrase.7b0363b65576ea": "assist",
+  "phrase.0f4168490e38b8": "water",
+  "phrase.75ed840ef93685": "threaten",
+  "phrase.80f189984e5ca7": "music",
+  "phrase.1f1c5b2fad7784": "room",
+  "phrase.e4d693d24e646c": "market",
+  "phrase.d359e52a5efb65": "rural",
+  "phrase.6ca5cab77e702c": "game",
+  "phrase.c3e2d78f3ff335": "button",
+  "phrase.17eb3c0168d0d7": "disabled",
+  "phrase.e5c7ffac26fed6": "click",
+  "phrase.d66c3f4880f694": "gunshot",
+  "phrase.59dbf36d9930a9": "starting",
+  "phrase.b5bea41b6c623f": "true",
+  "phrase.0db79e63c5179b": "playing",
+  "phrase.cd35a2426062b7": "div",
+  "phrase.c7b4741b0604c0": "pointerdown",
+  "phrase.03242d1760cedc": "keydown",
+  "phrase.1bd1ace4b0c19f": "visibilitychange",
+  "phrase.c0905088ba5b80": "balanced",
+  "phrase.e3127a4ce13edc": "pill",
+  "phrase.8fdb32ddbb0c79": "muted",
+  "phrase.c713d870962d28": "Redistribute one point toward ",
+  "phrase.a236cea4496ae5": "Select portrait ",
+  "phrase.985604c2b60243": "bread",
+  "phrase.fe4190c0bc0ee1": "bandage",
+  "phrase.e5ff3f84b59db5": "Remove starting ",
+  "phrase.c0d990d4886248": "Buy starting ",
+  "phrase.616f73fbace961": "ENABLED",
+  "phrase.45569da57f4b7b": "phone",
+  "phrase.81bae876b70513": "receiver",
+  "phrase.97b0560280ed60": "current",
+  "phrase.fa64ea1e82e120": "expired",
+  "phrase.b46fe55938eca5": "Your ",
+  "phrase.cae662172fd450": "base",
+  "phrase.3322532d8589f9": "cargo",
+  "phrase.473287f8298dba": "string",
+  "phrase.b11a85b296a90a": "inventory",
+  "phrase.a1a14ff4aab4f1": "repair",
+  "phrase.d90ee9ccf6bea1": "drop",
+  "phrase.a3b142af6e97cf": "use",
+  "phrase.4027f515418b77": "reload",
+  "phrase.c478361e6869af": "story",
+  "phrase.af193190b8d3cd": "leave",
+  "phrase.39be15289c7942": "stay",
+  "phrase.29ba6947875fa4": "investigate",
+  "phrase.7959cc1889ac0d": "surrendered",
+  "phrase.dbe97a124c3e62": "Forest embankment",
+  "phrase.25a6634263c1b1": "src",
+  "phrase.aaf23206461080": "title",
+  "phrase.c6e01aaeb5909b": "grozny",
+  "phrase.62d7a6b1211d62": "volume",
+  "phrase.fbae041b02c41e": "site",
+  "phrase.ca35949cdca8b3": "with a trusted companion",
+  "phrase.929260ad9b9ea9": "auto",
+  "phrase.6091cb58f7fefe": "realtime",
+  "phrase.0cf67fc72b3c86": "load",
+  "phrase.cde0fb0dec1400": "settings",
+  "phrase.be379a30f1aa05": "credits",
+  "phrase.f45199bf3ef7d9": "nazran",
+  "phrase.6875369544b753": "shali",
+  "phrase.6270fe359522a1": "urus",
+  "phrase.c9d938490352ca": "gudermes",
+  "phrase.0e81bd7c6b7af4": "argun",
+  "phrase.13abd6cc16f158": "tolstoy",
+  "phrase.d6c08a91330908": "chervlennaya",
+  "phrase.137092a2ae8961": "vedeno",
+  "phrase.e6a94387b520ef": "shatoy",
+  "phrase.8f2c6563a6266d": "slep",
+  "phrase.a2847080c5d692": "samashki",
+  "phrase.3d721b1631f4a6": "achkhoy",
+  "phrase.6e219439d338c4": "kurchaloy",
+  "phrase.5e1ecee06a7fc0": "cache",
+  "phrase.176473d7313395": "night",
+  "phrase.3660315a9af3df": "page",
+  "phrase.8ccb033c0e48b2": "meet",
+  "phrase.fa2dcc238152c8": "deliver",
+  "phrase.a5075550e1f237": "treat",
+  "phrase.ff1f017072ccd9": "defend",
+  "phrase.2342909968ca92": "evacuate",
+  "phrase.cd96b5def4ed2b": "shelter",
+  "phrase.50f2a151d15e04": "retrieve",
+  "phrase.bbccb9c002d5ed": "speed",
+  "phrase.6ef7c9b15ecdd6": "high",
+  "phrase.dff22754ace5cb": "moderate",
+  "phrase.652f55016243bf": "catalog",
+  "phrase.3ee591fcb25f09": "attribution",
+  "phrase.bc6bfd848ebd78": "creator",
+  "phrase.73306bf9700b38": "licenseUrl",
+  "phrase.58393216032be6": "join",
+  "phrase.fd5f8cbed3d05d": "decline",
+  "phrase.3dc548d7cdb8d1": "supplies",
+  "phrase.0b8e9e995d8d77": "debug",
+  "phrase.bf8348b4107daa": "bulk",
+  "phrase.e9667e89288f23": "World time",
+  "phrase.a83a31320d921b": "resume",
+  "phrase.80cfa3e7f28dde": "waiting",
+  "phrase.2374d91794b79f": "cancel",
+  "phrase.573eb51169ccbd": "refuel",
+  "phrase.8a84e406c08ac9": "route",
+  "phrase.00e13ed7af55b2": "work",
+  "phrase.fde2b189f66a29": "recruit",
+  "phrase.276446ba01e3aa": "trade",
+  "phrase.71d7575667922a": "military",
+  "phrase.ce7611e7481e75": "talk",
+  "phrase.cf83f0f9828551": "choice",
+  "phrase.94916c541b4a20": "grenade",
+  "phrase.ec9a6e9fe278eb": "launcher",
+  "phrase.c989edf18246e9": "companion",
+  "phrase.085afa73a88616": "acknowledge",
+  "phrase.4813494d137e16": "root",
+  "phrase.5ef5ef0364b693": "all",
+  "phrase.ea5d569d1dd2c1": "Portrait unavailable for ",
+  "phrase.b3140286ac71ad": "escape",
+  "phrase.3fa405a8301ace": "cover",
+  "phrase.fca30679635be3": "attack",
+  "phrase.2b3fdf05c4dda4": "opening",
+  "phrase.92ab364e8f439e": "offers",
+  "phrase.16f5e2322d05dd": "battle",
+  "phrase.06aca62677f73f": "wage",
+  "phrase.c1f026582fe6e8": "food",
+  "phrase.433c3507c372d9": "protection",
+  "phrase.ceb00a91525da6": "mission",
+  "phrase.a4d451ec234637": "release",
+  "phrase.f6a214f7a5fcda": "result",
+  "phrase.e256ee8e7aff69": "continue",
+  "phrase.7187f0675eb382": "return",
+  "phrase.724f92f8cb3840": "nasa",
+  "phrase.c950a2f51d55a5": "maptiler",
+  "phrase.747355bdc2a224": "absolute",
+  "phrase.25421ebe7c1ebf": "shelkovskaya",
+  "phrase.22e4f6912a6980": "foot",
+  "phrase.1ba26ab49aff1a": "Assignment for ",
+  "phrase.8d38d62ae82d65": "ration",
+  "phrase.a92f52776667d1": "barter",
+  "phrase.c0f21d451463ec": "sell",
+  "phrase.a4279eae47aaa7": "seller",
+  "phrase.e8197b20f8e71e": "buy",
+  "phrase.17c76396f75dbc": "h ",
+  "phrase.f5e6d024c05c9c": "owned",
+  "phrase.e049bd056f936d": "ride",
+  "phrase.fe7672db52fa88": "roadblock",
+  "phrase.67c9a9ad709a59": "negotiate",
+  "phrase.9350872d712a12": "pay",
+  "phrase.cea5cd4fd91f7f": "detour",
+  "phrase.96ae0f875bd906": "mechanical",
+  "phrase.5e0cf7bd1dfa38": "slow",
+  "phrase.b404ed3c370c8c": "vehicle",
+  "phrase.7a29e2616e9b3b": "pagehide",
+  "term.waiting": {
+    "ref": "phrase.80cfa3e7f28dde"
+  },
+  "phrase.e984cac918a1a7": "on foot",
+  "term.on foot": {
+    "ref": "phrase.e984cac918a1a7"
+  },
+  "term.driving": {
+    "ref": "phrase.d9c1acf117657b"
+  },
+  "term.none": {
+    "ref": "phrase.140bedbf9c3f6d"
+  },
+  "term.alone": {
+    "ref": "phrase.facf8b54e5c0b8"
+  },
+  "phrase.f40f40cec0a298": "waiting for a decision",
+  "term.waiting for a decision": {
+    "ref": "phrase.f40f40cec0a298"
+  },
+  "term.service": {
+    "ref": "phrase.9df6b026a8c6c2"
+  },
+  "phrase.66f62d1807d382": "research",
+  "term.research": {
+    "ref": "phrase.66f62d1807d382"
+  },
+  "term.trade": {
+    "ref": "phrase.276446ba01e3aa"
+  },
+  "phrase.7edb360f06acae": "call",
+  "term.call": {
+    "ref": "phrase.7edb360f06acae"
+  },
+  "phrase.d4db189c0eaacc": "transmit",
+  "term.transmit": {
+    "ref": "phrase.d4db189c0eaacc"
+  },
+  "phrase.6f8860eb5103a1": "listen",
+  "term.listen": {
+    "ref": "phrase.6f8860eb5103a1"
+  },
+  "phrase.4ddb3e96801a1e": "completed",
+  "term.completed": {
+    "ref": "phrase.4ddb3e96801a1e"
+  },
+  "term.active": {
+    "ref": "phrase.96879611650f80"
+  },
+  "phrase.5d28a90f4498a8": "failed",
+  "term.failed": {
+    "ref": "phrase.5d28a90f4498a8"
+  },
+  "phrase.ba691ba042bced": "unavailable",
+  "term.unavailable": {
+    "ref": "phrase.ba691ba042bced"
+  },
+  "term.hostile": {
+    "ref": "phrase.8f383ccddc6f17"
+  },
+  "term.surrendered": {
+    "ref": "phrase.7959cc1889ac0d"
+  },
+  "term.incapacitated": {
+    "ref": "phrase.587919b2899b73"
+  },
+  "phrase.044c5f4a04d611": "escaped",
+  "term.escaped": {
+    "ref": "phrase.044c5f4a04d611"
+  },
+  "phrase.c4cb53b5b388fe": "recruited",
+  "term.recruited": {
+    "ref": "phrase.c4cb53b5b388fe"
+  },
+  "term.primary": {
+    "ref": "phrase.986a1b7135f498"
+  },
+  "term.sidearm": {
+    "ref": "phrase.c54ec52c829b0e"
+  },
+  "term.precision": {
+    "ref": "phrase.68c2f9ee314749"
+  },
+  "term.support": {
+    "ref": "phrase.a18603086e5bdf"
+  },
+  "term.scout": {
+    "ref": "phrase.3608e4bd0e6931"
+  },
+  "term.medic": {
+    "ref": "phrase.d6a65e53e15d6e"
+  },
+  "phrase.1869c9d2a11e8e": "fair",
+  "term.fair": {
+    "ref": "phrase.1869c9d2a11e8e"
+  },
+  "phrase.4e3795d05d9d3e": "poor",
+  "term.poor": {
+    "ref": "phrase.4e3795d05d9d3e"
+  },
+  "phrase.770e607624d689": "good",
+  "term.good": {
+    "ref": "phrase.770e607624d689"
+  },
+  "phrase.cabd786ac52d8c": "minor",
+  "term.minor": {
+    "ref": "phrase.cabd786ac52d8c"
+  },
+  "phrase.3bb61db1bc03ff": "severe",
+  "term.severe": {
+    "ref": "phrase.3bb61db1bc03ff"
+  },
+  "phrase.6c1ff09db3a73d": "low",
+  "term.low": {
+    "ref": "phrase.6c1ff09db3a73d"
+  },
+  "term.moderate": {
+    "ref": "phrase.dff22754ace5cb"
+  },
+  "term.high": {
+    "ref": "phrase.6ef7c9b15ecdd6"
+  },
+  "term.provisions": {
+    "ref": "phrase.59216e616e8274"
+  },
+  "term.general": {
+    "ref": "phrase.0feae16d55365a"
+  },
+  "term.clothing": {
+    "ref": "phrase.12d264de09a571"
+  },
+  "term.surplus": {
+    "ref": "phrase.1bd305c929ba35"
+  },
+  "term.firearms": {
+    "ref": "phrase.4dae965881da74"
+  },
+  "term.tools": {
+    "ref": "phrase.f9d35d43770d39"
+  },
+  "term.valuables": {
+    "ref": "phrase.b47b8dce529c8d"
+  },
+  "term.vehicles": {
+    "ref": "phrase.c9b87872c13a05"
+  },
+  "term.fuel": {
+    "ref": "phrase.acbe4bfc77e55c"
+  },
+  "term.rare": {
+    "ref": "phrase.50270c12c086cb"
+  },
+  "phrase.5697abca7a318e": "nature",
+  "term.nature": {
+    "ref": "phrase.5697abca7a318e"
+  },
+  "phrase.e22bc966d93529": "routes",
+  "term.routes": {
+    "ref": "phrase.e22bc966d93529"
+  },
+  "phrase.b40a48df0d98f0": "ethics",
+  "term.ethics": {
+    "ref": "phrase.b40a48df0d98f0"
+  },
+  "phrase.da3d97bef768b7": "civilians",
+  "term.civilians": {
+    "ref": "phrase.da3d97bef768b7"
+  },
+  "phrase.a82ce870f999b0": "medicine",
+  "term.medicine": {
+    "ref": "phrase.a82ce870f999b0"
+  },
+  "phrase.a6c438359c30c0": "companions",
+  "term.companions": {
+    "ref": "phrase.a6c438359c30c0"
+  },
+  "phrase.cfb240efa8670b": "commerce",
+  "term.commerce": {
+    "ref": "phrase.cfb240efa8670b"
+  },
+  "phrase.c4e257ff1e3a53": "separatist",
+  "term.separatist": {
+    "ref": "phrase.c4e257ff1e3a53"
+  },
+  "term.camp": {
+    "ref": "phrase.ccefcd91405c72"
+  },
+  "phrase.30c5461fc27b84": "winter",
+  "term.winter": {
+    "ref": "phrase.30c5461fc27b84"
+  },
+  "term.room": {
+    "ref": "phrase.1f1c5b2fad7784"
+  },
+  "term.rural": {
+    "ref": "phrase.d359e52a5efb65"
+  },
+  "term.mountain": {
+    "ref": "phrase.3b80d38f7686a8"
+  },
+  "phrase.3ae513e24e624b": "medical transport",
+  "term.medical transport": {
+    "ref": "phrase.3ae513e24e624b"
+  }
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "vedeno-rare",
+    "npc": "vedeno-rare",
+    "city": "vedeno",
+    "name": "Vedeno · Private equipment contact",
+    "role": "rare",
+    "type": "hidden",
+    "portrait": "/art/merchant-vedeno-rare.png",
+    "index": 64
+  },
+  {
+    "id": "grozny-fuel",
+    "npc": "grozny-fuel",
+    "city": "grozny",
+    "name": "Grozny · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-fuel.png",
+    "index": 65
+  },
+  {
+    "id": "grozny-vehicles",
+    "npc": "grozny-vehicles",
+    "city": "grozny",
+    "name": "Grozny · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-vehicles.png",
+    "index": 66
+  },
+  {
+    "id": "argun-fuel",
+    "npc": "argun-fuel",
+    "city": "argun",
+    "name": "Argun · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-argun-fuel.png",
+    "index": 67
+  },
+  {
+    "id": "argun-vehicles",
+    "npc": "argun-vehicles",
+    "city": "argun",
+    "name": "Argun · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-argun-vehicles.png",
+    "index": 68
+  },
+  {
+    "id": "gudermes-fuel",
+    "npc": "gudermes-fuel",
+    "city": "gudermes",
+    "name": "Gudermes · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-fuel.png",
+    "index": 69
+  },
+  {
+    "id": "gudermes-vehicles",
+    "npc": "gudermes-vehicles",
+    "city": "gudermes",
+    "name": "Gudermes · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-vehicles.png",
+    "index": 70
+  },
+  {
+    "id": "shali-fuel",
+    "npc": "shali-fuel",
+    "city": "shali",
+    "name": "Shali · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-shali-fuel.png",
+    "index": 71
+  },
+  {
+    "id": "shali-vehicles",
+    "npc": "shali-vehicles",
+    "city": "shali",
+    "name": "Shali · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-shali-vehicles.png",
+    "index": 72
+  },
+  {
+    "id": "urus-fuel",
+    "npc": "urus-fuel",
+    "city": "urus",
+    "name": "Urus-Martan · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-urus-fuel.png",
+    "index": 73
+  },
+  {
+    "id": "urus-vehicles",
+    "npc": "urus-vehicles",
+    "city": "urus",
+    "name": "Urus-Martan · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-urus-vehicles.png",
+    "index": 74
+  },
+  {
+    "id": "achkhoy-fuel",
+    "npc": "achkhoy-fuel",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-achkhoy-fuel.png",
+    "index": 75
+  },
+  {
+    "id": "achkhoy-vehicles",
+    "npc": "achkhoy-vehicles",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-achkhoy-vehicles.png",
+    "index": 76
+  },
+  {
+    "id": "slep-fuel",
+    "npc": "slep-fuel",
+    "city": "slep",
+    "name": "Sleptsovsk · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-slep-fuel.png",
+    "index": 77
+  },
+  {
+    "id": "slep-vehicles",
+    "npc": "slep-vehicles",
+    "city": "slep",
+    "name": "Sleptsovsk · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-slep-vehicles.png",
+    "index": 78
+  },
+  {
+    "id": "nazran-fuel",
+    "npc": "nazran-fuel",
+    "city": "nazran",
+    "name": "Nazran · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-nazran-fuel.png",
+    "index": 79
+  },
+  {
+    "id": "nazran-vehicles",
+    "npc": "nazran-vehicles",
+    "city": "nazran",
+    "name": "Nazran · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-nazran-vehicles.png",
+    "index": 80
+  },
+  {
+    "id": "tolstoy-fuel",
+    "npc": "tolstoy-fuel",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-tolstoy-fuel.png",
+    "index": 81
+  },
+  {
+    "id": "tolstoy-vehicles",
+    "npc": "tolstoy-vehicles",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-tolstoy-vehicles.png",
+    "index": 82
+  },
+  {
+    "id": "chervlennaya-fuel",
+    "npc": "chervlennaya-fuel",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-chervlennaya-fuel.png",
+    "index": 83
+  },
+  {
+    "id": "chervlennaya-vehicles",
+    "npc": "chervlennaya-vehicles",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-chervlennaya-vehicles.png",
+    "index": 84
+  },
+  {
+    "id": "shelkovskaya-fuel",
+    "npc": "shelkovskaya-fuel",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-shelkovskaya-fuel.png",
+    "index": 85
+  },
+  {
+    "id": "shelkovskaya-vehicles",
+    "npc": "shelkovskaya-vehicles",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-shelkovskaya-vehicles.png",
+    "index": 86
+  },
+  {
+    "id": "kurchaloy-fuel",
+    "npc": "kurchaloy-fuel",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Fuel supply counter",
+    "role": "fuel",
+    "type": "static",
+    "portrait": "/art/merchant-kurchaloy-fuel.png",
+    "index": 87
+  },
+  {
+    "id": "kurchaloy-vehicles",
+    "npc": "kurchaloy-vehicles",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static",
+    "portrait": "/art/merchant-kurchaloy-vehicles.png",
+    "index": 88
+  },
+  {
+    "id": "roaming-provisions",
+    "npc": "roaming-provisions",
+    "city": "grozny",
+    "name": "Zaira · traveling food seller",
+    "role": "provisions",
+    "type": "roaming",
+    "portrait": "/art/merchant-roaming-provisions.png",
+    "index": 89
+  },
+  {
+    "id": "roaming-clothing",
+    "npc": "roaming-clothing",
+    "city": "nazran",
+    "name": "Suleiman · clothing and barter",
+    "role": "clothing",
+    "type": "roaming",
+    "portrait": "/art/merchant-roaming-clothing.png",
+    "index": 90
+  },
+  {
+    "id": "city-food",
+    "npc": "city-food",
+    "city": "tolstoy",
+    "name": "Traveling food cart",
+    "role": "provisions",
+    "type": "roaming",
+    "portrait": "/art/merchant-city-food.png",
+    "index": 91
+  },
+  {
+    "id": "city-medical",
+    "npc": "city-medical",
+    "city": "grozny",
+    "name": "Traveling medical supplier",
+    "role": "medical",
+    "type": "roaming",
+    "portrait": "/art/merchant-city-medical.png",
+    "index": 92
+  },
+  {
+    "id": "city-clothing",
+    "npc": "city-clothing",
+    "city": "nazran",
+    "name": "Secondhand clothing seller",
+    "role": "clothing",
+    "type": "roaming",
+    "portrait": "/art/merchant-city-clothing.png",
+    "index": 93
+  },
+  {
+    "id": "city-surplus",
+    "npc": "city-surplus",
+    "city": "tolstoy",
+    "name": "Northern surplus intermediary",
+    "role": "surplus",
+    "type": "roaming",
+    "portrait": "/art/merchant-city-surplus.png",
+    "index": 94
+  },
+  {
+    "id": "city-cargo",
+    "npc": "city-cargo",
+    "city": "gudermes",
+    "name": "Passing cargo merchant",
+    "role": "general",
+    "type": "roaming",
+    "portrait": "/art/merchant-city-cargo.png",
+    "index": 95
+  }
+]

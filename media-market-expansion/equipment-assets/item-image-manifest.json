@@ -1,0 +1,136 @@
+[
+  {
+    "itemId": "mp5a3",
+    "name": "HK MP5A3 · classic retractable stock",
+    "path": "/art/item-mp5a3.png",
+    "exists": true,
+    "sha256": "656f230811350a69460307d0e7ffe4737da2649db66df7f13c442e8ab7097da0",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-mp5a3",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://s3.amazonaws.com/hk-manuals/files/Military/MP5/MP5_and_MP5k_Instruction_Manual_Spanish.pdf",
+      "https://www.heckler-koch.com/en/Products/Military%20and%20Law%20Enforcement/Submachine%20guns/MP5"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "mp5k",
+    "name": "HK MP5K · original stockless compact",
+    "path": "/art/item-mp5k.png",
+    "exists": true,
+    "sha256": "676b88bfb9e58850a0dc4e2bdcad5dc8dbc4fd18300788f5bbf581ed680737fe",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-mp5k",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://s3.amazonaws.com/hk-manuals/files/Military/MP5/MP5_and_MP5k_Instruction_Manual_Spanish.pdf",
+      "https://www.americanrifleman.org/articles/2017/4/26/roller-delayed-revival-the-heckler-koch-sp5k/"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-civilian-concealment",
+    "name": "Plain civilian daypack",
+    "path": "/art/item-bag-civilian-concealment.png",
+    "exists": true,
+    "sha256": "868a4f524abc30c65df3a35cebf72276522dd48ef85868f7c3f6d23d4e2c9afb",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-civilian-concealment",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://www.jansport.com/en-us/blogs/gear-style/meet-the-heritage-collection"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-school",
+    "name": "Navy school backpack",
+    "path": "/art/item-bag-school.png",
+    "exists": true,
+    "sha256": "eef7710ce6d325d4f1baa53e956504d77304515144c0b5a457c788210bdc5732",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-school",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://www.jansport.com/en-us/blogs/gear-style/meet-the-heritage-collection"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-courier-fur",
+    "name": "Sheepskin-lined leather courier satchel",
+    "path": "/art/item-bag-courier-fur.png",
+    "exists": true,
+    "sha256": "2d9157f549cd0051bdfd2ffd8035c4ba2b183dee3ddfd7a28b1304916785c48d",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-courier-fur",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/107335",
+      "https://www.metmuseum.org/art/collection/search/787748"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-canvas-shoulder",
+    "name": "Canvas shoulder haversack",
+    "path": "/art/item-bag-canvas-shoulder.png",
+    "exists": true,
+    "sha256": "eb324c87911cc114ff421111228e003f4bcce46d546b622ce7ff723b8204fecb",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-canvas-shoulder",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather",
+      "https://libatomprd01.uwaterloo.ca/index.php/haversack"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-canvas-travel",
+    "name": "Canvas travel holdall",
+    "path": "/art/item-bag-canvas-travel.png",
+    "exists": true,
+    "sha256": "786fc34abac676c7520b01777a1a21fc2d473420b8360f8683a9aa37543e549e",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-canvas-travel",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://americanhistory.si.edu/collections/object/nmah_1820103",
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  },
+  {
+    "itemId": "bag-field-utility",
+    "name": "Surplus canvas field utility bag",
+    "path": "/art/item-bag-field-utility.png",
+    "exists": true,
+    "sha256": "7eaa2583f22ebed6dc331e84100be13d462e46bf64d38de50653352c64879490",
+    "source": "OpenAI built-in image_gen",
+    "sourceReference": "item-bag-field-utility",
+    "imageType": "Original generated product reconstruction, not archival photo",
+    "license": "Original generated project asset; no third-party stock-photo license or CC0 claim",
+    "references": [
+      "https://libatomprd01.uwaterloo.ca/index.php/haversack",
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather"
+    ],
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain",
+    "missing": false
+  }
+]

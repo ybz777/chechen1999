@@ -1,0 +1,3 @@
+$ErrorActionPreference='Stop'
+$taskSources=Get-Content -Raw -LiteralPath 'C:/Users/aaron/OneDrive/Desktop/chechenwar new/media-market-expansion/vehicle-audio/sources.json' | ConvertFrom-Json
+foreach ($taskSource in $taskSources) { Invoke-WebRequest -Uri $taskSource.preview -OutFile ('C:/Users/aaron/OneDrive/Desktop/chechenwar new/media-market-expansion/vehicle-audio/sources/'+$taskSource.id+'.mp3') -TimeoutSec 30; Write-Output ('Downloaded '+$taskSource.id) }

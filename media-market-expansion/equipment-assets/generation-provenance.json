@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mp5a3",
+    "prompt": "Use case: product-mockup. Create one new photorealistic catalog product photograph of a classic 1970s HK MP5A3 9x19 mm submachine gun, using ONLY the BOTTOM firearm Fig.2 in the supplied manufacturer manual page as the exact structural reference. The upper fixed-stock MP5A2 must not be copied. Show the A3's original twin steel sliding-stock rails fully extended with its small narrow concave ribbed black buttplate; receiver, ring front sight, rotary rear diopter, short 225 mm barrel with tiny three-lug muzzle, straight-line stamped receiver, slim trapezoidal early black polymer forearm, classic contoured black SEF pistol-grip trigger housing, trigger guard and curved 30-round metal feed device seated in the gun must have realistic faithful proportions. Do not show loose magazines or ammunition. Full gun lying horizontally on muted military olive woven canvas; muzzle to left, complete stock to right. Near side profile, slight high angle, generously clear margins, entire object visible uncropped, gun occupies 80 percent width. 1536x1024 landscape consistent catalog image. Authentic black phosphate/lacquer steel, matte polymer, subtle natural wear and precisely visible hardware. Soft even studio light, modest contact shadow, crisp photoreal materials. No modern A3F stock, optics, rails, folding stock, fixed solid stock, suppressor, MP5SD barrel, hands, people, props, text overlay, logo or invented markings. This is an original generated illustration, not an archival photograph.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-fad9693e-6803-4c96-84c7-c599d36abf4c.png",
+    "path": "/art/item-mp5a3.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "mp5k",
+    "prompt": "Use case: product-mockup. Create one new photorealistic catalog product photograph of the ORIGINAL HK MP5K 9x19 mm compact submachine gun introduced in 1976, using only TOP Fig.54 MP5K of the supplied factory-manual page as exact structural reference. The firearm is 325mm overall, stockless with flat rear receiver endcap and tiny rear sling eye, a short115mm barrel that ends almost flush at the front of the integrated vertical foregrip. Keep its shortened stamped-steel receiver and cocking-tube silhouette, ring front sight and adjustable drum rear sight. Classic contoured SEF grip triggerhousing, crisp safe realistic steel selector, paddle feed release, and curved30-round metal feed device seated in receiver. Unlike the picture's shorter15-round feed device, this one is30rounds and visibly longer. No loose magazines or cartridges. Full item seen in near-left side profile from slight high angle, muzzleleft, rearendright, lying on muted militaryolive woven canvas, generousuncroppedmargins, itemfills75percentwidth,1536x1024 landscape. Precisematteblack steel and black polymer material, naturalcontactshadow,softstudioillumination,fullhighdetail. Distinguish this original MP5K from MP5K-PDW and modern SP5K: NO shoulderstock, foldingstock, brace, opticsrail, modernsuppressorthreadedextension, extendedbarrel orflashhider, no suppressor, no drumfeed. No hands,people,props,logo,textoverlay,watermarkorinventedmarkings. Originalgeneratedmodelillustration ratherthanarchivalphoto.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-47a219c0-f004-4017-89df-fc151316fe0a.png",
+    "path": "/art/item-mp5k.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-civilian-concealment",
+    "prompt": "Use case: product-mockup. Generate a photorealistic game catalog photograph of one plain, discreet late-1990s civilian daypack. Subject: a simple dark charcoal-gray nylon backpack with slightly squarish rounded upper body, one covered metal main zipper, small flat unadorned front zip pocket, two padded shoulder straps and a short fabric carry loop. Heavy plain nylon weave, modest reinforced seams, slightly worn cloth, realistic three-dimensional soft construction. This is a conservative generic period design, not a branded product or a tactical pack. Stand it upright at a gentle front three-quarter angle so side depth and one shoulder strap are visible. Full item including every strap visible uncropped with generous 12percent margins. Muted military olive woven canvas tabletop and backdrop, consistent1536x1024 landscape catalog photo, soft studio lighting, realistic contact shadow, high detail. No modern MOLLE, laser cuts, mesh water-bottle side pockets, laptop ports, reflective trims, chest harness, external equipment, text, logo, watermarks, hands or people. No weapons or props; convey a normal unobtrusive bag, not a hidden gun.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-e7e803a2-73eb-4be5-bfb2-7b9a81cf409a.png",
+    "path": "/art/item-bag-civilian-concealment.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-school",
+    "prompt": "Use case: product-mockup. Generate a photorealistic game catalog photograph of one small ordinary late-1990s school backpack, a conservative generic unbranded period design. Navy-blue nylon, simple rounded dome top, a single large main compartment with silver metal zipper, one rectangular low front zip pocket, slender modest padded shoulder straps and a little top carry loop. Slightly softened fraying at stitched edges from use, realistic stitched construction, lighter smaller form than an adult expedition backpack. No cartoons or labels. Full backpack and its laid-out two shoulder straps visible uncropped in a gentle front three-quarter view, standing upright on muted military olive woven canvas surface with matching uncluttered olive canvas backdrop.1536x1024 landscape, subject occupies75percentheight, generous clear margins. Soft overhead studio light, crisp believable fabric textures, natural shadows, realistic product photography. No modern mesh bottle holders, tech pocket, laptop sleeve, USBport, MOLLE, modern fasteners, tactical hardware, embroidered logos, words, person, hands, books or other props.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-00dc640e-3a78-4eff-9d8f-b8a3b22e9ddb.png",
+    "path": "/art/item-bag-school.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-courier-fur",
+    "prompt": "Use case: product-mockup. Generate a photorealistic game catalog photograph of a conservative generic late20th-century handmade courier shoulder satchel: plain warm dark-brown supple cowhide leather exterior, a rectangular deep soft-sided body, rounded broad protective flap and one simple central leather strap with aged brass buckle, long adjustable leather crossbody strap. Flap slightly raised enough to show a little cream-colored sheepskin wool lining at the mouth, while remaining the full closed-bag silhouette. Respectful ordinary functional handmade construction, fine hand stitching, slightly aged patina. This is a locally plausible generic reconstruction, NOT an authenticated Chechen or ethnic traditional artifact. No ornamental ethnic symbols, exotic embroidery or invented cultural designs. Full bag and entire loosely arranged shoulder strap visible uncropped, three-quarter front view, military olive woven canvas tabletop and backdrop.1536x1024 landscape, generous margins, soft diffusedstudioillumination, rich realistic texture and contact shadow. No modern zippers, MOLLE, large plush fur exterior, logos, text overlays, people, hands or props.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-2573a8d4-cd74-4dca-b352-a2ec7c506152.png",
+    "path": "/art/item-bag-courier-fur.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-canvas-shoulder",
+    "prompt": "Use case: product-mockup. Photorealistic catalog product photograph of one simple pre2000 cotton-canvas shoulder haversack. Plain faded khaki rectangular soft body roughly34cmwide28cmhigh, modest10cmgussetdepth, broad fold-over weather flap, two narrow brown leather tab closures with small plainbrass buckles, thick cream-khaki cotton webbing single shoulder strap with metal lengthadjuster. Conservative generic period bag inspired by archived1980s canvas game-bag construction; no claim of exact military model. No mesh, tactical fittings or modern MOLLE. Finely woven worn cotton, stitching aroundedges, believablebodyvolume. Full itemandentire looselycoiledstrap clearanduncropped,gentlefrontthree-quarter productview, onmutedmilitaryolivewoven canvas table/backdrop.1536x1024 landscape withgenerousmargins,evensoftstudioillumination, crisptextures,naturalcontactshadow. No logo,labels,textoverlay,watermark,people,hands,weapons,accessoriesorprops.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-c9f0dc91-2ed7-47a3-8cda-288ad9aa9d78.png",
+    "path": "/art/item-bag-canvas-shoulder.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-canvas-travel",
+    "prompt": "Use case: product-mockup. Photorealistic catalog product photograph of one old-fashioned civilian cotton-canvas travelholdall, conservative pre2000 design. Large broad olivegreen rectangularbase softsided oval-ended duffel, about55cmwide, wornheavycanvas, longplainmetal topzipper, two shortthick sewn khakiwebbing handles wrappingdown sidepanels andunderbase, one removable longwebbing shoulderstrap with plainmetalspringclips. The shape must be a wide travelbag, distinctlydifferent from a compact shoulderhaversack or backpack. Good reinforced double seams, sidegussets,no wheels or plasticshell. Fullbag andcomplete neatlylooselyarranged strap visibleuncropped at frontthree-quarter highangle onmutedmilitaryolivewoven canvas tableandbackdrop.1536x1024 landscape,clearmargins,softstudiolight,naturalcontactshadow,detailedrealisticclothtexture. No modernMOLLE,compressionharness,brandlogo,printedtext,labels,watermark,people,handsorprops.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-ffb6f4f1-6d39-4b98-adc4-0a8c69fdaa7d.png",
+    "path": "/art/item-bag-canvas-travel.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  },
+  {
+    "id": "bag-field-utility",
+    "prompt": "Use case: product-mockup. Photorealistic catalog product photograph of one small conservative Soviet-era-style surplus canvas fieldutility shoulderbag. Generic period fieldbag, exactissueddesignation unverified. Compactdeep uprightrectangularbody about24cmwide26cmhigh, coarse faded graykhaki canvas, full weatherflap, two small simplecottonwebbing tabclosures withplainoldmetal buckles, narrow adjustable cottonwebbing shoulderstrap sewninto rearcorner tabs, glimpsesofsimpledividedinteriorunder slightlylifted flap. Flapcornersreinforcedwith smalltanleatherpatches, oldpracticalstitching. Distinct smallutilitybag, not a modern tactical pouch, no weaponfeedmagazines orothercontents. Fullbag andentireloopedshoulderstrap visibleuncropped infrontthree-quarter viewonmutedmilitaryolivewoven canvas tableandbackdrop.1536x1024 landscape,generousmargins,softstudioillumination,naturalcontactshadow,realclothtexture. NoMOLLE,noVelcro,nozipper,nopeople,hands,modernplasticclips,logos,textoverlay,watermarkorprops.",
+    "generatedPath": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fd-6768-77c1-9387-ff5ab7733ccb\\exec-13a556a6-aba7-44bb-882d-25eba08cee53.png",
+    "path": "/art/item-bag-field-utility.png",
+    "tool": "built-in image_gen",
+    "referenceOnly": true
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "nazran-general",
+    "path": "/art/merchant-nazran-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "dd48db8ee4369fdbb2bd379c9a6c867d8dbe2240011b949dff99a80b2ea367bc",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "nazran-clothing",
+    "path": "/art/merchant-nazran-clothing.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "cee8a50bc51a5325585f9665477ab835125a612fa43b2ba0a0dfe04f88b9fbd8",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "nazran-tools",
+    "path": "/art/merchant-nazran-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "82ea710732f31054dee7fdc8d81c159bc8ade6efae0d416eda7c99feadbd6ebd",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "nazran-valuables",
+    "path": "/art/merchant-nazran-valuables.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "798699acb9f83745821fd562aca499990fee3abc89d8dcfefa3df1a63a354799",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "tolstoy-provisions",
+    "path": "/art/merchant-tolstoy-provisions.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "b0069cd2d288eb417fa463d08af75b04a9c81ea3d24f4faf443aad94ac0201db",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "tolstoy-general",
+    "path": "/art/merchant-tolstoy-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "28ea01118576da473051866c21be09f08a9ca5aaede4fc3d7b9a352246d3313a",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "chervlennaya-provisions",
+    "path": "/art/merchant-chervlennaya-provisions.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "f410e5a783637d2668bb72c14da2a6a538bddbb19a204fce89abec447814c306",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "chervlennaya-general",
+    "path": "/art/merchant-chervlennaya-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "c670d9c193b7d3add6621a188bff466a477ba555a30b3179072db6db44ee262e",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shelkovskaya-provisions",
+    "path": "/art/merchant-shelkovskaya-provisions.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "fa2e8cb90d2bcca0bf20629cdf1f1c982fb3a07c0db43079dbef359fdfa056db",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shelkovskaya-general",
+    "path": "/art/merchant-shelkovskaya-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "7820eee7445dcac9be88d23eff66bec4a6409e084ae70d48a12560a8b9cebf92",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "kurchaloy-provisions",
+    "path": "/art/merchant-kurchaloy-provisions.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "edf4d97b9dc1c51ec7aecfe154124d74305362a930cb9e4ff000f24b529b973e",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "kurchaloy-general",
+    "path": "/art/merchant-kurchaloy-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "483018d85659119e1b29aedff68be2638c40a75b00cb26f59288f2f7f48afe6d",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "vedeno-general",
+    "path": "/art/merchant-vedeno-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "1adbdf7d1eb9b5962969ef6f51e74c9f7aa1be59a224b84319f63a0249d1e471",
+    "visualQA": "Regenerated after contact-sheet review to distinguish face from a similar model; wholehead, periodclothing and finaldistinctfacialgeometry visuallychecked"
+  },
+  {
+    "id": "nozhay-general",
+    "path": "/art/merchant-nozhay-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "ff35e1856a0dc37baa38a3ee3fc8c192d5d857959d2cb462742eaa34a1da5802",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shatoy-general",
+    "path": "/art/merchant-shatoy-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "512fab6f73babd864502ed59f52b8115f2410acf7fe4ecf852a198e100778e1d",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "gorge-general",
+    "path": "/art/merchant-gorge-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "98186396892dca13d6bd1304a6b6285d71e3c1f07fceaa35cc260d212ac3763c",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "itum-general",
+    "path": "/art/merchant-itum-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "1e45add36d708b301c076d05fb75098dbab42fb29e0cf202242cd18c6531c23a",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "bamut-general",
+    "path": "/art/merchant-bamut-general.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "f3d3ce5a5f6c3e6df5ef0f59adce0abbb0d7cb2400789cfcfc03d59c535df472",
+    "visualQA": "Regenerated after contact-sheet review to distinguish face from a similar model; wholehead, periodclothing and finaldistinctfacialgeometry visuallychecked"
+  },
+  {
+    "id": "vedeno-medical",
+    "path": "/art/merchant-vedeno-medical.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "af8d03e7ff09bd87612030aa9dcdc5e804be17243a1d31ad00fa35eadfcd4b80",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "vedeno-tools",
+    "path": "/art/merchant-vedeno-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "421a65a4c98bb36c08f03e24a623987c5070c72cbc892b7ef8ed840394a47276",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "nozhay-medical",
+    "path": "/art/merchant-nozhay-medical.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "fd3a0da6c7583207ab989d3e090f267456e5bbfb33b1da10230953fdbe5121e4",
+    "visualQA": "Regenerated after contact-sheet review to distinguish face from a similar model; wholehead, periodclothing and finaldistinctfacialgeometry visuallychecked"
+  },
+  {
+    "id": "nozhay-tools",
+    "path": "/art/merchant-nozhay-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "56ca0b23bb592685ee43e0de998fc8990fe3d4cc5a28314b12ad8d67dc37069e",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shatoy-medical",
+    "path": "/art/merchant-shatoy-medical.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "898b0101a78d4710ff32fa580942e00a24d3c0d9d982c1d55b93288eb2ab0ee1",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shatoy-tools",
+    "path": "/art/merchant-shatoy-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "4a0fb8c3ff30b5163f975d91ccec7bfa52fca1306fac1d6a30bef668918adb2b",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "gorge-medical",
+    "path": "/art/merchant-gorge-medical.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "368d20346ace2ac9a76158ffae7efff5a48eec8a7c988c9a9bd7cdeff9e3ac9d",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "gorge-tools",
+    "path": "/art/merchant-gorge-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "0959d9cf43f0f4c0077d955e4bc9e9c48bd52672a2b2f83ef2bd1a01ff2d7198",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "itum-medical",
+    "path": "/art/merchant-itum-medical.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "1e11b6e397f6a53c2706d3750f1fadc0d19df9f718e5035029ac0f633a57dcb5",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "itum-tools",
+    "path": "/art/merchant-itum-tools.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "eb6bf502a3de82b49edbb9e352276a3ebe81513214ecf57b7b2184e0d0fd1f39",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "grozny-rare",
+    "path": "/art/merchant-grozny-rare.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "bbadfdee7805b127b61031054f7ba675e8bd775761bb4e1b48a37eafc761ba64",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "gudermes-rare",
+    "path": "/art/merchant-gudermes-rare.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "44ecd34d796b9189779a0e5ca751e256de0a14a1e141b00fbf9b823994f5b3ab",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; fulloutput inspected"
+  },
+  {
+    "id": "shali-rare",
+    "path": "/art/merchant-shali-rare.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "a1f9c11fe44b7d1c10d4b9287e19be8e84d2644c0b1e765d44080510d4c3a363",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; full output inspected"
+  },
+  {
+    "id": "argun-rare",
+    "path": "/art/merchant-argun-rare.png",
+    "width": 1254,
+    "height": 1254,
+    "decodedBytes": 4717548,
+    "sha256": "8f3cbd56abb07e3a5b425d28e6b988a8ec4a50a9b79ddea850533213da26add6",
+    "visualQA": "Whole head visible, realistic period civilian clothing, no text/props, unique fictional face; full output inspected"
+  }
+]

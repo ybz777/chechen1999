@@ -1,0 +1,685 @@
+[
+  {
+    "id": "city-apartment",
+    "title": "Apartment behind a broken stair",
+    "image": "/art/city-apartment.png",
+    "sha256": "86c9a282fd793bcfa771d6b74d194878af3a15c38c959b7105071c3279c47c82",
+    "eligibleLocations": [
+      {
+        "city": "grozny",
+        "sites": [
+          "Apartment stairwell"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 3,
+    "choices": 7,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-basement",
+    "title": "Water beneath the basement steps",
+    "image": "/art/city-basement.png",
+    "sha256": "248d5a2297e53c5fed59ad4450fc836c094dcac602df46c36fc5fc6698428538",
+    "eligibleLocations": [
+      {
+        "city": "argun",
+        "sites": [
+          "Residential lane"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 3,
+    "choices": 7,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-workshop",
+    "title": "Drawers in an abandoned workshop",
+    "image": "/art/city-workshop.png",
+    "sha256": "d64c6766fa8a63d1f975313668d085e4e4e0088f00ec0eb69bc6f3c1a5a491b1",
+    "eligibleLocations": [
+      {
+        "city": "gudermes",
+        "sites": [
+          "Grain warehouse"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-store-room",
+    "title": "A sealed farm storeroom",
+    "image": "/art/city-store-room.png",
+    "sha256": "e5a5e8dbb4b17c58381ba97ecd5fe2ab40bfc80c76b9144104ce36f24564e445",
+    "eligibleLocations": [
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-store-room-return",
+    "title": "Return to the farm storeroom",
+    "image": "/art/city-store-room-return.png",
+    "sha256": "78729090c711bf2a8e5e8d9d0135a73a6750e24e0468cfd57cbeed76fd71ed6a",
+    "eligibleLocations": [
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 1,
+    "choices": 2,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-lada",
+    "title": "Personal luggage in a damaged Lada",
+    "image": "/art/city-lada.png",
+    "sha256": "a08e92446a6c3885176427c9baf43f19aed011d4e4de0afac00efa0c31c16247",
+    "eligibleLocations": [
+      {
+        "city": "achkhoy",
+        "sites": [
+          "Village shop"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-bundle",
+    "title": "A wrapped supply bundle",
+    "image": "/art/city-bundle.png",
+    "sha256": "4952bc46b745ded6a29608c43bdde9d61596d2db59516a25759721fec8352e9d",
+    "eligibleLocations": [
+      {
+        "city": "samashki",
+        "sites": [
+          "Forest edge"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 4,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-shop-owner",
+    "title": "The shop’s back room",
+    "image": "/art/city-shop-owner.png",
+    "sha256": "4d9fa73702f156ae90b477d9bce40dfb4e7fe4a014edb37e733284e2a5d299a3",
+    "eligibleLocations": [
+      {
+        "city": "shali",
+        "sites": [
+          "School shelter"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-cabinet",
+    "title": "An overlooked clinic cabinet",
+    "image": "/art/city-cabinet.png",
+    "sha256": "c07017b8bcaf5591f8606ece5b0269d6e4ef7ed1bb4324edf9979d1c1450c044",
+    "eligibleLocations": [
+      {
+        "city": "grozny",
+        "sites": [
+          "Hospital basement"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 4,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-checkpoint-office",
+    "title": "A deserted checkpoint office",
+    "image": "/art/city-checkpoint-office.png",
+    "sha256": "a465d0a8d2a130ebc7f329134bdd4f58f5dcf659dc42f87e78868e4bdead9bbc",
+    "eligibleLocations": [
+      {
+        "city": "chervlennaya",
+        "sites": [
+          "Road checkpoint"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-stash-lead",
+    "title": "A shepherd’s uncertain cache lead",
+    "image": "/art/city-stash-lead.png",
+    "sha256": "39bfe9bdc93c1e839510984c72be01152cd8be8aab193ed47f59f269e4e19fa4",
+    "eligibleLocations": [
+      {
+        "city": "vedeno",
+        "sites": [
+          "Mountain square",
+          "Ridge path"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-food-seller",
+    "title": "A traveling food cart",
+    "image": "/art/city-food-seller.png",
+    "sha256": "d7b09c46aa62c857baa0d1a6edb4088e58b766daba2970da62d0a522efc3e047",
+    "eligibleLocations": [
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      },
+      {
+        "city": "shelkovskaya",
+        "sites": [
+          "Farm depot",
+          "Village square"
+        ]
+      },
+      {
+        "city": "chervlennaya",
+        "sites": [
+          "Field barn"
+        ]
+      },
+      {
+        "city": "kurchaloy",
+        "sites": [
+          "Bakery"
+        ]
+      }
+    ],
+    "hours": [
+      8,
+      17
+    ],
+    "stages": 1,
+    "choices": 2,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-medical-seller",
+    "title": "A medical supplier at the dispensary",
+    "image": "/art/city-medical-seller.png",
+    "sha256": "062289d1800a2a88dd85685f545f6f1b4a2fb7b90ad46d212a95d48d2ef47379",
+    "eligibleLocations": [
+      {
+        "city": "grozny",
+        "sites": [
+          "Hospital basement"
+        ]
+      },
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      },
+      {
+        "city": "nazran",
+        "sites": [
+          "Medical room"
+        ]
+      }
+    ],
+    "hours": [
+      8,
+      18
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-clothing-seller",
+    "title": "Used coats beside the market gate",
+    "image": "/art/city-clothing-seller.png",
+    "sha256": "2f7ec2cb567d51c2ef5c6eed86601b92859ec4797ed5f098e6527e1ecfeee2ee",
+    "eligibleLocations": [
+      {
+        "city": "nazran",
+        "sites": [
+          "Market hall"
+        ]
+      },
+      {
+        "city": "slep",
+        "sites": [
+          "Bus depot"
+        ]
+      },
+      {
+        "city": "achkhoy",
+        "sites": [
+          "Village shop"
+        ]
+      },
+      {
+        "city": "kurchaloy",
+        "sites": [
+          "Bakery"
+        ]
+      },
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      }
+    ],
+    "hours": [
+      9,
+      17
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-surplus-seller",
+    "title": "A restricted surplus appointment",
+    "image": "/art/city-surplus-seller.png",
+    "sha256": "e9d5b9f954be44296892072148ac3b2186e0c0114a061a122ffa3ec47d17408d",
+    "eligibleLocations": [
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Road checkpoint",
+          "Farm store"
+        ]
+      },
+      {
+        "city": "chervlennaya",
+        "sites": [
+          "Road checkpoint"
+        ]
+      },
+      {
+        "city": "gudermes",
+        "sites": [
+          "Road checkpoint"
+        ]
+      }
+    ],
+    "hours": [
+      9,
+      17
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-arms-lead",
+    "title": "A guarded arms contact lead",
+    "image": "/art/city-arms-lead.png",
+    "sha256": "ad767feb19a41c19f4dd94516faa491b7f947f0a543b8bd0c1f699c629257080",
+    "eligibleLocations": [
+      {
+        "city": "grozny",
+        "sites": [
+          "Market courtyard"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-cargo-seller",
+    "title": "A merchant unloading crates",
+    "image": "/art/city-cargo-seller.png",
+    "sha256": "31b2da96f99947d6e697579f7db326b485d85c4fabcfbb3d8f63dd4a1d172454",
+    "eligibleLocations": [
+      {
+        "city": "gudermes",
+        "sites": [
+          "Grain warehouse",
+          "Market lane"
+        ]
+      },
+      {
+        "city": "argun",
+        "sites": [
+          "Factory yard"
+        ]
+      },
+      {
+        "city": "tolstoy",
+        "sites": [
+          "Farm store"
+        ]
+      }
+    ],
+    "hours": [
+      8,
+      18
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-bargain",
+    "title": "A low-priced winter bundle",
+    "image": "/art/city-bargain.png",
+    "sha256": "7539deb7394439e1dcb90945ade1ace721d04512e0959a56222fe84ec0a31570",
+    "eligibleLocations": [
+      {
+        "city": "shali",
+        "sites": [
+          "School shelter"
+        ]
+      },
+      {
+        "city": "argun",
+        "sites": [
+          "Factory yard"
+        ]
+      },
+      {
+        "city": "urus",
+        "sites": [
+          "Workshop",
+          "Courtyard well"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 3,
+    "choices": 6,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-family",
+    "title": "A family checking transport lists",
+    "image": "/art/city-family.png",
+    "sha256": "5ff571e001cc28b3bc141be89dd6fe751b17d6f3d07e2428951ac40f3ea3acca",
+    "eligibleLocations": [
+      {
+        "city": "nazran",
+        "sites": [
+          "Transport yard"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-mechanic",
+    "title": "A mechanic waiting for a hose fitting",
+    "image": "/art/city-mechanic.png",
+    "sha256": "06697d81da5522c9bab7e51f4fa6a060166acae95f5f5cdefb750ea4a26309b2",
+    "eligibleLocations": [
+      {
+        "city": "argun",
+        "sites": [
+          "Factory yard"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 1,
+    "choices": 3,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-wounded",
+    "title": "A wounded traveler by the medical room",
+    "image": "/art/city-wounded.png",
+    "sha256": "8aea4aa5e74c0ab19e5fb7264d346a187355cfd200a522509c3eb66b8c2ae8ca",
+    "eligibleLocations": [
+      {
+        "city": "shatoy",
+        "sites": [
+          "Medical room"
+        ]
+      },
+      {
+        "city": "vedeno",
+        "sites": [
+          "Medical room"
+        ]
+      },
+      {
+        "city": "itum",
+        "sites": [
+          "Medical room"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-courier",
+    "title": "Two accounts of the same road",
+    "image": "/art/city-courier.png",
+    "sha256": "791d7fc35bc85120df1e91e7a3fd477daec5fa62b6bacb48e6a6aa3917d00f40",
+    "eligibleLocations": [
+      {
+        "city": "urus",
+        "sites": [
+          "Courtyard well"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 5,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-guide",
+    "title": "A guide with an unverified shortcut",
+    "image": "/art/city-guide-v2.png",
+    "sha256": "ba885dea97e8e808e768091a2668f831f11146e75ded0bff49c05a90ec19cd72",
+    "eligibleLocations": [
+      {
+        "city": "nozhay",
+        "sites": [
+          "Pasture trail",
+          "Hill overlook"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 2,
+    "choices": 4,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-effects",
+    "title": "A satchel left at the relief desk",
+    "image": "/art/city-effects.png",
+    "sha256": "cf4f07804915b5f4f31fff8fc48c82a82e79650c6988f68b088b55c95b4f92b7",
+    "eligibleLocations": [
+      {
+        "city": "slep",
+        "sites": [
+          "Tent camp"
+        ]
+      }
+    ],
+    "hours": [
+      7,
+      19
+    ],
+    "stages": 1,
+    "choices": 2,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  },
+  {
+    "id": "city-night",
+    "title": "Movement by the river lane",
+    "image": "/art/city-night.png",
+    "sha256": "cb024ebc6e6aef8135e8a3b68414e71202de37bd0b5fac894c585aad03500fea",
+    "eligibleLocations": [
+      {
+        "city": "argun",
+        "sites": [
+          "Bridge approach"
+        ]
+      }
+    ],
+    "hours": [
+      19,
+      24
+    ],
+    "stages": 2,
+    "choices": 4,
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "imageType": "Fictional period-setting illustrative reconstruction",
+    "resolution": "Existing persistent event engine; seen only on final stage"
+  }
+]

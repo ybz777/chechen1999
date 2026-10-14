@@ -1,0 +1,83 @@
+{
+  "mapping": [
+    {
+      "id": "argun-provisions",
+      "path": "/art/npc-madina-v2.png",
+      "identity": "madina",
+      "reason": "Same named canonical trader"
+    },
+    {
+      "id": "gudermes-provisions",
+      "path": "/art/npc-madina-v2.png",
+      "identity": "madina",
+      "reason": "Same named canonical household trader; intentional repeat"
+    },
+    {
+      "id": "kheda",
+      "path": "/art/npc-kheda-v2.png",
+      "identity": "kheda",
+      "reason": "Same named canonical private specialist"
+    },
+    {
+      "id": "boris-roaming",
+      "path": "/art/npc-boris-v2.png",
+      "identity": "boris",
+      "reason": "Same named canonical traveling parts seller"
+    },
+    {
+      "id": "grozny-medical",
+      "path": "/art/npc-aisa.png",
+      "identity": "aisa",
+      "reason": "Grozny clinician at one local dispensary"
+    },
+    {
+      "id": "nazran-medical",
+      "path": "/art/npc-seda.png",
+      "identity": "seda",
+      "reason": "Nazran medic at one local dispensary"
+    },
+    {
+      "id": "shali-tools",
+      "path": "/art/npc-ruslan.png",
+      "identity": "ruslan",
+      "reason": "Shali mechanic at one repair workshop"
+    },
+    {
+      "id": "gudermes-tools",
+      "path": "/art/npc-musa-v2.png",
+      "identity": "musa",
+      "reason": "Gudermes radio repairer at one repair workshop"
+    },
+    {
+      "id": "achkhoy-provisions",
+      "path": "/art/npc-adam-v2.png",
+      "identity": "adam",
+      "reason": "Achkhoy farmer at one produce stall"
+    }
+  ],
+  "reservedPlayerFaces": 20,
+  "reservedNPC": [
+    "lev",
+    "umar",
+    "zara",
+    "timur",
+    "fatima",
+    "ilya",
+    "malik"
+  ],
+  "existingSceneFiles": [
+    "city-cargo-seller.png",
+    "city-clothing-seller.png",
+    "city-food-seller.png",
+    "city-medical-seller.png",
+    "city-surplus-seller.png",
+    "trader-boris.png",
+    "trader-musa.png",
+    "trader-zaira.png"
+  ],
+  "notes": [
+    "All8 existingtrader/city sellerimages are wide scenes, not close faceportraits. Preserve them for original encounters rather than treating them as new merchantface assets.",
+    "ReserveNPC identityface when reused; mapto onlyone appropriatebusiness except namedMadina two counters.",
+    "No ethnicity assigned from facial appearance; generated characters are fictional."
+  ]
+}

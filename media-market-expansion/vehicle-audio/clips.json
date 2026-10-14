@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sedan-start-rover",
+    "category": "petrol-sedan",
+    "role": "start",
+    "sourceId": 135505,
+    "start": 3,
+    "end": 5.6
+  },
+  {
+    "id": "sedan-accel-mercedes",
+    "category": "petrol-sedan",
+    "role": "acceleration",
+    "sourceId": 847175,
+    "start": 13,
+    "end": 16.5
+  },
+  {
+    "id": "sedan-cruise-rover",
+    "category": "petrol-sedan",
+    "role": "cruise",
+    "sourceId": 135505,
+    "start": 40,
+    "end": 52
+  },
+  {
+    "id": "sedan-cruise-compact",
+    "category": "petrol-sedan",
+    "role": "cruise",
+    "sourceId": 808203,
+    "start": 70,
+    "end": 82
+  },
+  {
+    "id": "sedan-cruise-mercedes",
+    "category": "petrol-sedan",
+    "role": "cruise",
+    "sourceId": 847175,
+    "start": 55,
+    "end": 67
+  },
+  {
+    "id": "utility-start-saturn",
+    "category": "petrol-utility",
+    "role": "start",
+    "sourceId": 405322,
+    "start": 0.08,
+    "end": 1.8
+  },
+  {
+    "id": "utility-accel-rover",
+    "category": "petrol-utility",
+    "role": "acceleration",
+    "sourceId": 135505,
+    "start": 13,
+    "end": 16.6
+  },
+  {
+    "id": "utility-cruise-saturn",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 405322,
+    "start": 3.2,
+    "end": 9.2
+  },
+  {
+    "id": "utility-cruise-rover",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 135505,
+    "start": 82,
+    "end": 94
+  },
+  {
+    "id": "utility-cruise-compact",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 425158,
+    "start": 4,
+    "end": 9.5
+  },
+  {
+    "id": "utility-v8-start-f150",
+    "category": "petrol-utility",
+    "role": "start",
+    "sourceId": 610773,
+    "start": 0.3,
+    "end": 2.9
+  },
+  {
+    "id": "utility-v8-accel-range",
+    "category": "petrol-utility",
+    "role": "acceleration",
+    "sourceId": 203963,
+    "start": 0.8,
+    "end": 3.4
+  },
+  {
+    "id": "utility-v8-cruise-f150",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 610773,
+    "start": 30,
+    "end": 42
+  },
+  {
+    "id": "utility-v8-cruise-range",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 203963,
+    "start": 3.1,
+    "end": 6.05
+  },
+  {
+    "id": "utility-v8-cruise-caprice",
+    "category": "petrol-utility",
+    "role": "cruise",
+    "sourceId": 391671,
+    "start": 5,
+    "end": 17
+  },
+  {
+    "id": "diesel-start-ford",
+    "category": "diesel-armored",
+    "role": "start",
+    "sourceId": 435656,
+    "start": 1.65,
+    "end": 4.5
+  },
+  {
+    "id": "diesel-accel-dodge",
+    "category": "diesel-armored",
+    "role": "acceleration",
+    "sourceId": 478134,
+    "start": 0.6,
+    "end": 4.2
+  },
+  {
+    "id": "diesel-cruise-ford",
+    "category": "diesel-armored",
+    "role": "cruise",
+    "sourceId": 435656,
+    "start": 8,
+    "end": 20
+  },
+  {
+    "id": "diesel-cruise-truck",
+    "category": "diesel-armored",
+    "role": "cruise",
+    "sourceId": 128160,
+    "start": 5,
+    "end": 17
+  },
+  {
+    "id": "diesel-cruise-dodge",
+    "category": "diesel-armored",
+    "role": "cruise",
+    "sourceId": 478130,
+    "start": 0.6,
+    "end": 8.2
+  }
+]

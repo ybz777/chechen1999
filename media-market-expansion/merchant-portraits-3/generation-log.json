@@ -1,0 +1,226 @@
+[
+  {
+    "i": 0,
+    "id": "vedeno-rare",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-b086556b-fe96-481a-bd04-f8228a4b3ab8.png",
+    "filename": "merchant-vedeno-rare.png",
+    "verified": true
+  },
+  {
+    "i": 1,
+    "id": "grozny-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-bfd35afb-92e6-4142-8bd9-edec86d74dbe.png",
+    "filename": "merchant-grozny-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 2,
+    "id": "grozny-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-a4b800fa-ccad-4b27-a2a0-c909bffbbe3e.png",
+    "filename": "merchant-grozny-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 3,
+    "id": "argun-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-ccc4429a-b254-4306-8c4b-e44b9f2b9458.png",
+    "filename": "merchant-argun-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 4,
+    "id": "argun-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-57b6dba9-4bd1-4487-bd50-3f59ff0236b3.png",
+    "filename": "merchant-argun-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 5,
+    "id": "gudermes-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-12af98a7-f729-419f-8278-92ffc3ecbb0c.png",
+    "filename": "merchant-gudermes-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 6,
+    "id": "gudermes-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-0cfc516d-caaf-415c-be33-8c2da713fdf1.png",
+    "filename": "merchant-gudermes-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 7,
+    "id": "shali-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-f9aac663-4cd7-4e86-9025-a1bea39d5495.png",
+    "filename": "merchant-shali-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 8,
+    "id": "shali-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-5110fe77-fba9-4297-b2bb-0865364d74f6.png",
+    "filename": "merchant-shali-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 9,
+    "id": "urus-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-893828bd-4521-4889-9438-033e11e4c3c1.png",
+    "filename": "merchant-urus-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 10,
+    "id": "urus-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-0eb69618-f081-4328-b639-a82a2eb39bf4.png",
+    "filename": "merchant-urus-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 11,
+    "id": "achkhoy-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-0d012d61-cd3c-4812-a718-a36daaf612b3.png",
+    "filename": "merchant-achkhoy-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 12,
+    "id": "achkhoy-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-616b38b1-bab3-464f-a4b2-8f353332b7b5.png",
+    "filename": "merchant-achkhoy-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 13,
+    "id": "slep-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-be6f9414-cd46-407f-a9a3-3b2d9fdb9a06.png",
+    "filename": "merchant-slep-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 14,
+    "id": "slep-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-18536507-4a5d-4433-87e6-7b57f4ccf671.png",
+    "filename": "merchant-slep-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 15,
+    "id": "nazran-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-3ac306d4-891c-43df-92bf-54cad82e8e25.png",
+    "filename": "merchant-nazran-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 16,
+    "id": "nazran-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-f658cdd2-7d8f-4dae-9dc6-e926fddd9810.png",
+    "filename": "merchant-nazran-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 17,
+    "id": "tolstoy-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-601980ff-d5f6-4932-8ee5-5585efa33730.png",
+    "filename": "merchant-tolstoy-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 18,
+    "id": "tolstoy-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-02ae887c-472d-4d12-b9bf-7b55694b2c70.png",
+    "filename": "merchant-tolstoy-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 19,
+    "id": "chervlennaya-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-1504682f-548d-4305-a172-2fa7191c7103.png",
+    "filename": "merchant-chervlennaya-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 20,
+    "id": "chervlennaya-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-95c69c5f-3e5a-4404-bfbc-3e7fb1f78147.png",
+    "filename": "merchant-chervlennaya-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 21,
+    "id": "shelkovskaya-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-a20049f6-d47b-4bd7-a96d-adf2ff6c72f6.png",
+    "filename": "merchant-shelkovskaya-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 22,
+    "id": "shelkovskaya-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-2f62df06-9a7a-4a38-a775-4390c163fed6.png",
+    "filename": "merchant-shelkovskaya-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 23,
+    "id": "kurchaloy-fuel",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-88528f21-87ce-465d-9e9c-f60d540bcfde.png",
+    "filename": "merchant-kurchaloy-fuel.png",
+    "verified": true
+  },
+  {
+    "i": 24,
+    "id": "kurchaloy-vehicles",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-67158fe3-0a9b-473f-8652-de791fd52b29.png",
+    "filename": "merchant-kurchaloy-vehicles.png",
+    "verified": true
+  },
+  {
+    "i": 25,
+    "id": "roaming-provisions",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-846d7d07-41c1-43e1-bcea-18483562d6c9.png",
+    "filename": "merchant-roaming-provisions.png",
+    "verified": true
+  },
+  {
+    "i": 26,
+    "id": "roaming-clothing",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-f1098323-8a8c-484b-bede-f8c8c1a47cef.png",
+    "filename": "merchant-roaming-clothing.png",
+    "verified": true
+  },
+  {
+    "i": 27,
+    "id": "city-food",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-eedee1be-773b-4876-91c3-4272105acba4.png",
+    "filename": "merchant-city-food.png",
+    "verified": true
+  },
+  {
+    "i": 28,
+    "id": "city-medical",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-e83fcaa2-864c-497d-8fad-229b52399060.png",
+    "filename": "merchant-city-medical.png",
+    "verified": true
+  },
+  {
+    "i": 29,
+    "id": "city-clothing",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-eb51f8b0-d393-4fac-8a75-b65e35823ff8.png",
+    "filename": "merchant-city-clothing.png",
+    "verified": true
+  },
+  {
+    "i": 30,
+    "id": "city-surplus",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-da3697ce-455d-4280-821b-ad2e5aa0c52b.png",
+    "filename": "merchant-city-surplus.png",
+    "verified": true
+  },
+  {
+    "i": 31,
+    "id": "city-cargo",
+    "path": "C:\\Users\\aaron\\.codex\\generated_images\\01a137fc-fc10-71d1-b927-8b5b84f26fd0\\exec-34d2d3e6-5578-4312-9b34-e6a8062a5d37.png",
+    "filename": "merchant-city-cargo.png",
+    "verified": true
+  }
+]

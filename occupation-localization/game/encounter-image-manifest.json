@@ -1,0 +1,9211 @@
+[
+  {
+    "id": "patrol",
+    "title": "Federal foot patrol",
+    "archetype": "patrol",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-patrol.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "patrol-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "patrol-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "patrol-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "patrol-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "patrol-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "convoy",
+    "title": "Escorted military convoy",
+    "archetype": "patrol",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-convoy.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "convoy-ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ]
+        ]
+      },
+      {
+        "id": "convoy-ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ]
+        ]
+      },
+      {
+        "id": "convoy-ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "convoy-ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "convoy-field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "convoy-field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "convoy-field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "convoy-clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "convoy-clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "convoy-clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "convoy-medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "convoy-medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "convoy-medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "convoy-medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "convoy-mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "convoy-mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "convoy-mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "convoy-mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "convoy-mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "logistics",
+    "title": "Military supply truck",
+    "archetype": "supply",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-logistics.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "logistics-ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ]
+        ]
+      },
+      {
+        "id": "logistics-ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ]
+        ]
+      },
+      {
+        "id": "logistics-ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "logistics-ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "logistics-field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "logistics-field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "logistics-field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "logistics-clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "logistics-clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "logistics-clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "logistics-medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "logistics-medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "logistics-medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "logistics-medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "logistics-mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "logistics-mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "logistics-mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "logistics-mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "logistics-mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "courier",
+    "title": "Armed woodland couriers",
+    "archetype": "patrol",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-courier.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "courier-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "courier-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "courier-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "courier-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "courier-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "local-post",
+    "title": "Local guarded transport",
+    "archetype": "patrol",
+    "platform": "car",
+    "year": 2000,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-local-post.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "local-post-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "local-post-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "local-post-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "local-post-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "local-post-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "produce",
+    "title": "Civilian produce truck",
+    "archetype": "cargo",
+    "platform": "truck",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-produce.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "produce-produce-0",
+        "name": "Market produce · load 1",
+        "goods": [
+          [
+            "potatoes",
+            12
+          ],
+          [
+            "cabbage",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-produce-1",
+        "name": "Market produce · load 2",
+        "goods": [
+          [
+            "carrots",
+            12
+          ],
+          [
+            "onions",
+            10
+          ],
+          [
+            "potatoes",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-produce-2",
+        "name": "Market produce · load 3",
+        "goods": [
+          [
+            "cabbage",
+            8
+          ],
+          [
+            "onions",
+            12
+          ],
+          [
+            "rice",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "produce-produce-3",
+        "name": "Market produce · load 4",
+        "goods": [
+          [
+            "potatoes",
+            10
+          ],
+          [
+            "carrots",
+            8
+          ],
+          [
+            "bread",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "produce-produce-4",
+        "name": "Market produce · load 5",
+        "goods": [
+          [
+            "onions",
+            10
+          ],
+          [
+            "cabbage",
+            5
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commercial",
+    "title": "Commercial transport",
+    "archetype": "cargo",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-commercial.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "commercial-0",
+        "name": "food delivery",
+        "goods": [
+          [
+            "potatoes",
+            6
+          ],
+          [
+            "cabbage",
+            3
+          ],
+          [
+            "bread",
+            3
+          ],
+          [
+            "rice",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "commercial-1",
+        "name": "household delivery",
+        "goods": [
+          [
+            "blanket",
+            3
+          ],
+          [
+            "soap",
+            4
+          ],
+          [
+            "cloth",
+            3
+          ],
+          [
+            "pot",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "commercial-2",
+        "name": "construction load",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "scrap",
+            4
+          ],
+          [
+            "rope",
+            2
+          ],
+          [
+            "wire",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "commercial-3",
+        "name": "fuel and workshop load",
+        "goods": [
+          [
+            "fuel",
+            5
+          ],
+          [
+            "spares",
+            3
+          ],
+          [
+            "battery",
+            1
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "commercial-4",
+        "name": "clinic consignment",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "antibiotic",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "travelers",
+    "title": "Displaced travelers",
+    "archetype": "displaced",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-travelers.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "travelers-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "travelers-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "travelers-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "travelers-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "travelers-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "caravan",
+    "title": "Merchant caravan",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-caravan.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "caravan-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "caravan-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "caravan-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "caravan-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "caravan-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smuggler",
+    "title": "Concealed cargo transport",
+    "archetype": "patrol",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-smuggler.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "smuggler-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "smuggler-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "smuggler-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "smuggler-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "smuggler-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medical",
+    "title": "Civilian medical transport",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-medical.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "medical-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "medical-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "medical-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "medical-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "medical-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bus",
+    "title": "Ordinary passenger bus",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-bus.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bus-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bus-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bus-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bus-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bus-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "private-car",
+    "title": "Private civilian vehicle",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-private-car.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "private-car-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "private-car-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "private-car-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "private-car-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "private-car-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-delivery",
+    "title": "Bakery delivery van",
+    "archetype": "cargo",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-food-delivery.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "food-delivery-0",
+        "name": "market vegetables",
+        "goods": [
+          [
+            "potatoes",
+            6
+          ],
+          [
+            "cabbage",
+            3
+          ],
+          [
+            "carrots",
+            3
+          ],
+          [
+            "onions",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "food-delivery-1",
+        "name": "bakery delivery",
+        "goods": [
+          [
+            "bread",
+            6
+          ],
+          [
+            "rye",
+            3
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "wafers",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "food-delivery-2",
+        "name": "winter staples",
+        "goods": [
+          [
+            "rice",
+            4
+          ],
+          [
+            "sugar",
+            3
+          ],
+          [
+            "tea",
+            2
+          ],
+          [
+            "tin",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "food-delivery-3",
+        "name": "dairy and eggs",
+        "goods": [
+          [
+            "eggs",
+            4
+          ],
+          [
+            "kefir",
+            3
+          ],
+          [
+            "condensed-milk",
+            2
+          ],
+          [
+            "bread",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "food-delivery-4",
+        "name": "preserved food",
+        "goods": [
+          [
+            "fish-tin",
+            4
+          ],
+          [
+            "pickle",
+            3
+          ],
+          [
+            "condensed-milk",
+            2
+          ],
+          [
+            "chocolate",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fuel-tanker",
+    "title": "Civilian heating-fuel tanker",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-fuel-tanker.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "fuel-tanker-fuel-0",
+        "name": "Fuel and transport supplies · load 1",
+        "goods": [
+          [
+            "fuel",
+            22
+          ],
+          [
+            "spares",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "fuel-tanker-fuel-1",
+        "name": "Fuel and transport supplies · load 2",
+        "goods": [
+          [
+            "fuel",
+            16
+          ],
+          [
+            "cloth",
+            8
+          ],
+          [
+            "wire",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "fuel-tanker-fuel-2",
+        "name": "Fuel and transport supplies · load 3",
+        "goods": [
+          [
+            "fuel",
+            28
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "fuel-tanker-fuel-3",
+        "name": "Fuel and transport supplies · load 4",
+        "goods": [
+          [
+            "fuel",
+            18
+          ],
+          [
+            "battery",
+            5
+          ],
+          [
+            "rope",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "fuel-tanker-fuel-4",
+        "name": "Fuel and transport supplies · load 5",
+        "goods": [
+          [
+            "fuel",
+            24
+          ],
+          [
+            "soap",
+            4
+          ],
+          [
+            "cloth",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tool-transport",
+    "title": "Construction supply truck",
+    "archetype": "cargo",
+    "platform": "truck",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-tool-transport.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "tool-transport-tools-0",
+        "name": "Tools and vehicle supplies · load 1",
+        "goods": [
+          [
+            "toolkit",
+            2
+          ],
+          [
+            "spares",
+            6
+          ],
+          [
+            "wire",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "tool-transport-tools-1",
+        "name": "Tools and vehicle supplies · load 2",
+        "goods": [
+          [
+            "scrap",
+            14
+          ],
+          [
+            "rope",
+            4
+          ],
+          [
+            "fuel",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "tool-transport-tools-2",
+        "name": "Tools and vehicle supplies · load 3",
+        "goods": [
+          [
+            "spares",
+            8
+          ],
+          [
+            "wire",
+            10
+          ],
+          [
+            "cloth",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "tool-transport-tools-3",
+        "name": "Tools and vehicle supplies · load 4",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "fuel",
+            8
+          ],
+          [
+            "battery",
+            6
+          ],
+          [
+            "spares",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "tool-transport-tools-4",
+        "name": "Tools and vehicle supplies · load 5",
+        "goods": [
+          [
+            "scrap",
+            10
+          ],
+          [
+            "spares",
+            5
+          ],
+          [
+            "rope",
+            3
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "livestock",
+    "title": "Shepherd household",
+    "archetype": "personal",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-livestock.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "livestock-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "livestock-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "livestock-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "livestock-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "livestock-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "repair-crew",
+    "title": "Roadside utility crew",
+    "archetype": "personal",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-repair-crew.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "repair-crew-0",
+        "name": "carpenters",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "rope",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "bread",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "repair-crew-1",
+        "name": "electrical workers",
+        "goods": [
+          [
+            "wire",
+            4
+          ],
+          [
+            "battery",
+            1
+          ],
+          [
+            "torch",
+            1
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "repair-crew-2",
+        "name": "mechanics",
+        "goods": [
+          [
+            "spares",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "gloves",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "repair-crew-3",
+        "name": "building repair crew",
+        "goods": [
+          [
+            "scrap",
+            4
+          ],
+          [
+            "rope",
+            2
+          ],
+          [
+            "work-coat",
+            1
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "repair-crew-4",
+        "name": "utility first aid",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "bandage",
+            3
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "bread",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-car",
+    "title": "Family sedan with belongings",
+    "archetype": "displaced",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-family-car-v2.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "family-car-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "family-car-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "family-car-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "family-car-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "family-car-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civilian-van",
+    "title": "Small civilian van",
+    "archetype": "van",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-civilian-van.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "civilian-van-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-van-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-van-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-van-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-van-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "refugee-vehicle",
+    "title": "Displaced household transport",
+    "archetype": "displaced",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-refugee-vehicle.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "refugee-vehicle-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "refugee-vehicle-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "refugee-vehicle-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "refugee-vehicle-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "refugee-vehicle-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "single-traveler",
+    "title": "Individual traveler",
+    "archetype": "individual",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-single-traveler.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "single-traveler-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "single-traveler-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "single-traveler-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "single-traveler-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "single-traveler-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civilian-group",
+    "title": "Neighbors on the road",
+    "archetype": "civilian-group",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-civilian-group-v2.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "civilian-group-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-group-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-group-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-group-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "civilian-group-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shelter-family",
+    "title": "Family seeking shelter",
+    "archetype": "displaced",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-shelter-family.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "shelter-family-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "shelter-family-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "shelter-family-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "shelter-family-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "shelter-family-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workers",
+    "title": "Local workers",
+    "archetype": "workers",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-workers.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "workers-0",
+        "name": "carpenters",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "rope",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "bread",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "workers-1",
+        "name": "electrical workers",
+        "goods": [
+          [
+            "wire",
+            4
+          ],
+          [
+            "battery",
+            1
+          ],
+          [
+            "torch",
+            1
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "workers-2",
+        "name": "mechanics",
+        "goods": [
+          [
+            "spares",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "gloves",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "workers-3",
+        "name": "building repair crew",
+        "goods": [
+          [
+            "scrap",
+            4
+          ],
+          [
+            "rope",
+            2
+          ],
+          [
+            "work-coat",
+            1
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "workers-4",
+        "name": "utility first aid",
+        "goods": [
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "bandage",
+            3
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "bread",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "messenger",
+    "title": "Civilian messenger",
+    "archetype": "messenger",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-messenger.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "messenger-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "messenger-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "messenger-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "messenger-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "messenger-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wounded-traveler",
+    "title": "Injured person seeking aid",
+    "archetype": "wounded",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-wounded-traveler.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "wounded-traveler-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "wounded-traveler-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "wounded-traveler-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "wounded-traveler-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "wounded-traveler-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foot-trader",
+    "title": "Trader with a handcart",
+    "archetype": "trader",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-foot-trader.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "foot-trader-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "foot-trader-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "foot-trader-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "foot-trader-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "foot-trader-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "displaced-group",
+    "title": "Displaced people on foot",
+    "archetype": "displaced",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-displaced-group.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "displaced-group-0",
+        "name": "travel belongings",
+        "goods": [
+          [
+            "bread",
+            2
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ],
+          [
+            "shirt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "displaced-group-1",
+        "name": "winter household",
+        "goods": [
+          [
+            "blanket",
+            1
+          ],
+          [
+            "gloves",
+            1
+          ],
+          [
+            "padded-jacket",
+            1
+          ],
+          [
+            "tea",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "displaced-group-2",
+        "name": "medicine parcel",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "gauze",
+            2
+          ],
+          [
+            "water",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "displaced-group-3",
+        "name": "barter possessions",
+        "goods": [
+          [
+            "watch",
+            1
+          ],
+          [
+            "soap",
+            2
+          ],
+          [
+            "cloth",
+            2
+          ],
+          [
+            "letter",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "displaced-group-4",
+        "name": "food parcel",
+        "goods": [
+          [
+            "fish-tin",
+            2
+          ],
+          [
+            "rye",
+            2
+          ],
+          [
+            "condensed-milk",
+            1
+          ],
+          [
+            "sugar",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "infantry-large",
+    "title": "Larger infantry patrol",
+    "archetype": "large-patrol",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-infantry-large.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "infantry-large-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "infantry-large-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "infantry-large-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "infantry-large-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "infantry-large-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "checkpoint-group",
+    "title": "Checkpoint vehicle detail",
+    "archetype": "checkpoint",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-checkpoint-group.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "checkpoint-group-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "checkpoint-group-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "checkpoint-group-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "checkpoint-group-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "checkpoint-group-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ammo-transport",
+    "title": "Ammunition transport",
+    "archetype": "supply",
+    "platform": "truck",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-ammo-transport.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "ammo-transport-ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "ammo-transport-mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "military-medical",
+    "title": "Military evacuation van",
+    "archetype": "military-medical",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-military-medical.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "military-medical-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "military-medical-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "military-medical-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "military-medical-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "military-medical-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "military-escort",
+    "title": "Transport escort on foot",
+    "archetype": "escort",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-military-escort.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "military-escort-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "military-escort-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "military-escort-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "military-escort-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "military-escort-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light-armed",
+    "title": "Light vehicle with armed passengers",
+    "archetype": "light-armed",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-light-armed.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "light-armed-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "light-armed-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "light-armed-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "light-armed-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "light-armed-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recon-patrol",
+    "title": "Reconnaissance patrol",
+    "archetype": "recon",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-recon-patrol.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "recon-patrol-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "recon-patrol-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "recon-patrol-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "recon-patrol-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "recon-patrol-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "irregular-group",
+    "title": "Irregular armed group",
+    "archetype": "irregular",
+    "platform": "foot",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-irregular-group.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "irregular-group-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "irregular-group-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "irregular-group-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "irregular-group-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "irregular-group-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "federal-section",
+    "title": "Federal troops changing posts",
+    "archetype": "federal",
+    "platform": "truck",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-federal-section.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "federal-section-ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "federal-section-mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bmp1",
+    "title": "BMP-1 escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-bmp1.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bmp1-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp1-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp1-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp1-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bmp1-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bmp2",
+    "title": "BMP-2 escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-bmp2.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bmp2-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp2-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp2-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp2-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bmp2-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mtlb",
+    "title": "MT-LB escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-mtlb.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "mtlb-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "mtlb-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "mtlb-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "mtlb-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "mtlb-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btr60",
+    "title": "BTR-60 escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-btr60.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "btr60-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr60-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr60-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr60-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "btr60-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btr80",
+    "title": "BTR-80 escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-btr80.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "btr80-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "btr80-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btr80a",
+    "title": "BTR-80A escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-btr80a.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "btr80a-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80a-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80a-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr80a-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "btr80a-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bmp3",
+    "title": "BMP-3 escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-bmp3.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bmp3-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp3-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp3-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "bmp3-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bmp3-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "btr82a",
+    "title": "BTR-82A escorted repositioning",
+    "archetype": "armored",
+    "platform": "armored",
+    "year": 2013,
+    "until": 2100,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-btr82a.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "btr82a-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr82a-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr82a-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "btr82a-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "btr82a-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s4",
+    "title": "2S4 Tyulpan escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-2s4.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s4-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s4-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s4-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s4-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s4-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s1",
+    "title": "2S1 Gvozdika escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-2s1.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s1-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s1-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s1-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s1-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s1-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s3",
+    "title": "2S3 Akatsiya escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-2s3.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s3-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s3-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s3-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s3-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s3-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s19",
+    "title": "2S19 Msta-S escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-2s19.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s19-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s19-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s19-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s19-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s19-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s7",
+    "title": "2S7 Pion escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-2s7-v2.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s7-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s7-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2s7m",
+    "title": "2S7M Malka escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-2s7m.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "2s7m-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "2s7m-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7m-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7m-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "2s7m-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bm21",
+    "title": "BM-21 Grad escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-bm21.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bm21-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "bm21-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm21-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm21-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm21-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bm27",
+    "title": "BM-27 Uragan escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-bm27.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bm27-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "bm27-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm27-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm27-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm27-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bm30",
+    "title": "BM-30 Smerch escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-bm30.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "bm30-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "bm30-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm30-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm30-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "bm30-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tos1a",
+    "title": "TOS-1A Solntsepyok escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 2003,
+    "until": 2009,
+    "normalSpawn": false,
+    "historicalVerification": "Service date alone does not establish regional deployment. Excluded from normal spawning pending stronger scenario evidence.",
+    "image": "/art/traffic-tos1a.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "tos1a-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "tos1a-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "tos1a-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "tos1a-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "tos1a-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shilka",
+    "title": "ZSU-23-4 Shilka escorted repositioning",
+    "archetype": "artillery",
+    "platform": "artillery",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Period system; location restricted, rare fictional movement",
+    "image": "/art/traffic-shilka.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "shilka-0",
+        "name": "rifle ammunition",
+        "goods": [
+          [
+            "545",
+            60
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "shilka-1",
+        "name": "food and field stores",
+        "goods": [
+          [
+            "ration",
+            6
+          ],
+          [
+            "water",
+            4
+          ],
+          [
+            "hardtack",
+            4
+          ],
+          [
+            "blanket",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "shilka-2",
+        "name": "workshop spares",
+        "goods": [
+          [
+            "spares",
+            4
+          ],
+          [
+            "fuel",
+            3
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "wire",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "shilka-3",
+        "name": "medical resupply",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "bandage",
+            6
+          ],
+          [
+            "gauze",
+            4
+          ],
+          [
+            "antibiotic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "shilka-4",
+        "name": "support ammunition",
+        "goods": [
+          [
+            "762r",
+            60
+          ],
+          [
+            "rgd5",
+            2
+          ],
+          [
+            "papers",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kamaz-supply",
+    "title": "KamAZ military supply truck",
+    "archetype": "supply",
+    "platform": "truck",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-kamaz-supply.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "kamaz-supply-ammunition-0",
+        "name": "Ammunition crates · load 1",
+        "goods": [
+          [
+            "545",
+            240
+          ],
+          [
+            "762r",
+            60
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-ammunition-1",
+        "name": "Ammunition crates · load 2",
+        "goods": [
+          [
+            "762x39",
+            180
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-ammunition-2",
+        "name": "Ammunition crates · load 3",
+        "goods": [
+          [
+            "545",
+            160
+          ],
+          [
+            "762r",
+            100
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-ammunition-3",
+        "name": "Ammunition crates · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "9x18",
+            80
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-ammunition-4",
+        "name": "Ammunition crates · load 5",
+        "goods": [
+          [
+            "762x39",
+            160
+          ],
+          [
+            "762r",
+            80
+          ],
+          [
+            "ration",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-field-food-0",
+        "name": "Field ration delivery · load 1",
+        "goods": [
+          [
+            "ration",
+            14
+          ],
+          [
+            "water",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-field-food-1",
+        "name": "Field ration delivery · load 2",
+        "goods": [
+          [
+            "tin",
+            12
+          ],
+          [
+            "ration",
+            8
+          ],
+          [
+            "tea",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-field-food-2",
+        "name": "Field ration delivery · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "bread",
+            8
+          ],
+          [
+            "sugar",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-field-food-3",
+        "name": "Field ration delivery · load 4",
+        "goods": [
+          [
+            "tin",
+            16
+          ],
+          [
+            "water",
+            10
+          ],
+          [
+            "matches",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-field-food-4",
+        "name": "Field ration delivery · load 5",
+        "goods": [
+          [
+            "ration",
+            12
+          ],
+          [
+            "tin",
+            6
+          ],
+          [
+            "soap",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-clothing-0",
+        "name": "Clothing and field equipment · load 1",
+        "goods": [
+          [
+            "flora",
+            4
+          ],
+          [
+            "boots",
+            4
+          ],
+          [
+            "bag",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-clothing-1",
+        "name": "Clothing and field equipment · load 2",
+        "goods": [
+          [
+            "afghanka",
+            3
+          ],
+          [
+            "scarf",
+            6
+          ],
+          [
+            "blanket",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-clothing-2",
+        "name": "Clothing and field equipment · load 3",
+        "goods": [
+          [
+            "flora",
+            2
+          ],
+          [
+            "bag",
+            5
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-clothing-3",
+        "name": "Clothing and field equipment · load 4",
+        "goods": [
+          [
+            "afghanka",
+            4
+          ],
+          [
+            "boots",
+            6
+          ],
+          [
+            "soap",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-clothing-4",
+        "name": "Clothing and field equipment · load 5",
+        "goods": [
+          [
+            "blanket",
+            6
+          ],
+          [
+            "scarf",
+            5
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "flora",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-medical-0",
+        "name": "Medical delivery · load 1",
+        "goods": [
+          [
+            "bandage",
+            16
+          ],
+          [
+            "gauze",
+            12
+          ],
+          [
+            "medkit",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-medical-1",
+        "name": "Medical delivery · load 2",
+        "goods": [
+          [
+            "medkit",
+            4
+          ],
+          [
+            "antibiotic",
+            3
+          ],
+          [
+            "splint",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-medical-2",
+        "name": "Medical delivery · load 3",
+        "goods": [
+          [
+            "gauze",
+            18
+          ],
+          [
+            "bandage",
+            12
+          ],
+          [
+            "painkiller",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-medical-3",
+        "name": "Medical delivery · load 4",
+        "goods": [
+          [
+            "bandage",
+            14
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "medkit",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-medical-4",
+        "name": "Medical delivery · load 5",
+        "goods": [
+          [
+            "antibiotic",
+            4
+          ],
+          [
+            "painkiller",
+            6
+          ],
+          [
+            "splint",
+            3
+          ],
+          [
+            "gauze",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-mixed-military-0",
+        "name": "Mixed field logistics · load 1",
+        "goods": [
+          [
+            "ration",
+            8
+          ],
+          [
+            "545",
+            80
+          ],
+          [
+            "flora",
+            2
+          ],
+          [
+            "spares",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-mixed-military-1",
+        "name": "Mixed field logistics · load 2",
+        "goods": [
+          [
+            "762x39",
+            90
+          ],
+          [
+            "bandage",
+            8
+          ],
+          [
+            "boots",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-mixed-military-2",
+        "name": "Mixed field logistics · load 3",
+        "goods": [
+          [
+            "ration",
+            10
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "toolkit",
+            1
+          ],
+          [
+            "cloth",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-mixed-military-3",
+        "name": "Mixed field logistics · load 4",
+        "goods": [
+          [
+            "545",
+            120
+          ],
+          [
+            "bag",
+            2
+          ],
+          [
+            "tin",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "kamaz-supply-mixed-military-4",
+        "name": "Mixed field logistics · load 5",
+        "goods": [
+          [
+            "medkit",
+            2
+          ],
+          [
+            "afghanka",
+            2
+          ],
+          [
+            "fuel",
+            5
+          ],
+          [
+            "ration",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "command-uaz",
+    "title": "Command vehicle detail",
+    "archetype": "command",
+    "platform": "car",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-command-uaz.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "command-uaz-0",
+        "name": "rifle section",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            30
+          ],
+          [
+            "ration",
+            2
+          ],
+          [
+            "water",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "command-uaz-1",
+        "name": "vehicle crew",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "command-uaz-2",
+        "name": "medical detail",
+        "goods": [
+          [
+            "ak74",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "medkit",
+            1
+          ],
+          [
+            "bandage",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "command-uaz-3",
+        "name": "field workshop",
+        "goods": [
+          [
+            "akm",
+            1
+          ],
+          [
+            "762x39",
+            20
+          ],
+          [
+            "spares",
+            2
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "command-uaz-4",
+        "name": "support gunner",
+        "goods": [
+          [
+            "pkm",
+            1
+          ],
+          [
+            "762r",
+            30
+          ],
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abandoned-bmp",
+    "title": "Abandoned BMP-1 roadside recovery",
+    "archetype": "abandoned",
+    "platform": "armored",
+    "year": 1999,
+    "until": 2009,
+    "normalSpawn": true,
+    "historicalVerification": "Fictionalized encounter; no claim of precise unit deployment",
+    "image": "/art/traffic-abandoned-bmp.png",
+    "imageType": "Generated illustrative reconstruction, not historical photograph",
+    "license": "Original project/generated game asset; no third-party stock-photo license or CC0 claim",
+    "exists": true,
+    "variants": [
+      {
+        "id": "abandoned-bmp-0",
+        "name": "driver kit",
+        "goods": [
+          [
+            "pm",
+            1
+          ],
+          [
+            "9x18",
+            8
+          ],
+          [
+            "water",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "abandoned-bmp-1",
+        "name": "crew field stores",
+        "goods": [
+          [
+            "ration",
+            3
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "blanket",
+            1
+          ],
+          [
+            "flora",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "abandoned-bmp-2",
+        "name": "radio operator",
+        "goods": [
+          [
+            "radio",
+            1
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "papers",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "abandoned-bmp-3",
+        "name": "crew medical bag",
+        "goods": [
+          [
+            "bandage",
+            3
+          ],
+          [
+            "painkiller",
+            1
+          ],
+          [
+            "water",
+            2
+          ],
+          [
+            "gauze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "abandoned-bmp-4",
+        "name": "carbine allocation",
+        "goods": [
+          [
+            "aks74u",
+            1
+          ],
+          [
+            "545",
+            20
+          ],
+          [
+            "toolkit",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foreign-volunteers",
+    "category": "traffic",
+    "path": "/art/traffic-foreign-volunteers.png",
+    "status": "installed",
+    "sha256": "70323fe08f7f1ba4b1beec068fb3eb3186ff266bde98631837d55f2df270591e",
+    "bytes": 3349036,
+    "width": 1536,
+    "height": 1024,
+    "provenance": "Original built-in image generation; fictional game artwork",
+    "source": "https://www.hrw.org/reports/2000/russia_chechnya2/Rusch004-02.htm",
+    "license": "Project-generated artwork; no third-party photo redistributed",
+    "prompt": "Use case: historical-scene. Original fictional realistic cinematic survival-game artwork for Chechnya in late autumn 1999, 1536x1024 landscape 3:2. A cautious roadside discussion with a small group of three adult foreign volunteer irregular fighters beside a narrow muddy forest road in the foothills near Vedeno/Shatoy. Quiet overcast cold morning, bare birch and dense muted evergreen trees, misty low Caucasus slopes in distance. No battle or celebration. The group has individually varied faces and ordinary practical late-1990s surplus wool coats, one faded Russian woodland field jacket, one dark knit beanie, one worn plain civilian cap, one plain wrapped dark scarf; practical weathered canvas shoulder bags and simple webbing. Two clearly period AKM-type rifles with wooden handguards and curved steel magazines are slung safely muzzle-down, hands resting away from triggers; the third person's hands make a restrained conversational gesture. Relaxed but cautious natural posture; no aiming, firing, threats, tactical diagram or detailed combat instructions. Eye-level environmental composition, complete people standing with adequate head/foot margins, broader wooded setting visible. Faces dignified ordinary individuals, no heroic propaganda or sinister caricature. Muted olive, charcoal and weathered brown palette with soft cold light, photographic painterly realism matching existing game encounter artwork. No flags, faction insignia, emblems, readable text, religious banner, slogans, Western firearms, futuristic gear, vehicle, watermark, blood or injuries. This is a fictional encounter illustration, not a recreation of particular named people or an archival photograph.",
+    "visualQA": "Three complete adults in practical period coats/caps with two slung wooden AKM-type rifles; cautious conversation, forest road, no combat, injuries, flags, insignia or Western arms.",
+    "historicalNote": "HRW eyewitness accounts establish foreign/non-Chechen fighters at Alkhan-Yurt in late November1999. This forested Vedeno/Shatoy scene and its individuals are fictional setting inferences, not documented recreations.",
+    "image": "/art/traffic-foreign-volunteers.png"
+  }
+]

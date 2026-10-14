@@ -1,0 +1,322 @@
+[
+  {
+    "id": "grozny-provisions",
+    "npc": "grozny-provisions",
+    "city": "grozny",
+    "name": "Grozny · Provisions stall",
+    "role": "provisions",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-provisions.png",
+    "index": 0
+  },
+  {
+    "id": "grozny-general",
+    "npc": "grozny-general",
+    "city": "grozny",
+    "name": "Grozny · Household counter",
+    "role": "general",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-general.png",
+    "index": 1
+  },
+  {
+    "id": "grozny-clothing",
+    "npc": "grozny-clothing",
+    "city": "grozny",
+    "name": "Grozny · Clothing seller",
+    "role": "clothing",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-clothing.png",
+    "index": 2
+  },
+  {
+    "id": "grozny-tools",
+    "npc": "grozny-tools",
+    "city": "grozny",
+    "name": "Grozny · Repair workshop",
+    "role": "tools",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-tools.png",
+    "index": 3
+  },
+  {
+    "id": "grozny-valuables",
+    "npc": "grozny-valuables",
+    "city": "grozny",
+    "name": "Grozny · Barter desk",
+    "role": "valuables",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-valuables.png",
+    "index": 4
+  },
+  {
+    "id": "grozny-surplus",
+    "npc": "grozny-surplus",
+    "city": "grozny",
+    "name": "Grozny · Surplus depot",
+    "role": "surplus",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-surplus.png",
+    "index": 5
+  },
+  {
+    "id": "grozny-firearms",
+    "npc": "grozny-firearms",
+    "city": "grozny",
+    "name": "Grozny · Licensed arms contact",
+    "role": "firearms",
+    "type": "static",
+    "portrait": "/art/merchant-grozny-firearms.png",
+    "index": 6
+  },
+  {
+    "id": "argun-medical",
+    "npc": "argun-medical",
+    "city": "argun",
+    "name": "Argun · Clinic dispensary",
+    "role": "medical",
+    "type": "static",
+    "portrait": "/art/merchant-argun-medical.png",
+    "index": 7
+  },
+  {
+    "id": "argun-tools",
+    "npc": "argun-tools",
+    "city": "argun",
+    "name": "Argun · Repair workshop",
+    "role": "tools",
+    "type": "static",
+    "portrait": "/art/merchant-argun-tools.png",
+    "index": 8
+  },
+  {
+    "id": "argun-clothing",
+    "npc": "argun-clothing",
+    "city": "argun",
+    "name": "Argun · Clothing seller",
+    "role": "clothing",
+    "type": "static",
+    "portrait": "/art/merchant-argun-clothing.png",
+    "index": 9
+  },
+  {
+    "id": "argun-surplus",
+    "npc": "argun-surplus",
+    "city": "argun",
+    "name": "Argun · Surplus depot",
+    "role": "surplus",
+    "type": "static",
+    "portrait": "/art/merchant-argun-surplus.png",
+    "index": 10
+  },
+  {
+    "id": "argun-firearms",
+    "npc": "argun-firearms",
+    "city": "argun",
+    "name": "Argun · Licensed arms contact",
+    "role": "firearms",
+    "type": "static",
+    "portrait": "/art/merchant-argun-firearms.png",
+    "index": 11
+  },
+  {
+    "id": "gudermes-medical",
+    "npc": "gudermes-medical",
+    "city": "gudermes",
+    "name": "Gudermes · Clinic dispensary",
+    "role": "medical",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-medical.png",
+    "index": 12
+  },
+  {
+    "id": "gudermes-clothing",
+    "npc": "gudermes-clothing",
+    "city": "gudermes",
+    "name": "Gudermes · Clothing seller",
+    "role": "clothing",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-clothing.png",
+    "index": 13
+  },
+  {
+    "id": "gudermes-surplus",
+    "npc": "gudermes-surplus",
+    "city": "gudermes",
+    "name": "Gudermes · Surplus depot",
+    "role": "surplus",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-surplus.png",
+    "index": 14
+  },
+  {
+    "id": "gudermes-firearms",
+    "npc": "gudermes-firearms",
+    "city": "gudermes",
+    "name": "Gudermes · Licensed arms contact",
+    "role": "firearms",
+    "type": "static",
+    "portrait": "/art/merchant-gudermes-firearms.png",
+    "index": 15
+  },
+  {
+    "id": "shali-provisions",
+    "npc": "shali-provisions",
+    "city": "shali",
+    "name": "Shali · Provisions stall",
+    "role": "provisions",
+    "type": "static",
+    "portrait": "/art/merchant-shali-provisions.png",
+    "index": 16
+  },
+  {
+    "id": "shali-medical",
+    "npc": "shali-medical",
+    "city": "shali",
+    "name": "Shali · Clinic dispensary",
+    "role": "medical",
+    "type": "static",
+    "portrait": "/art/merchant-shali-medical.png",
+    "index": 17
+  },
+  {
+    "id": "shali-clothing",
+    "npc": "shali-clothing",
+    "city": "shali",
+    "name": "Shali · Clothing seller",
+    "role": "clothing",
+    "type": "static",
+    "portrait": "/art/merchant-shali-clothing.png",
+    "index": 18
+  },
+  {
+    "id": "shali-surplus",
+    "npc": "shali-surplus",
+    "city": "shali",
+    "name": "Shali · Surplus depot",
+    "role": "surplus",
+    "type": "static",
+    "portrait": "/art/merchant-shali-surplus.png",
+    "index": 19
+  },
+  {
+    "id": "shali-firearms",
+    "npc": "shali-firearms",
+    "city": "shali",
+    "name": "Shali · Licensed arms contact",
+    "role": "firearms",
+    "type": "static",
+    "portrait": "/art/merchant-shali-firearms.png",
+    "index": 20
+  },
+  {
+    "id": "urus-provisions",
+    "npc": "urus-provisions",
+    "city": "urus",
+    "name": "Urus-Martan · Provisions stall",
+    "role": "provisions",
+    "type": "static",
+    "portrait": "/art/merchant-urus-provisions.png",
+    "index": 21
+  },
+  {
+    "id": "urus-medical",
+    "npc": "urus-medical",
+    "city": "urus",
+    "name": "Urus-Martan · Clinic dispensary",
+    "role": "medical",
+    "type": "static",
+    "portrait": "/art/merchant-urus-medical.png",
+    "index": 22
+  },
+  {
+    "id": "urus-tools",
+    "npc": "urus-tools",
+    "city": "urus",
+    "name": "Urus-Martan · Repair workshop",
+    "role": "tools",
+    "type": "static",
+    "portrait": "/art/merchant-urus-tools.png",
+    "index": 23
+  },
+  {
+    "id": "urus-clothing",
+    "npc": "urus-clothing",
+    "city": "urus",
+    "name": "Urus-Martan · Clothing seller",
+    "role": "clothing",
+    "type": "static",
+    "portrait": "/art/merchant-urus-clothing.png",
+    "index": 24
+  },
+  {
+    "id": "urus-surplus",
+    "npc": "urus-surplus",
+    "city": "urus",
+    "name": "Urus-Martan · Surplus depot",
+    "role": "surplus",
+    "type": "static",
+    "portrait": "/art/merchant-urus-surplus.png",
+    "index": 25
+  },
+  {
+    "id": "urus-firearms",
+    "npc": "urus-firearms",
+    "city": "urus",
+    "name": "Urus-Martan · Licensed arms contact",
+    "role": "firearms",
+    "type": "static",
+    "portrait": "/art/merchant-urus-firearms.png",
+    "index": 26
+  },
+  {
+    "id": "achkhoy-general",
+    "npc": "achkhoy-general",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Household counter",
+    "role": "general",
+    "type": "static",
+    "portrait": "/art/merchant-achkhoy-general.png",
+    "index": 27
+  },
+  {
+    "id": "samashki-general",
+    "npc": "samashki-general",
+    "city": "samashki",
+    "name": "Samashki · Household counter",
+    "role": "general",
+    "type": "static",
+    "portrait": "/art/merchant-samashki-general.png",
+    "index": 28
+  },
+  {
+    "id": "slep-provisions",
+    "npc": "slep-provisions",
+    "city": "slep",
+    "name": "Sleptsovsk · Provisions stall",
+    "role": "provisions",
+    "type": "static",
+    "portrait": "/art/merchant-slep-provisions.png",
+    "index": 29
+  },
+  {
+    "id": "slep-general",
+    "npc": "slep-general",
+    "city": "slep",
+    "name": "Sleptsovsk · Household counter",
+    "role": "general",
+    "type": "static",
+    "portrait": "/art/merchant-slep-general.png",
+    "index": 30
+  },
+  {
+    "id": "nazran-provisions",
+    "npc": "nazran-provisions",
+    "city": "nazran",
+    "name": "Nazran · Provisions stall",
+    "role": "provisions",
+    "type": "static",
+    "portrait": "/art/merchant-nazran-provisions.png",
+    "index": 31
+  }
+]

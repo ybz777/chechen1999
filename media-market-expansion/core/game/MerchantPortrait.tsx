@@ -1,0 +1,3 @@
+import {useState} from 'react';
+import type {Trader} from './economy';
+export function MerchantPortrait({trader,className=''}:{trader:Trader;className?:string}){const [failed,setFailed]=useState('');return failed===trader.portrait?<span className={'merchant-portrait portrait-unavailable '+className} role="img" aria-label={'Portrait unavailable for '+trader.name}><span aria-hidden="true"/><small>Portrait unavailable</small></span>:<img className={'merchant-portrait '+className} src={trader.portrait} alt={trader.name+' · merchant portrait'} loading="lazy" onError={()=>setFailed(trader.portrait)}/>;}

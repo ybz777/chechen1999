@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": "mp5a3",
+    "path": "/art/item-mp5a3.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "656f230811350a69460307d0e7ffe4737da2649db66df7f13c442e8ab7097da0",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "mp5k",
+    "path": "/art/item-mp5k.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "676b88bfb9e58850a0dc4e2bdcad5dc8dbc4fd18300788f5bbf581ed680737fe",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-civilian-concealment",
+    "path": "/art/item-bag-civilian-concealment.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "868a4f524abc30c65df3a35cebf72276522dd48ef85868f7c3f6d23d4e2c9afb",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-school",
+    "path": "/art/item-bag-school.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "eef7710ce6d325d4f1baa53e956504d77304515144c0b5a457c788210bdc5732",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-courier-fur",
+    "path": "/art/item-bag-courier-fur.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "2d9157f549cd0051bdfd2ffd8035c4ba2b183dee3ddfd7a28b1304916785c48d",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-canvas-shoulder",
+    "path": "/art/item-bag-canvas-shoulder.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "eb324c87911cc114ff421111228e003f4bcce46d546b622ce7ff723b8204fecb",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-canvas-travel",
+    "path": "/art/item-bag-canvas-travel.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "786fc34abac676c7520b01777a1a21fc2d473420b8360f8683a9aa37543e549e",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  },
+  {
+    "itemId": "bag-field-utility",
+    "path": "/art/item-bag-field-utility.png",
+    "width": 1536,
+    "height": 1024,
+    "decodedBytes": 4718592,
+    "sha256": "7eaa2583f22ebed6dc331e84100be13d462e46bf64d38de50653352c64879490",
+    "unique": true,
+    "visualQA": "Visually inspected full image, distinctive model silhouette, complete item, olive canvas, no overlays; reviewed at320/160/64px contain"
+  }
+]

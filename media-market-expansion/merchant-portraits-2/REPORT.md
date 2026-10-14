@@ -1,0 +1,9 @@
+# Merchant portrait chunk 2
+
+32 exact merchant identities from portrait-chunk-2.json now have separate original generated head-and-shoulder portrait PNGs. Source runtime and merchant economics were not edited. All images use sober natural lighting, fully visible head, ordinary period garments, muted olive-charcoal plain background, no props/text/weapons/logos. Identities vary facial geometry, age, sex, hair, glasses, facialhair and complexion; no avatar or NPC face was copied, and no face pool is reused across cities.
+
+All 32 final PNGs are1254×1254 and full raw decoded successfully, with32 unique SHA256 values. Full output images were visually reviewed, followed by4-column 240px contact-sheet comparison. Three initially similar facepairs triggered complete newgeneration for bamut-general, nozhay-medical and vedeno-general. Their earlier generated paths are retained in provenance only; rejected images are not in public/art. Final faces are visibly distinct. Root agent should perform the final cross-chunk 96-portrait review and rendered browser QA.
+
+portrait-manifest.json contains exact merchant IDs, local path, full prompt, generated source path, tool, license/provenance, dimensions and hash. art-jobs.json contains canonical asset jobs; category merchant can be adapted to the root assetregistry schema if needed. portrait-validation.json contains decode evidence. portrait-contact-sheet.png is the visually reviewed QA sheet.
+
+All are original fictional human illustrations generated via built-in image_gen under the requesting account generation terms. No third-party photograph or real person reference was used or packaged; no CC0 or archival provenance claim is made. Facial appearance is not used to infer ethnicity or real biography. Full prompts are in portrait-prompts.json.

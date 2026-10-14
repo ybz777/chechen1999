@@ -1,0 +1,632 @@
+[
+  {
+    "id": "grozny-provisions",
+    "portrait": "/art/merchant-grozny-provisions.png",
+    "identity": "grozny-provisions",
+    "reused": false
+  },
+  {
+    "id": "grozny-medical",
+    "portrait": "/art/npc-aisa.png",
+    "identity": "grozny-medical",
+    "reused": true
+  },
+  {
+    "id": "grozny-general",
+    "portrait": "/art/merchant-grozny-general.png",
+    "identity": "grozny-general",
+    "reused": false
+  },
+  {
+    "id": "grozny-clothing",
+    "portrait": "/art/merchant-grozny-clothing.png",
+    "identity": "grozny-clothing",
+    "reused": false
+  },
+  {
+    "id": "grozny-tools",
+    "portrait": "/art/merchant-grozny-tools.png",
+    "identity": "grozny-tools",
+    "reused": false
+  },
+  {
+    "id": "grozny-valuables",
+    "portrait": "/art/merchant-grozny-valuables.png",
+    "identity": "grozny-valuables",
+    "reused": false
+  },
+  {
+    "id": "grozny-surplus",
+    "portrait": "/art/merchant-grozny-surplus.png",
+    "identity": "grozny-surplus",
+    "reused": false
+  },
+  {
+    "id": "grozny-firearms",
+    "portrait": "/art/merchant-grozny-firearms.png",
+    "identity": "grozny-firearms",
+    "reused": false
+  },
+  {
+    "id": "argun-provisions",
+    "portrait": "/art/npc-madina-v2.png",
+    "identity": "madina",
+    "reused": true
+  },
+  {
+    "id": "argun-medical",
+    "portrait": "/art/merchant-argun-medical.png",
+    "identity": "argun-medical",
+    "reused": false
+  },
+  {
+    "id": "argun-tools",
+    "portrait": "/art/merchant-argun-tools.png",
+    "identity": "argun-tools",
+    "reused": false
+  },
+  {
+    "id": "argun-clothing",
+    "portrait": "/art/merchant-argun-clothing.png",
+    "identity": "argun-clothing",
+    "reused": false
+  },
+  {
+    "id": "argun-surplus",
+    "portrait": "/art/merchant-argun-surplus.png",
+    "identity": "argun-surplus",
+    "reused": false
+  },
+  {
+    "id": "argun-firearms",
+    "portrait": "/art/merchant-argun-firearms.png",
+    "identity": "argun-firearms",
+    "reused": false
+  },
+  {
+    "id": "gudermes-provisions",
+    "portrait": "/art/npc-madina-v2.png",
+    "identity": "madina",
+    "reused": true
+  },
+  {
+    "id": "gudermes-medical",
+    "portrait": "/art/merchant-gudermes-medical.png",
+    "identity": "gudermes-medical",
+    "reused": false
+  },
+  {
+    "id": "gudermes-tools",
+    "portrait": "/art/npc-musa-v2.png",
+    "identity": "gudermes-tools",
+    "reused": true
+  },
+  {
+    "id": "gudermes-clothing",
+    "portrait": "/art/merchant-gudermes-clothing.png",
+    "identity": "gudermes-clothing",
+    "reused": false
+  },
+  {
+    "id": "gudermes-surplus",
+    "portrait": "/art/merchant-gudermes-surplus.png",
+    "identity": "gudermes-surplus",
+    "reused": false
+  },
+  {
+    "id": "gudermes-firearms",
+    "portrait": "/art/merchant-gudermes-firearms.png",
+    "identity": "gudermes-firearms",
+    "reused": false
+  },
+  {
+    "id": "shali-provisions",
+    "portrait": "/art/merchant-shali-provisions.png",
+    "identity": "shali-provisions",
+    "reused": false
+  },
+  {
+    "id": "shali-medical",
+    "portrait": "/art/merchant-shali-medical.png",
+    "identity": "shali-medical",
+    "reused": false
+  },
+  {
+    "id": "shali-tools",
+    "portrait": "/art/npc-ruslan.png",
+    "identity": "shali-tools",
+    "reused": true
+  },
+  {
+    "id": "shali-clothing",
+    "portrait": "/art/merchant-shali-clothing.png",
+    "identity": "shali-clothing",
+    "reused": false
+  },
+  {
+    "id": "shali-surplus",
+    "portrait": "/art/merchant-shali-surplus.png",
+    "identity": "shali-surplus",
+    "reused": false
+  },
+  {
+    "id": "shali-firearms",
+    "portrait": "/art/merchant-shali-firearms.png",
+    "identity": "shali-firearms",
+    "reused": false
+  },
+  {
+    "id": "urus-provisions",
+    "portrait": "/art/merchant-urus-provisions.png",
+    "identity": "urus-provisions",
+    "reused": false
+  },
+  {
+    "id": "urus-medical",
+    "portrait": "/art/merchant-urus-medical.png",
+    "identity": "urus-medical",
+    "reused": false
+  },
+  {
+    "id": "urus-tools",
+    "portrait": "/art/merchant-urus-tools.png",
+    "identity": "urus-tools",
+    "reused": false
+  },
+  {
+    "id": "urus-clothing",
+    "portrait": "/art/merchant-urus-clothing.png",
+    "identity": "urus-clothing",
+    "reused": false
+  },
+  {
+    "id": "urus-surplus",
+    "portrait": "/art/merchant-urus-surplus.png",
+    "identity": "urus-surplus",
+    "reused": false
+  },
+  {
+    "id": "urus-firearms",
+    "portrait": "/art/merchant-urus-firearms.png",
+    "identity": "urus-firearms",
+    "reused": false
+  },
+  {
+    "id": "achkhoy-provisions",
+    "portrait": "/art/npc-adam-v2.png",
+    "identity": "achkhoy-provisions",
+    "reused": true
+  },
+  {
+    "id": "achkhoy-general",
+    "portrait": "/art/merchant-achkhoy-general.png",
+    "identity": "achkhoy-general",
+    "reused": false
+  },
+  {
+    "id": "samashki-general",
+    "portrait": "/art/merchant-samashki-general.png",
+    "identity": "samashki-general",
+    "reused": false
+  },
+  {
+    "id": "slep-provisions",
+    "portrait": "/art/merchant-slep-provisions.png",
+    "identity": "slep-provisions",
+    "reused": false
+  },
+  {
+    "id": "slep-general",
+    "portrait": "/art/merchant-slep-general.png",
+    "identity": "slep-general",
+    "reused": false
+  },
+  {
+    "id": "nazran-provisions",
+    "portrait": "/art/merchant-nazran-provisions.png",
+    "identity": "nazran-provisions",
+    "reused": false
+  },
+  {
+    "id": "nazran-medical",
+    "portrait": "/art/npc-seda.png",
+    "identity": "nazran-medical",
+    "reused": true
+  },
+  {
+    "id": "nazran-general",
+    "portrait": "/art/merchant-nazran-general.png",
+    "identity": "nazran-general",
+    "reused": false
+  },
+  {
+    "id": "nazran-clothing",
+    "portrait": "/art/merchant-nazran-clothing.png",
+    "identity": "nazran-clothing",
+    "reused": false
+  },
+  {
+    "id": "nazran-tools",
+    "portrait": "/art/merchant-nazran-tools.png",
+    "identity": "nazran-tools",
+    "reused": false
+  },
+  {
+    "id": "nazran-valuables",
+    "portrait": "/art/merchant-nazran-valuables.png",
+    "identity": "nazran-valuables",
+    "reused": false
+  },
+  {
+    "id": "tolstoy-provisions",
+    "portrait": "/art/merchant-tolstoy-provisions.png",
+    "identity": "tolstoy-provisions",
+    "reused": false
+  },
+  {
+    "id": "tolstoy-general",
+    "portrait": "/art/merchant-tolstoy-general.png",
+    "identity": "tolstoy-general",
+    "reused": false
+  },
+  {
+    "id": "chervlennaya-provisions",
+    "portrait": "/art/merchant-chervlennaya-provisions.png",
+    "identity": "chervlennaya-provisions",
+    "reused": false
+  },
+  {
+    "id": "chervlennaya-general",
+    "portrait": "/art/merchant-chervlennaya-general.png",
+    "identity": "chervlennaya-general",
+    "reused": false
+  },
+  {
+    "id": "shelkovskaya-provisions",
+    "portrait": "/art/merchant-shelkovskaya-provisions.png",
+    "identity": "shelkovskaya-provisions",
+    "reused": false
+  },
+  {
+    "id": "shelkovskaya-general",
+    "portrait": "/art/merchant-shelkovskaya-general.png",
+    "identity": "shelkovskaya-general",
+    "reused": false
+  },
+  {
+    "id": "kurchaloy-provisions",
+    "portrait": "/art/merchant-kurchaloy-provisions.png",
+    "identity": "kurchaloy-provisions",
+    "reused": false
+  },
+  {
+    "id": "kurchaloy-general",
+    "portrait": "/art/merchant-kurchaloy-general.png",
+    "identity": "kurchaloy-general",
+    "reused": false
+  },
+  {
+    "id": "vedeno-general",
+    "portrait": "/art/merchant-vedeno-general.png",
+    "identity": "vedeno-general",
+    "reused": false
+  },
+  {
+    "id": "nozhay-general",
+    "portrait": "/art/merchant-nozhay-general.png",
+    "identity": "nozhay-general",
+    "reused": false
+  },
+  {
+    "id": "shatoy-general",
+    "portrait": "/art/merchant-shatoy-general.png",
+    "identity": "shatoy-general",
+    "reused": false
+  },
+  {
+    "id": "gorge-general",
+    "portrait": "/art/merchant-gorge-general.png",
+    "identity": "gorge-general",
+    "reused": false
+  },
+  {
+    "id": "itum-general",
+    "portrait": "/art/merchant-itum-general.png",
+    "identity": "itum-general",
+    "reused": false
+  },
+  {
+    "id": "bamut-general",
+    "portrait": "/art/merchant-bamut-general.png",
+    "identity": "bamut-general",
+    "reused": false
+  },
+  {
+    "id": "vedeno-medical",
+    "portrait": "/art/merchant-vedeno-medical.png",
+    "identity": "vedeno-medical",
+    "reused": false
+  },
+  {
+    "id": "vedeno-tools",
+    "portrait": "/art/merchant-vedeno-tools.png",
+    "identity": "vedeno-tools",
+    "reused": false
+  },
+  {
+    "id": "nozhay-medical",
+    "portrait": "/art/merchant-nozhay-medical.png",
+    "identity": "nozhay-medical",
+    "reused": false
+  },
+  {
+    "id": "nozhay-tools",
+    "portrait": "/art/merchant-nozhay-tools.png",
+    "identity": "nozhay-tools",
+    "reused": false
+  },
+  {
+    "id": "shatoy-medical",
+    "portrait": "/art/merchant-shatoy-medical.png",
+    "identity": "shatoy-medical",
+    "reused": false
+  },
+  {
+    "id": "shatoy-tools",
+    "portrait": "/art/merchant-shatoy-tools.png",
+    "identity": "shatoy-tools",
+    "reused": false
+  },
+  {
+    "id": "gorge-medical",
+    "portrait": "/art/merchant-gorge-medical.png",
+    "identity": "gorge-medical",
+    "reused": false
+  },
+  {
+    "id": "gorge-tools",
+    "portrait": "/art/merchant-gorge-tools.png",
+    "identity": "gorge-tools",
+    "reused": false
+  },
+  {
+    "id": "itum-medical",
+    "portrait": "/art/merchant-itum-medical.png",
+    "identity": "itum-medical",
+    "reused": false
+  },
+  {
+    "id": "itum-tools",
+    "portrait": "/art/merchant-itum-tools.png",
+    "identity": "itum-tools",
+    "reused": false
+  },
+  {
+    "id": "grozny-rare",
+    "portrait": "/art/merchant-grozny-rare.png",
+    "identity": "grozny-rare",
+    "reused": false
+  },
+  {
+    "id": "gudermes-rare",
+    "portrait": "/art/merchant-gudermes-rare.png",
+    "identity": "gudermes-rare",
+    "reused": false
+  },
+  {
+    "id": "shali-rare",
+    "portrait": "/art/merchant-shali-rare.png",
+    "identity": "shali-rare",
+    "reused": false
+  },
+  {
+    "id": "argun-rare",
+    "portrait": "/art/merchant-argun-rare.png",
+    "identity": "argun-rare",
+    "reused": false
+  },
+  {
+    "id": "vedeno-rare",
+    "portrait": "/art/merchant-vedeno-rare.png",
+    "identity": "vedeno-rare",
+    "reused": false
+  },
+  {
+    "id": "kheda",
+    "portrait": "/art/npc-kheda-v2.png",
+    "identity": "kheda",
+    "reused": true
+  },
+  {
+    "id": "grozny-fuel",
+    "portrait": "/art/merchant-grozny-fuel.png",
+    "identity": "grozny-fuel",
+    "reused": false
+  },
+  {
+    "id": "grozny-vehicles",
+    "portrait": "/art/merchant-grozny-vehicles.png",
+    "identity": "grozny-vehicles",
+    "reused": false
+  },
+  {
+    "id": "argun-fuel",
+    "portrait": "/art/merchant-argun-fuel.png",
+    "identity": "argun-fuel",
+    "reused": false
+  },
+  {
+    "id": "argun-vehicles",
+    "portrait": "/art/merchant-argun-vehicles.png",
+    "identity": "argun-vehicles",
+    "reused": false
+  },
+  {
+    "id": "gudermes-fuel",
+    "portrait": "/art/merchant-gudermes-fuel.png",
+    "identity": "gudermes-fuel",
+    "reused": false
+  },
+  {
+    "id": "gudermes-vehicles",
+    "portrait": "/art/merchant-gudermes-vehicles.png",
+    "identity": "gudermes-vehicles",
+    "reused": false
+  },
+  {
+    "id": "shali-fuel",
+    "portrait": "/art/merchant-shali-fuel.png",
+    "identity": "shali-fuel",
+    "reused": false
+  },
+  {
+    "id": "shali-vehicles",
+    "portrait": "/art/merchant-shali-vehicles.png",
+    "identity": "shali-vehicles",
+    "reused": false
+  },
+  {
+    "id": "urus-fuel",
+    "portrait": "/art/merchant-urus-fuel.png",
+    "identity": "urus-fuel",
+    "reused": false
+  },
+  {
+    "id": "urus-vehicles",
+    "portrait": "/art/merchant-urus-vehicles.png",
+    "identity": "urus-vehicles",
+    "reused": false
+  },
+  {
+    "id": "achkhoy-fuel",
+    "portrait": "/art/merchant-achkhoy-fuel.png",
+    "identity": "achkhoy-fuel",
+    "reused": false
+  },
+  {
+    "id": "achkhoy-vehicles",
+    "portrait": "/art/merchant-achkhoy-vehicles.png",
+    "identity": "achkhoy-vehicles",
+    "reused": false
+  },
+  {
+    "id": "slep-fuel",
+    "portrait": "/art/merchant-slep-fuel.png",
+    "identity": "slep-fuel",
+    "reused": false
+  },
+  {
+    "id": "slep-vehicles",
+    "portrait": "/art/merchant-slep-vehicles.png",
+    "identity": "slep-vehicles",
+    "reused": false
+  },
+  {
+    "id": "nazran-fuel",
+    "portrait": "/art/merchant-nazran-fuel.png",
+    "identity": "nazran-fuel",
+    "reused": false
+  },
+  {
+    "id": "nazran-vehicles",
+    "portrait": "/art/merchant-nazran-vehicles.png",
+    "identity": "nazran-vehicles",
+    "reused": false
+  },
+  {
+    "id": "tolstoy-fuel",
+    "portrait": "/art/merchant-tolstoy-fuel.png",
+    "identity": "tolstoy-fuel",
+    "reused": false
+  },
+  {
+    "id": "tolstoy-vehicles",
+    "portrait": "/art/merchant-tolstoy-vehicles.png",
+    "identity": "tolstoy-vehicles",
+    "reused": false
+  },
+  {
+    "id": "chervlennaya-fuel",
+    "portrait": "/art/merchant-chervlennaya-fuel.png",
+    "identity": "chervlennaya-fuel",
+    "reused": false
+  },
+  {
+    "id": "chervlennaya-vehicles",
+    "portrait": "/art/merchant-chervlennaya-vehicles.png",
+    "identity": "chervlennaya-vehicles",
+    "reused": false
+  },
+  {
+    "id": "shelkovskaya-fuel",
+    "portrait": "/art/merchant-shelkovskaya-fuel.png",
+    "identity": "shelkovskaya-fuel",
+    "reused": false
+  },
+  {
+    "id": "shelkovskaya-vehicles",
+    "portrait": "/art/merchant-shelkovskaya-vehicles.png",
+    "identity": "shelkovskaya-vehicles",
+    "reused": false
+  },
+  {
+    "id": "kurchaloy-fuel",
+    "portrait": "/art/merchant-kurchaloy-fuel.png",
+    "identity": "kurchaloy-fuel",
+    "reused": false
+  },
+  {
+    "id": "kurchaloy-vehicles",
+    "portrait": "/art/merchant-kurchaloy-vehicles.png",
+    "identity": "kurchaloy-vehicles",
+    "reused": false
+  },
+  {
+    "id": "boris-roaming",
+    "portrait": "/art/npc-boris-v2.png",
+    "identity": "boris-roaming",
+    "reused": true
+  },
+  {
+    "id": "roaming-provisions",
+    "portrait": "/art/merchant-roaming-provisions.png",
+    "identity": "roaming-provisions",
+    "reused": false
+  },
+  {
+    "id": "roaming-clothing",
+    "portrait": "/art/merchant-roaming-clothing.png",
+    "identity": "roaming-clothing",
+    "reused": false
+  },
+  {
+    "id": "city-food",
+    "portrait": "/art/merchant-city-food.png",
+    "identity": "city-food",
+    "reused": false
+  },
+  {
+    "id": "city-medical",
+    "portrait": "/art/merchant-city-medical.png",
+    "identity": "city-medical",
+    "reused": false
+  },
+  {
+    "id": "city-clothing",
+    "portrait": "/art/merchant-city-clothing.png",
+    "identity": "city-clothing",
+    "reused": false
+  },
+  {
+    "id": "city-surplus",
+    "portrait": "/art/merchant-city-surplus.png",
+    "identity": "city-surplus",
+    "reused": false
+  },
+  {
+    "id": "city-cargo",
+    "portrait": "/art/merchant-city-cargo.png",
+    "identity": "city-cargo",
+    "reused": false
+  }
+]

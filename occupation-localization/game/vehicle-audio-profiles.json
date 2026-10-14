@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-10-13",
+  "profiles": {
+    "petrol-sedan": {
+      "category": "petrol-sedan",
+      "fuel": "petrol",
+      "start": "sedan-start-rover",
+      "acceleration": "sedan-accel-mercedes",
+      "cruise": [
+        "sedan-cruise-rover",
+        "sedan-cruise-compact",
+        "sedan-cruise-mercedes"
+      ],
+      "basePitch": 1,
+      "gain": 0.72,
+      "notes": "Three independent real petrol driving recordings; category-level sedan surrogates, not an exact VAZ-2106 capture."
+    },
+    "petrol-utility-i4": {
+      "category": "petrol-utility",
+      "fuel": "petrol",
+      "start": "utility-start-saturn",
+      "acceleration": "utility-accel-rover",
+      "cruise": [
+        "utility-cruise-saturn",
+        "utility-cruise-rover",
+        "utility-cruise-compact"
+      ],
+      "basePitch": 0.97,
+      "gain": 0.82,
+      "notes": "Three independent petrol inline-four engine recordings. Recorded idle beds and driving excerpts are class-appropriate surrogates for the UAZ and GAZ-69 engines."
+    },
+    "petrol-utility-v8": {
+      "category": "petrol-utility",
+      "fuel": "petrol",
+      "start": "utility-v8-start-f150",
+      "acceleration": "utility-v8-accel-range",
+      "cruise": [
+        "utility-v8-cruise-f150",
+        "utility-v8-cruise-range",
+        "utility-v8-cruise-caprice"
+      ],
+      "basePitch": 0.96,
+      "gain": 0.9,
+      "notes": "Three independent real petrol V8 recordings, assigned to GAZ-66 only. Not diesel; not a claimed exact ZMZ-66 recording."
+    },
+    "diesel-armored": {
+      "category": "diesel-armored",
+      "fuel": "diesel",
+      "start": "diesel-start-ford",
+      "acceleration": "diesel-accel-dodge",
+      "cruise": [
+        "diesel-cruise-ford",
+        "diesel-cruise-truck",
+        "diesel-cruise-dodge"
+      ],
+      "basePitch": 0.96,
+      "gain": 0.96,
+      "notes": "Three independent recorded heavy-diesel engine beds. BTR-80 acoustics are represented by class-appropriate diesel-truck surrogates; exact 7403 V8 field recording unavailable."
+    }
+  },
+  "models": [
+    {
+      "id": "vehicle-lada2106",
+      "exactModel": "VAZ-2106/Lada 1600 carbureted sedan",
+      "fuelId": "fuel",
+      "engine": "1.6-litre four-stroke petrol inline-four",
+      "profile": "petrol-sedan",
+      "pitch": 1.03,
+      "source": "https://www.vazbook.ru/en/06/2106/main/service/tehnicheskie-harakteristiki",
+      "referenceSection": "Engine type, carburetor, cylinder count and 1.6-litre displacement table."
+    },
+    {
+      "id": "vehicle-uaz469",
+      "exactModel": "Original geared-axle UAZ-469 soft-top",
+      "fuelId": "fuel",
+      "engine": "451МИ 2.445-litre four-stroke carbureted petrol inline-four",
+      "profile": "petrol-utility-i4",
+      "pitch": 1,
+      "source": "https://www.uazbuka.ru/lib/ruk469/UAZ-469_1977.pdf",
+      "referenceSection": "Printed p.12 engine table (local rendered PDF page13 visually checked): 451МИ, бензиновый, 4 cylinders in-line, 2.445L."
+    },
+    {
+      "id": "vehicle-gaz69",
+      "exactModel": "GAZ-69 two-door eight-seat utility 4x4",
+      "fuelId": "fuel",
+      "engine": "2.12-litre four-stroke carbureted petrol inline-four",
+      "profile": "petrol-utility-i4",
+      "pitch": 0.95,
+      "source": "https://www.sinref.ru/avtomobili/GAZ/011_gaz_69_69a_zislin/004.htm",
+      "referenceSection": "Designer-authored 1956 technical text engine chapter: four-cylinder carbureted engine, cylinders vertically in-line. Fuel A-70 petrol in fuel chapter."
+    },
+    {
+      "id": "vehicle-gaz66",
+      "exactModel": "1982-manual GAZ-66-01 canvas cargo truck",
+      "fuelId": "fuel",
+      "engine": "4.25-litre four-stroke carbureted petrol V8",
+      "profile": "petrol-utility-v8",
+      "pitch": 0.98,
+      "source": "https://djvu.online/file/vbsoIioNmarDp",
+      "referenceSection": "Factory 1982 operating manual: engine table 8 V-arranged cylinders/4.25L and A-76 petrol requirement. Avoid later diesel GAZ-66 conversions."
+    },
+    {
+      "id": "vehicle-uaz452",
+      "exactModel": "1973-manual UAZ-452V passenger minibus",
+      "fuelId": "fuel",
+      "engine": "ZMZ-451 2.445-litre four-stroke carbureted petrol inline-four",
+      "profile": "petrol-utility-i4",
+      "pitch": 0.98,
+      "source": "https://ru.djvu.online/file/1aDKay7XQkTqc",
+      "referenceSection": "1973 technical book engine section: model ZMZ-451,4 cylinders vertically in-line,2.445L,72hp. Avoid later diesel conversions and modern 2.7L variants."
+    },
+    {
+      "id": "vehicle-btr80",
+      "exactModel": "Standard BTR-80 wheeled APC",
+      "fuelId": "fuel-diesel",
+      "engine": "7403 eighth configuration: 10.85-litre four-stroke turbocharged diesel V8",
+      "profile": "diesel-armored",
+      "pitch": 0.97,
+      "source": "https://djvu.online/file/y9h2kHtzmqE3v",
+      "referenceSection": "1985 technical description sections2.8.1/6.1: compression ignition, 7403,8 cylinders V90°,10.85L; twin turbochargers. BTR-70 twin-petrol arrangement is excluded."
+    }
+  ],
+  "additionalClassesAudit": "All six ownable canonical Vehicle records audited individually. No additional ownable class found; rideModel vehicle-uaz452 uses the same petrol utility inline-four profile.",
+  "surrogateDisclosure": "All recordings are authentic existing recordings, but none is verified to capture the exact Russian model. Most cruise beds use stable recorded engine/idle sections rather than sustained road-speed engine sound. Runtime modest pitch/volume variation must not claim acoustic simulation of the exact cylinder firing order."
+}

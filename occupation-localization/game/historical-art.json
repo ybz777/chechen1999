@@ -1,0 +1,146 @@
+[
+  {
+    "id": "item-walther-p38",
+    "category": "item",
+    "path": "/art/item-walther-p38.jpg",
+    "prompt": "Licensed reference photograph: Walther P38 · steel frame; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-borz",
+    "category": "item",
+    "path": "/art/item-borz.png",
+    "prompt": "Generated illustration; not archival photography: Borz · Chechen K6-92-pattern · 9×18; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-ppsh41",
+    "category": "item",
+    "path": "/art/item-ppsh41.jpg",
+    "prompt": "Licensed reference photograph: PPSh-41 · 71-round drum; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-tt33",
+    "category": "item",
+    "path": "/art/item-tt33-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated tt33 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: original Soviet TT-33 Tokarev steel service pistol. Muzzle left, same exact model as input photographs. Long slender rounded cylindrical upper slide with stepped recess along lower front, vertical short rear grasping serrations, thin slide/frame profile, original narrow exposed spur hammer, straight slim black ribbed grip panels, small rounded trigger guard and curved steel trigger, original long flat slide-stop lever on left and shallow frame scallop in front of it. Flush 8-round magazine with small lanyard ring at heel. Blued steel with honest fine texture, no rust exaggeration. No imported retrofit external thumb safety; no modern polymer frame, no large tactical rails. No invented stars, lettering or manufacturer markings; structural ribs and screws remain. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "CC BY-SA 4.0 (generated adaptation of licensed reference)",
+    "source": "https://commons.wikimedia.org/wiki/File:TT-33.JPG"
+  },
+  {
+    "id": "item-nagant1895",
+    "category": "item",
+    "path": "/art/item-nagant-m1895-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated nagant1895 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: standard Russian/Soviet Nagant M1895 gas-seal revolver in 7.62x38R, closed seven-chamber cylinder. Muzzle left. Preserve the narrow round exposed barrel, small tall front sight, compact solid-frame box around the fluted seven-shot cylinder, long ejector-rod housing beside/below barrel with knurled tip, small original spur hammer, oval rounded trigger guard, slender curved grip with checkered dark brown/black panels, single central screw and lanyard ring at heel. Cylinder remains in its normal closed position close to the barrel; no swing-out cylinder, no modern underlug, no bulky six-shot modern revolver or target sights. Entire barrel, ejector rod and heel visible. Do not invent visible internal gas-seal mechanisms; match the authentic external silhouette. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "CC BY-SA 3.0 (generated adaptation of the licensed reference)",
+    "source": "https://commons.wikimedia.org/wiki/File:Soviet_M1895_revolver.jpg"
+  },
+  {
+    "id": "item-sks",
+    "category": "item",
+    "path": "/art/item-sks-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated sks catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: ONE original Soviet Simonov SKS carbine. Image 1 shows two sides of ONE museum object; output only a single complete rifle with muzzle right and wooden buttstock left. Correct reddish-brown full wooden stock with traditional curved wrist (NO separate pistol grip), matching short wooden upper handguard over forward gas tube, low blued steel receiver, original small fixed 10-round magazine beneath ahead of trigger, exposed barrel with distinct gas block and protected ring front sight, original blade bayonet folded flush under barrel. Copy the Soviet museum object's full silhouette and proportions faithfully. No AK receiver, no detachable curved magazine, no polymer conversion, no optics or rails, no Yugo grenade spigot. Softly angled side view that shows the complete fixed magazine, buttplate, barrel and folded blade bayonet. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "Project-generated model image; reference originals are not redistributed",
+    "source": "https://commons.wikimedia.org/wiki/File:SKS_-_Ryssland_-_AM.045810.jpg"
+  },
+  {
+    "id": "item-ots14",
+    "category": "item",
+    "path": "/art/item-ots14.png",
+    "prompt": "Generated illustration; not archival photography: OTs-14 Groza-4 · 9×39; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-skorpion",
+    "category": "item",
+    "path": "/art/item-vz61-skorpion-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated skorpion catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: ORIGINAL Czechoslovak vz.61 Skorpion in .32 ACP/7.65x17. Use Image 2 for full extended thin folding-wire shoulder stock with its distinctive rounded twin-loop vertical butt at left. Use both references for compact low rectangular steel receiver with rounded top, short bare muzzle barrel pointing right, side circular cocking-knob discs, small wooden brown pistol grip descending below rear, rounded oval trigger guard and original small curved 20-round magazine ahead of trigger. All wire stock parts and muzzle visible. No modern EVO polymer frame, no vz.68 9mm long receiver, no rails, optics or suppressor. Original proportions, steel with gray-blue finish, warm wood grain. Avoid copying modern export text on Image 1; no markings. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "Project-generated model image; reference originals are not redistributed",
+    "source": "https://commons.wikimedia.org/wiki/File:Sa_vz._61_%C5%A0korpion.jpg"
+  },
+  {
+    "id": "item-cz75",
+    "category": "item",
+    "path": "/art/item-cz75-preb-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated cz75 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: ORIGINAL first-model 1970s CZ 75 pre-B steel 9mm pistol, same short-rail original variant as Image 1 (1977) and Image 2. Muzzle left. Faithfully preserve slender low slide running INSIDE the frame rails, short front frame rail section with characteristic step beneath slide, curved rounded trigger guard (NOT squared CZ75B guard), original solid narrow SPUR hammer (NOT circular ring hammer), long curved grip with black checkered plastic panels and two screws, rounded frame beavertail, original flat left thumb safety and elongated rounded slide-stop lever, fine vertical rear slide serrations. Flush original 15-round magazine. Deep blued all-steel frame, no polymer P07/P10 shape, no rails, no light, no Shadow sport controls. Do not add copied maker lettering or logos. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "CC BY-SA 3.0 (generated adaptation of the licensed reference)",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_CZ-75.png"
+  },
+  {
+    "id": "item-pm63",
+    "category": "item",
+    "path": "/art/item-pm63-rak-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated pm63 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: Polish PM-63 RAK 9x18 machine pistol, 25-round long magazine seated inside its main pistol grip. Use Image 1 for the actual pistol-like sliding upper and distinctive long shallow spoon-shaped compensator projecting BELOW and IN FRONT of the muzzle; use Image 2 for extended stamped-metal stock, deployed hinged flat-sided forward grip, and installed long magazine. Whole weapon in clear right-side near-profile, muzzle right, slim telescoping flat steel stock extending left with small hinged vertical buttplate at its end. The main ribbed black grip is vertical beneath the rear of the pistol-like receiver, magazine continues straight below that grip. A separate slim deployed hinged foregrip descends below front receiver. Preserve the distinctive stepped profile, tiny iron sights, fine rear slide serrations and large circular pivot at rear. Not a Uzi, MAC-10, MP7 or generic box SMG. No long tubular barrel, no modern rails, no cylindrical accessory grip. All stock, foregrip, 25-round magazine, compensator and muzzle visible. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "Project-generated model image; reference originals are not redistributed",
+    "source": "https://modernfirearms.net/en/submachine-guns/poland-submachine-guns/pm-63-eng/"
+  },
+  {
+    "id": "item-kedr",
+    "category": "item",
+    "path": "/art/item-kedr.jpg",
+    "prompt": "Licensed reference photograph: PP-91 Kedr; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-klin",
+    "category": "item",
+    "path": "/art/item-klin.png",
+    "prompt": "Generated illustration; not archival photography: PP-9 Klin · PMM configuration; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-sr1",
+    "category": "item",
+    "path": "/art/item-sr1-vektor-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated sr1 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: ORIGINAL early-production Russian SR-1 Vektor/Gyurza pistol, corresponding exactly to both photographs from the user-supplied Modern Firearms early-production gallery, NOT SR-1M, SR-1MP or a Makarov. Muzzle points left. Preserve the long steel slide with sloping/stepped nose, dense diagonal rear serrations, low exposed hammer, relatively smooth wraparound black polymer grip integrated with a round/oval curved trigger guard, small protruding grip safety midway down the rear backstrap, small ribbed magazine button behind trigger. Original automatic slide stop has NO large external manual release and there is NO manual thumb-safety lever. No Picatinny rail, no tactical adapter, no enlarged SR1M grip-safety paddle. Single seated flush 18-round magazine. Carefully match the exact sloping forward slide, plain grip and original guard silhouette from Image 1. Make a new neutral studio composition, not a reproduction of the source's cloth/background or copyright text. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "Project-generated model image; reference originals are not redistributed",
+    "source": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/sps-sr1-sr1m-eng/"
+  },
+  {
+    "id": "item-sr2",
+    "category": "item",
+    "path": "/art/item-sr2.png",
+    "prompt": "Generated illustration; not archival photography: SR-2 Veresk · original; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9a91",
+    "category": "item",
+    "path": "/art/item-9a91-early-olive-v4.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the verified generated 9a91 catalog image. Change ONLY its studio background to plain military olive-green woven canvas laid under the firearm. Photorealistic high-resolution product/reference photograph for the game's weapon catalog. 3:2 landscape, 1536x1024 composition. One entire weapon rests on plain MILITARY OLIVE-GREEN CANVAS, matte muted olive drab fabric with realistic coarse woven fibers, subtle shallow folds and natural soft shadow, no camouflage pattern or props. Controlled diffuse light clearly reveals black metal details, authentic materials and proportions. Full muzzle and grip/stock/magazine visible with margin, no cropping, no stretching. No people, hands, ammunition, extra weapons, UI, captions, watermark, fabricated markings, dramatic scene or stylization. Preserve the firearm exactly: same model/variant, silhouette, proportions, pose, full attached parts, materials, sights, control positions, stock and magazine geometry. Do not add or remove firearm components. Subject: ORIGINAL early 1990s Russian KBP 9A-91 compact 9x39 assault rifle, faithfully reproduce EARLY model from Image 1. Muzzle right. Short bare barrel, compact stamped blued-steel low rectangular receiver with rounded top cover, front handguard with original flat textured polymer panels as in Image 1, plain slim polymer pistol grip, original near-straight 20-round box magazine seated ahead of trigger, narrow flat steel top-folding stock EXTENDED left with small downturned buttplate. Use Image 1 as authority for early handguard, iron sights, receiver shape, stock, barrel, magazine and overall proportions; Images 2 and 3 only confirm basic 9A91 family geometry and differentiate later optic/ribbed-handguard versions. No optic, mount, silencer, VSK94 shoulder stock, AS Val integral suppressor, AK long curved magazine, tactical rails or accessories. Complete weapon visible including narrow stock and tiny exposed muzzle. Ignore its earlier gray-background instruction; use ONLY olive-drab canvas now. Keep its 3:2 landscape format and complete uncropped framing.",
+    "provenance": "generated-photorealistic-model-image",
+    "license": "Project-generated model image; reference originals are not redistributed",
+    "source": "https://commons.wikimedia.org/wiki/File:9A-91.jpg"
+  },
+  {
+    "id": "item-762x25",
+    "category": "item",
+    "path": "/art/item-762x25.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.62×25 mm Tokarev cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-762x38r",
+    "category": "item",
+    "path": "/art/item-762x38r.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.62×38 mmR Nagant cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-765x17",
+    "category": "item",
+    "path": "/art/item-765x17.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 7.65×17 mm Browning · .32 ACP; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9x21",
+    "category": "item",
+    "path": "/art/item-9x21.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 9×21 mm Russian Gyurza cartridges; use this exact local asset and retain its documented attribution."
+  },
+  {
+    "id": "item-9x18pmm",
+    "category": "item",
+    "path": "/art/item-9x18pmm.png",
+    "prompt": "Generated cartridge illustration; not an archival photograph: 9×18 mm PMM cartridges; use this exact local asset and retain its documented attribution."
+  }
+]

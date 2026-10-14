@@ -1,0 +1,317 @@
+[
+  {
+    "id": "rail-porter",
+    "name": "Railway baggage porter",
+    "location": "grozny",
+    "cash": 430,
+    "skills": [
+      4,
+      1,
+      3,
+      2,
+      5,
+      5
+    ],
+    "kit": [
+      "map",
+      "rope",
+      "hardtack"
+    ],
+    "clothing": "work-coat",
+    "companion": "boris",
+    "advantage": "A roomy travel bag and station-route experience",
+    "disadvantage": "Unarmed, with limited medical supplies",
+    "familiarity": "Civilian railway freight",
+    "route": "driver",
+    "rep": {
+      "civilian": 3
+    },
+    "bag": "bag-canvas-travel",
+    "supplies": {
+      "water": 2,
+      "hardtack": 3,
+      "rope": 1,
+      "map": 1,
+      "papers": 1,
+      "bandage": 1
+    },
+    "condition": 80
+  },
+  {
+    "id": "bakery-worker",
+    "name": "Bakery apprentice",
+    "location": "achkhoy",
+    "cash": 310,
+    "skills": [
+      5,
+      1,
+      4,
+      2,
+      3,
+      5
+    ],
+    "kit": [
+      "bread",
+      "rye",
+      "matches"
+    ],
+    "clothing": "coat",
+    "companion": "adam",
+    "advantage": "Food reserves and trusted household contacts",
+    "disadvantage": "Small schoolbag and no firearm experience",
+    "familiarity": "Village bakers and food queues",
+    "route": "displaced",
+    "rep": {
+      "civilian": 5
+    },
+    "bag": "bag-school",
+    "supplies": {
+      "bread": 4,
+      "rye": 2,
+      "water": 1,
+      "matches": 1,
+      "cloth": 1,
+      "papers": 1
+    },
+    "condition": 85
+  },
+  {
+    "id": "postal-runner",
+    "name": "Informal postal runner",
+    "location": "argun",
+    "cash": 390,
+    "skills": [
+      4,
+      1,
+      4,
+      2,
+      5,
+      4
+    ],
+    "kit": [
+      "map",
+      "papers",
+      "torch"
+    ],
+    "clothing": "padded-jacket",
+    "companion": "timur",
+    "advantage": "Compact kit, documents and good route observation",
+    "disadvantage": "No firearm and little food or medicine",
+    "familiarity": "Household messages and local foot routes",
+    "route": "displaced",
+    "rep": {
+      "civilian": 4
+    },
+    "bag": "bag-canvas-shoulder",
+    "supplies": {
+      "water": 1,
+      "hardtack": 2,
+      "map": 1,
+      "compass": 1,
+      "torch": 1,
+      "papers": 1,
+      "bandage": 1
+    },
+    "condition": 80
+  },
+  {
+    "id": "river-worker",
+    "name": "River landing worker",
+    "location": "chervlennaya",
+    "cash": 470,
+    "skills": [
+      5,
+      2,
+      3,
+      2,
+      4,
+      4
+    ],
+    "kit": [
+      "rope",
+      "knife",
+      "torch"
+    ],
+    "clothing": "work-coat",
+    "companion": "boris",
+    "advantage": "Useful rope, work gear and practical endurance",
+    "disadvantage": "Limited bag capacity and no vehicle or firearm",
+    "familiarity": "River cargo landings",
+    "route": "driver",
+    "rep": {
+      "civilian": 3
+    },
+    "bag": "bag-field-utility",
+    "supplies": {
+      "rope": 1,
+      "knife": 1,
+      "torch": 1,
+      "boots": 1,
+      "water": 2,
+      "tin": 1,
+      "papers": 1
+    },
+    "condition": 70
+  },
+  {
+    "id": "shopkeeper",
+    "name": "Small-shop proprietor",
+    "location": "gudermes",
+    "cash": 760,
+    "skills": [
+      3,
+      1,
+      5,
+      2,
+      3,
+      6
+    ],
+    "kit": [
+      "soap",
+      "tea",
+      "sugar"
+    ],
+    "clothing": "coat",
+    "companion": "madina",
+    "advantage": "Cash, bargaining experience and useful small trade goods",
+    "disadvantage": "Unarmed and inexperienced outdoors",
+    "familiarity": "Civilian household retail",
+    "route": "driver",
+    "rep": {
+      "civilian": 5
+    },
+    "bag": "bag-courier-fur",
+    "supplies": {
+      "soap": 3,
+      "tea": 2,
+      "sugar": 2,
+      "tin": 2,
+      "water": 1,
+      "papers": 1,
+      "cloth": 1
+    },
+    "condition": 85
+  },
+  {
+    "id": "backroom-runner",
+    "name": "Backroom delivery associate",
+    "location": "grozny",
+    "cash": 290,
+    "skills": [
+      4,
+      3,
+      2,
+      1,
+      5,
+      5
+    ],
+    "kit": [
+      "pm",
+      "9x18",
+      "papers"
+    ],
+    "clothing": "work-coat",
+    "companion": "timur",
+    "advantage": "A worn basic sidearm and discreet-route experience",
+    "disadvantage": "Poor local trust, little cash and weak first aid",
+    "familiarity": "PM pistol; informal deliveries",
+    "route": "displaced",
+    "rep": {
+      "civilian": -4,
+      "federal": -3
+    },
+    "bag": "bag-civilian-concealment",
+    "supplies": {
+      "pm": 1,
+      "9x18": 8,
+      "papers": 1,
+      "torch": 1,
+      "hardtack": 2,
+      "water": 1,
+      "bandage": 1
+    },
+    "condition": 48
+  },
+  {
+    "id": "armory-clerk",
+    "name": "Former supply-room clerk",
+    "location": "tolstoy",
+    "cash": 240,
+    "skills": [
+      3,
+      3,
+      4,
+      2,
+      4,
+      4
+    ],
+    "kit": [
+      "pm",
+      "9x18",
+      "ration",
+      "papers"
+    ],
+    "clothing": "afghanka",
+    "companion": "lev",
+    "advantage": "Basic sidearm, ration stores and allocation paperwork",
+    "disadvantage": "Low savings and conspicuous surplus clothing",
+    "familiarity": "PM pistol; routine supply paperwork",
+    "route": "driver",
+    "rep": {
+      "federal": 3,
+      "civilian": 0
+    },
+    "bag": "bag-field-utility",
+    "supplies": {
+      "pm": 1,
+      "9x18": 8,
+      "ration": 2,
+      "papers": 1,
+      "map": 1,
+      "bandage": 2,
+      "water": 1
+    },
+    "condition": 55
+  },
+  {
+    "id": "forestry-warden",
+    "name": "Forestry caretaker",
+    "location": "bamut",
+    "cash": 210,
+    "skills": [
+      5,
+      3,
+      2,
+      2,
+      5,
+      3
+    ],
+    "kit": [
+      "shotgun",
+      "12g",
+      "compass"
+    ],
+    "clothing": "padded-jacket",
+    "companion": "umar",
+    "advantage": "Warm field clothing, a basic hunting gun and outdoor knowledge",
+    "disadvantage": "Few cartridges, little cash and limited negotiations",
+    "familiarity": "Civilian hunting shotgun; forest maintenance",
+    "route": "guide",
+    "rep": {
+      "civilian": 2
+    },
+    "bag": "bag",
+    "supplies": {
+      "shotgun": 1,
+      "12g": 6,
+      "compass": 1,
+      "rope": 1,
+      "knife": 1,
+      "boots": 1,
+      "hardtack": 2,
+      "water": 1,
+      "papers": 1
+    },
+    "condition": 57
+  }
+]

@@ -1,0 +1,5 @@
+import {english,literal} from './messages';
+export interface RecordedTrack {id:string;type:string;path:string;title:string;performer:string;category?:string;displayTitle?:string;periodLabel?:string;recordingYear?:number;recordingPeriod?:string;}
+export function recordedMusicGroups(all:readonly RecordedTrack[]){const tracks=all.filter(t=>t.type==='music');const groups:{label:string;entries:{track:RecordedTrack;index:number}[]}[]=[];tracks.forEach((track,index)=>{const label=track.category||english("phrase.598721d5364e5f");let group=groups.find(g=>g.label===label);if(!group){group={label,entries:[]};groups.push(group);}group.entries.push({track,index});});return groups;}
+export function recordedTrackLabel(track:RecordedTrack){const title=track.displayTitle||track.title.split(' · ')[0];const period=track.periodLabel||track.recordingPeriod||track.recordingYear;return [title,track.performer,period].filter(Boolean).join(' · ');}
+export function nextRecordedTrack(index:number,count:number,direction=1){return count>0?((index+direction)%count+count)%count:0;}

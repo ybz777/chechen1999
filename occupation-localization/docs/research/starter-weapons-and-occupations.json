@@ -1,0 +1,426 @@
+{
+  "auditedAt": "2026-10-14T05:22:38.911Z",
+  "activeGameDirectory": "C:/Users/aaron/OneDrive/Desktop/1999-1/game",
+  "existingOccupationCount": 24,
+  "existingOccupations": [
+    {
+      "id": "displaced",
+      "name": "Displaced schoolteacher"
+    },
+    {
+      "id": "medic",
+      "name": "Civilian clinic orderly"
+    },
+    {
+      "id": "driver",
+      "name": "Workshop driver"
+    },
+    {
+      "id": "guide",
+      "name": "Foothill shepherd"
+    },
+    {
+      "id": "professional",
+      "name": "Former professional soldier"
+    },
+    {
+      "id": "conscript",
+      "name": "Returned conscript"
+    },
+    {
+      "id": "nco",
+      "name": "Former military NCO"
+    },
+    {
+      "id": "officer",
+      "name": "Former junior officer"
+    },
+    {
+      "id": "police",
+      "name": "Former police constable"
+    },
+    {
+      "id": "guard",
+      "name": "Former depot security guard"
+    },
+    {
+      "id": "combat-medic",
+      "name": "Former combat medic"
+    },
+    {
+      "id": "field-mechanic",
+      "name": "Former field mechanic"
+    },
+    {
+      "id": "truck-driver",
+      "name": "Former truck driver"
+    },
+    {
+      "id": "scout",
+      "name": "Former reconnaissance scout"
+    },
+    {
+      "id": "border-worker",
+      "name": "Former checkpoint clerk"
+    },
+    {
+      "id": "hunter",
+      "name": "Former village hunter"
+    },
+    {
+      "id": "rural",
+      "name": "Rural household resident"
+    },
+    {
+      "id": "mountain-guide",
+      "name": "Mountain route guide"
+    },
+    {
+      "id": "responder",
+      "name": "Civilian emergency responder"
+    },
+    {
+      "id": "warehouse",
+      "name": "Former warehouse worker"
+    },
+    {
+      "id": "radio-tech",
+      "name": "Former radio technician"
+    },
+    {
+      "id": "construction",
+      "name": "Former construction worker"
+    },
+    {
+      "id": "civilian-trained",
+      "name": "Civilian shooting-club member"
+    },
+    {
+      "id": "market-trader",
+      "name": "Market transporter"
+    }
+  ],
+  "catalog": [
+    {
+      "id": "mp443",
+      "name": "MP-443 Grach",
+      "ammo": "9x19",
+      "cartridge": null,
+      "feed": 17,
+      "rarity": 4,
+      "year": 2003,
+      "introductionYear": null,
+      "startEligible": false,
+      "acquisitionProfile": null
+    },
+    {
+      "id": "kedr",
+      "name": "PP-91 Kedr",
+      "ammo": "9x18",
+      "cartridge": "9×18 mm Makarov",
+      "feed": 30,
+      "rarity": 4,
+      "year": 1999,
+      "introductionYear": 1994,
+      "startEligible": false,
+      "acquisitionProfile": "police"
+    },
+    {
+      "id": "skorpion",
+      "name": "vz. 61 Škorpion · 7.65 mm",
+      "ammo": "765x17",
+      "cartridge": "7.65×17 mm Browning (.32 ACP)",
+      "feed": 20,
+      "rarity": 5,
+      "year": 1999,
+      "introductionYear": 1961,
+      "startEligible": false,
+      "acquisitionProfile": "foreign"
+    },
+    {
+      "id": "tt33",
+      "name": "TT-33 Tokarev",
+      "ammo": "762x25",
+      "cartridge": "7.62×25 mm Tokarev",
+      "feed": 8,
+      "rarity": 4,
+      "year": 1999,
+      "introductionYear": 1933,
+      "startEligible": false,
+      "acquisitionProfile": "legacy"
+    },
+    {
+      "id": "nagant1895",
+      "name": "Nagant M1895 revolver",
+      "ammo": "762x38r",
+      "cartridge": "7.62×38 mmR Nagant",
+      "feed": 7,
+      "rarity": 5,
+      "year": 1999,
+      "introductionYear": 1895,
+      "startEligible": false,
+      "acquisitionProfile": "legacy"
+    }
+  ],
+  "newOccupationSuggestions": [
+    {
+      "id": "railway-porter",
+      "name": "Former railway porter",
+      "distinction": "Baggage handling and rail-yard observation, distinct from driving, mechanics and warehouse stock work.",
+      "skills": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        3
+      ],
+      "cash": 420,
+      "kit": [
+        "rope",
+        "cloth",
+        "map"
+      ],
+      "tradeoff": "Physical endurance and station familiarity; weak combat and no train or vehicle.",
+      "skillTotal": 18
+    },
+    {
+      "id": "bakery-worker",
+      "name": "Former bakery worker",
+      "distinction": "Household-scale food preparation and neighborhood exchange, distinct from rural farming and market transport.",
+      "skills": [
+        4,
+        1,
+        4,
+        2,
+        2,
+        4
+      ],
+      "cash": 380,
+      "kit": [
+        "bread",
+        "rye",
+        "pot"
+      ],
+      "tradeoff": "Modest prepared food; no firearm, weak scouting and ordinary medical skills.",
+      "skillTotal": 17
+    },
+    {
+      "id": "postal-runner",
+      "name": "Former postal runner",
+      "distinction": "Delivery routes and civilian correspondence, distinct from the displaced teacher and military checkpoint clerk.",
+      "skills": [
+        3,
+        1,
+        5,
+        2,
+        5,
+        3
+      ],
+      "cash": 340,
+      "kit": [
+        "letter",
+        "map",
+        "torch"
+      ],
+      "tradeoff": "People and street observation; little combat training or capital.",
+      "skillTotal": 19
+    },
+    {
+      "id": "river-worker",
+      "name": "Former river worker",
+      "distinction": "Riverbank labor and crossing familiarity, distinct from shepherding, hunting and mountain guiding.",
+      "skills": [
+        5,
+        2,
+        2,
+        2,
+        4,
+        2
+      ],
+      "cash": 280,
+      "kit": [
+        "rope",
+        "pot",
+        "tea"
+      ],
+      "tradeoff": "Endurance and basic boiling/camping kit; no boat, transport grant or new river mechanic promised.",
+      "skillTotal": 17
+    },
+    {
+      "id": "shopkeeper",
+      "name": "Former neighborhood shopkeeper",
+      "distinction": "Fixed-store retail and household supply contacts, distinct from market transporter logistics.",
+      "skills": [
+        3,
+        1,
+        5,
+        2,
+        2,
+        5
+      ],
+      "cash": 660,
+      "kit": [
+        "soap",
+        "cloth",
+        "tea"
+      ],
+      "tradeoff": "Retail negotiation and savings; weak combat and route observation; no shop income or merchandise refill.",
+      "skillTotal": 18
+    },
+    {
+      "id": "backroom-runner",
+      "name": "Former wholesale errand runner",
+      "distinction": "Delivery of orders between private storerooms and counters, distinct from warehouse labor and public market transport.",
+      "skills": [
+        3,
+        2,
+        4,
+        2,
+        4,
+        4
+      ],
+      "cash": 320,
+      "kit": [
+        "map",
+        "cloth",
+        "torch"
+      ],
+      "tradeoff": "Private introduction familiarity; little capital, no guaranteed dealer access and no assumed criminal or faction affiliation.",
+      "skillTotal": 19
+    },
+    {
+      "id": "supplyroom-clerk",
+      "name": "Former civilian supply-room clerk",
+      "distinction": "Counts, forms and receipts, distinct from physical warehouse labor and checkpoint processing.",
+      "skills": [
+        3,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "cash": 460,
+      "kit": [
+        "gauze",
+        "cloth",
+        "torch"
+      ],
+      "tradeoff": "Practical negotiation and inventory familiarity; no military quartermaster authority, free rare stock or firearm.",
+      "skillTotal": 18
+    },
+    {
+      "id": "forestry-warden",
+      "name": "Former forestry warden",
+      "distinction": "Woodland stewardship and foot patrol work, distinct from the hunting occupation’s firearm emphasis.",
+      "skills": [
+        5,
+        2,
+        2,
+        2,
+        5,
+        2
+      ],
+      "cash": 300,
+      "kit": [
+        "axe",
+        "compass",
+        "rope"
+      ],
+      "tradeoff": "Observation and ordinary woodland tools; no automatic police weapon, faction standing or service history.",
+      "skillTotal": 18
+    }
+  ],
+  "primarySources": [
+    {
+      "id": "pya-date-cartridge",
+      "url": "https://rostec.ru/media/news/izhevskiy-viking/",
+      "type": "Primary manufacturer-group historical article",
+      "claims": [
+        "Russian PYa adoption in March2003",
+        "9×19mm cartridge development associated with PYa"
+      ],
+      "limits": "General adoption, not evidence that a named fictional occupation or every unit had this weapon."
+    },
+    {
+      "id": "pya-modern-table",
+      "url": "https://roe.ru/pdfs/pdf_1053.pdf",
+      "type": "Primary state-exporter product sheet, contemporary",
+      "claims": [
+        "PYa uses9×19/7N21",
+        "Contemporary sheet lists18-round magazine"
+      ],
+      "limits": "Does not establish original2003 capacity; active catalog17 retained. Several generic mechanism sentences appear inconsistent with PYa and are not used here."
+    },
+    {
+      "id": "kedr-history",
+      "url": "https://zmgun.ru/history",
+      "type": "Primary manufacturer history",
+      "claims": [
+        "Serial PP-91 Kedr production from1994",
+        "Police/MVD use and limited special-unit supply"
+      ],
+      "limits": "Current general-use wording does not prove specific1999/2003/2006 Chechen holdings."
+    },
+    {
+      "id": "kedr-cartridge",
+      "url": "https://roe.ru/pdfs/pdf_6553.pdf",
+      "type": "Primary state-exporter product sheet",
+      "claims": [
+        "PP-91 Kedr uses9×18mmPM",
+        "20/30-round magazines"
+      ],
+      "limits": "No local occupation entitlement or conflict-specific unit issue inferred."
+    },
+    {
+      "id": "skorpion-introduction",
+      "url": "https://www.army.cz/assets/files/9954/vysadkari.pdf",
+      "type": "Primary Czech Ministry of Defence history publication",
+      "pages": "PDF41 / printed42",
+      "claims": [
+        "vz.61 Škorpion7.65mm introduced1961"
+      ],
+      "limits": "Czechoslovak history, not a North Caucasus holdings report."
+    },
+    {
+      "id": "skorpion-cartridge-capacity",
+      "url": "https://www.army.cz/assets/files/9334/zbrane_definit.pdf",
+      "type": "Primary Czech Ministry of Defence weapons handbook",
+      "pages": "PDF21–24 / printed22–25",
+      "claims": [
+        "Original vz.61 uses7.65×17Browning",
+        "10/20-round magazine options"
+      ],
+      "limits": "Supports existing skorpion/765x17/feed20, not CZ Scorpion9×19 or EVO3."
+    },
+    {
+      "id": "skorpion-variant-distinction",
+      "url": "https://www.army.cz/assets/multimedia-a-knihovna/casopisy/a-report/ar1_2016.pdf",
+      "type": "Primary Czech Ministry of Defence A-report1/2016",
+      "pages": "PDF15 / printed28–29 spread",
+      "claims": [
+        "Original vz.61 is7.65mmBrowning",
+        "Separate CZ Scorpion9×19 reached small-scale market in2003"
+      ],
+      "limits": "Do not transplant this2003/date9mm combination onto the existing original skorpion record."
+    }
+  ],
+  "constraints": [
+    "Reuse canonical mp443,kedr,skorpion records; no duplicates under dormant src/data IDs.",
+    "No global rarity reductions. TT33 rarity4 and Nagant1895 rarity5 remain excluded from guaranteed low-tier starters.",
+    "MP443 unavailable before2003. Kedr/originalSkorpion predate1999; later-start-only access is a gameplay balance gate, not a historical introduction claim.",
+    "Keep all three startEligible=false globally; use a tightly scoped date-gated exceptional starter rule if explicitly authorized.",
+    "Rare alternative replaces the normal firearm rather than adding another. Keep ammunition separate, limited and compatible; weapon starts unloaded.",
+    "Persist one seed per creation run so preview/re-render/back-navigation cannot reroll rare starter gear. Use the same chapter/seed in preview and fresh().",
+    "No gun from these civilian new-role suggestions by default; preserve role-specific tradeoffs and no implied faction entitlement.",
+    "Preserve existing main-start and UI progression. New skills use existing six-skill vector and at most20points.",
+    "Base kit already includes papers/matches/knife/bandages/bread/water. Suggested nonconsumable kits avoid a second identity-paper set or matches box; extra food/medical quantities are intentional."
+  ],
+  "implementationCautions": [
+    "Current Creator does not receive startYear; startingLoadout(profile) has no year input, while fresh(profile,startYear) calls it without chapter. Pass the selected year through both before adding date-dependent equipment.",
+    "Current starter purchase whitelist includes common ammo but excludes765x17. If exceptional Skorpion kit is authorized, derive allowed compatible loose ammo from actual selected kit, not a broad historical-ammunition unlock.",
+    "Current startingLoadout trusts bg.kit IDs and does not enforce startEligible or rarity. Add scoped validation for ordinary kits and an explicit audited rare exception path instead of weakening catalog eligibility.",
+    "Distinct occupation identities can still overlap economically; do not clone market-trader for shopkeeper or warehouse for supplyroom-clerk."
+  ]
+}

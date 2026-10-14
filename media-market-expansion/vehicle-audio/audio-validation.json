@@ -1,0 +1,37 @@
+{
+  "verifiedDate": "2026-10-13",
+  "assets": 20,
+  "uniqueHashes": 20,
+  "totalBytes": 6705520,
+  "clippedSamples": 0,
+  "allDecodablePCM": true,
+  "categories": {
+    "petrol-sedan": {
+      "start": 1,
+      "acceleration": 1,
+      "cruise": 3
+    },
+    "petrol-utility": {
+      "start": 2,
+      "acceleration": 2,
+      "cruise": 6
+    },
+    "diesel-armored": {
+      "start": 1,
+      "acceleration": 1,
+      "cruise": 3
+    }
+  },
+  "loopSourceCounts": {
+    "petrol-sedan": 3,
+    "petrol-utility": 6,
+    "diesel-armored": 3
+  },
+  "maxSeamDelta": 0.051179540391247294,
+  "notes": [
+    "WAV header/decode, distinct SHA256, finite non-silent PCM and nonclipping output verified.",
+    "Cruise means looped recorded engine bed; source may be idling rather than a road-speed recording.",
+    "Human listening and actual browser playback integration remain owner QA.",
+    "Long Rover source downloaded as complete 0-4194303 byte prefix; all excerpts precede 94 seconds."
+  ]
+}

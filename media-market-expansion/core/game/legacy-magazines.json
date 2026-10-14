@@ -1,0 +1,30 @@
+{
+  "mag-akm": {
+    "ammo": "762x39",
+    "capacity": 30
+  },
+  "mag-ak74": {
+    "ammo": "545",
+    "capacity": 30
+  },
+  "mag-svd": {
+    "ammo": "762r",
+    "capacity": 10
+  },
+  "mag-val": {
+    "ammo": "9x39",
+    "capacity": 20
+  },
+  "mag-vss": {
+    "ammo": "9x39",
+    "capacity": 10
+  },
+  "mag-sv98": {
+    "ammo": "762r",
+    "capacity": 10
+  },
+  "mag-bizon": {
+    "ammo": "9x18",
+    "capacity": 64
+  }
+}

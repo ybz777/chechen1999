@@ -1,0 +1,8 @@
+- [x] Read both user requests and identify the active game runtime.
+- [ ] Trace and fix both merchant-opening paths through a shared function.
+- [ ] Audit and assign stable trader portraits with appropriate reuse/new images.
+- [ ] Remove portable magazine items and migrate old saves without losing rounds.
+- [ ] Integrate verified MP5A3/MP5K and six useful bags with unique images.
+- [ ] Add licensed vehicle phases and improve actual combat-event audio in Audio.tsx.
+- [ ] Remove only the dashboard Debug toggle; preserve Settings and campaign separation.
+- [ ] Run state-transition, migration, audio-lifecycle and economic-rarity tests, typecheck, asset validation, build and browser QA.

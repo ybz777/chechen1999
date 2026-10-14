@@ -1,0 +1,230 @@
+[
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "Internal 30-round capacity; compatible cartridges reloaded directly from reserve",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "submachine-gun",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 30,
+    "mechanism": "Closed-bolt roller-delayed blowback; semi-automatic and full-automatic",
+    "noise": 3,
+    "reliability": 0.975,
+    "id": "mp5a3",
+    "name": "HK MP5A3 · classic retractable stock",
+    "weight": 2.89,
+    "price": 11200,
+    "damage": 23,
+    "range": 150,
+    "precision": 0.79,
+    "handling": 1.08,
+    "introductionYear": 1970,
+    "aliases": [
+      "MP5A3",
+      "HK MP5 A3",
+      "Heckler & Koch MP5A3"
+    ],
+    "description": "Classic early A 3 with narrow retractable steel stock, slim polymer forearm and 225 mm barrel. Approximate 1970 configuration introduction. Factory manual specifies 2.72 kg bare firearm; this record includes a 0.17 kg empty integral 30-round feed device, while cartridges add weight separately. Exact-model 1999 Chechnya circulation is unverified: exceptionally rare individual private transfer only, never standard faction equipment. Combat statistics and price are game abstractions.",
+    "references": [
+      "https://s3.amazonaws.com/hk-manuals/files/Military/MP5/MP5_and_MP5k_Instruction_Manual_Spanish.pdf",
+      "https://www.heckler-koch.com/en/Products/Military%20and%20Law%20Enforcement/Submachine%20guns/MP5"
+    ],
+    "image": "/art/item-mp5a3.png"
+  },
+  {
+    "category": "Weapon",
+    "rarity": 6,
+    "year": 1999,
+    "acquisitionProfile": "western",
+    "sources": [
+      "specialist"
+    ],
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "reloadStyle": "Internal 30-round capacity; compatible cartridges reloaded directly from reserve",
+    "slot": "primary",
+    "role": "smg",
+    "subtype": "submachine-gun",
+    "ammo": "9x19",
+    "cartridge": "9×19 mm Parabellum",
+    "feed": 30,
+    "mechanism": "Closed-bolt roller-delayed blowback; semi-automatic and full-automatic",
+    "noise": 3,
+    "reliability": 0.975,
+    "id": "mp5k",
+    "name": "HK MP5K · original stockless compact",
+    "weight": 2.17,
+    "price": 11900,
+    "damage": 21,
+    "range": 75,
+    "precision": 0.7,
+    "handling": 1.11,
+    "introductionYear": 1976,
+    "aliases": [
+      "MP5K",
+      "HK MP5 K",
+      "Heckler & Koch MP5K"
+    ],
+    "description": "Original 1976 stockless 325 mm MP 5 K with 115 mm barrel, integrated vertical foregrip and rotary rear sight. Does not represent the later PDW, SP 89 or SP 5 K. Factory empty mass 2.00 kg plus 0.17 kg integral 30-round feed device; cartridges add weight separately. Exact-model 1999 Chechnya circulation is unverified: exceptionally rare individual private transfer only, never standard faction equipment. Combat statistics and price are game abstractions.",
+    "references": [
+      "https://s3.amazonaws.com/hk-manuals/files/Military/MP5/MP5_and_MP5k_Instruction_Manual_Spanish.pdf",
+      "https://www.americanrifleman.org/articles/2017/4/26/roller-delayed-revival-the-heckler-koch-sp5k/"
+    ],
+    "image": "/art/item-mp5k.png"
+  },
+  {
+    "id": "bag-civilian-concealment",
+    "name": "Plain civilian daypack",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 0.75,
+    "price": 280,
+    "capacity": 16,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "references": [
+      "https://www.jansport.com/en-us/blogs/gear-style/meet-the-heritage-collection"
+    ],
+    "description": "Unbranded dark-gray late 20 th-century nylon daypack with ordinary padded shoulder straps, zipper and plain exterior. Low-profile civilian appearance; concealment is visual character rather than a stealth-stat bonus. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-civilian-concealment.png"
+  },
+  {
+    "id": "bag-school",
+    "name": "Navy school backpack",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 0.45,
+    "price": 115,
+    "capacity": 10,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "references": [
+      "https://www.jansport.com/en-us/blogs/gear-style/meet-the-heritage-collection"
+    ],
+    "description": "Small unbranded school-style nylon backpack with one large compartment and a single front zip pocket. Generic 1990 s reconstruction, with no laptop sleeve, modern ports or logo. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-school.png"
+  },
+  {
+    "id": "bag-courier-fur",
+    "name": "Sheepskin-lined leather courier satchel",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 1.15,
+    "price": 380,
+    "capacity": 12,
+    "rarity": 3,
+    "year": 1999,
+    "sources": [
+      "civilian",
+      "specialist"
+    ],
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/107335",
+      "https://www.metmuseum.org/art/collection/search/787748"
+    ],
+    "description": "Plain handmade brown-leather shoulder satchel with sheepskin lining and simple buckle. Conservative locally plausible reconstruction; not an authenticated Chechen traditional artifact or a claim about one ethnic group. The cited Qarabagh textile bag is South Caucasian context and is not claimed as Chechen provenance. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-courier-fur.png"
+  },
+  {
+    "id": "bag-canvas-shoulder",
+    "name": "Canvas shoulder haversack",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 0.55,
+    "price": 155,
+    "capacity": 8,
+    "rarity": 1,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "references": [
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather",
+      "https://libatomprd01.uwaterloo.ca/index.php/haversack"
+    ],
+    "description": "Plain khaki cotton-canvas single-strap haversack with weather flap and two leather buckle tabs. Generic period carry bag rather than a specific foreign military issue. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-canvas-shoulder.png"
+  },
+  {
+    "id": "bag-canvas-travel",
+    "name": "Canvas travel holdall",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 1.05,
+    "price": 310,
+    "capacity": 18,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "civilian"
+    ],
+    "references": [
+      "https://americanhistory.si.edu/collections/object/nmah_1820103",
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather"
+    ],
+    "description": "Large olive cotton-canvas holdall with sewn webbing handles, metal zipper and long removable shoulder strap. Ordinary pre 2000 construction without tactical webbing or modern branding. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-canvas-travel.png"
+  },
+  {
+    "id": "bag-field-utility",
+    "name": "Surplus canvas field utility bag",
+    "category": "Backpack",
+    "slot": "backpack",
+    "weight": 0.65,
+    "price": 220,
+    "capacity": 6,
+    "rarity": 2,
+    "year": 1999,
+    "sources": [
+      "federal",
+      "specialist"
+    ],
+    "references": [
+      "https://libatomprd01.uwaterloo.ca/index.php/haversack",
+      "https://collections.hampshireculture.org.uk/object/bag-shoulder-bag-game-bag-style-cream-canvas-leather-trim-two-external-pockets-edged-leather"
+    ],
+    "description": "Compact khaki canvas shoulder field bag with simple divided compartment, full weather flap and webbing strap. Conservative Soviet-era-style surplus reconstruction; exact issued designation is unverified. No modern MOLLE fittings. Capacity is a game carry-mass bonus in kilograms, not a measured volume or certified load rating. Uses the single backpack equipment slot.",
+    "durability": 100,
+    "lootEligible": true,
+    "startEligible": false,
+    "subtype": "carry-bag",
+    "image": "/art/item-bag-field-utility.png"
+  }
+]

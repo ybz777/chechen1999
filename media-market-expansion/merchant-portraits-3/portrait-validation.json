@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-13",
+  "requested": 32,
+  "decoded": 32,
+  "uniqueNpcIds": 32,
+  "uniquePaths": 32,
+  "uniqueSha256": 32,
+  "dimensions": "1254x1254 PNG",
+  "allImagesVisuallyReviewed": true,
+  "thumbnailSizesReviewed": [
+    384,
+    80
+  ],
+  "bytes": 77169000,
+  "runtimeIntegrationTested": false
+}

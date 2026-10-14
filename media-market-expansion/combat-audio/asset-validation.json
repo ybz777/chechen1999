@@ -1,0 +1,263 @@
+{
+  "checkedAt": "2026-10-13",
+  "assets": 17,
+  "passed": 17,
+  "errors": [],
+  "validation": [
+    {
+      "id": "grenade-detonation",
+      "durationSeconds": 0.5595918367346939,
+      "sampleRate": 44100,
+      "bytes": 49400,
+      "sha256": "b3e9a54690c0d780b2cdad1adec2608deb4d5fb628cb5157c10064fee67ccea2",
+      "peakDBFS": -12.502549284835009,
+      "rmsDBFS": -22.000011018526664,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.5595918367346939
+      }
+    },
+    {
+      "id": "rocket-launch",
+      "durationSeconds": 1.6375056689342404,
+      "sampleRate": 22050,
+      "bytes": 72258,
+      "sha256": "68f2773f5b0887d2ebda0aada671ad73f08196e52f4378afc8b71cbdfd2c9b18",
+      "peakDBFS": -11.412173695969654,
+      "rmsDBFS": -22.000202917528622,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 1.6375056689342404
+      }
+    },
+    {
+      "id": "rocket-impact",
+      "durationSeconds": 1.5,
+      "sampleRate": 44100,
+      "bytes": 132344,
+      "sha256": "1f65e94c75845e45ff6b84093de1f3e26fa9cd5a403ad17b546e1f6002e4dacc",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -25.251509290350647,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 1.5
+      }
+    },
+    {
+      "id": "mortar-launch",
+      "durationSeconds": 2.3,
+      "sampleRate": 48000,
+      "bytes": 220844,
+      "sha256": "3d1749893cf44f1651c02d52b11ccbcbf21b17b7fdf939facabd32bad26cc2ea",
+      "peakDBFS": -11.662302983048116,
+      "rmsDBFS": -22.005022092712036,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 2.3
+      }
+    },
+    {
+      "id": "mortar-impact",
+      "durationSeconds": 1.5,
+      "sampleRate": 48000,
+      "bytes": 144044,
+      "sha256": "e40bfbd30c31bccc1658cdd1dd2907a1e89c2e2fc608e1ec0b01850da6ec61bc",
+      "peakDBFS": -6.020864997729863,
+      "rmsDBFS": -24.915856077435915,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 1.5
+      }
+    },
+    {
+      "id": "grenade-launch",
+      "durationSeconds": 0.4870068027210884,
+      "sampleRate": 44100,
+      "bytes": 42998,
+      "sha256": "a8701a76482bdd4f5f107e766d74cef7806e710ff5653065f0269de02c50499e",
+      "peakDBFS": -7.946085624415893,
+      "rmsDBFS": -22.00000756517649,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.4870068027210884
+      }
+    },
+    {
+      "id": "grenade-impact",
+      "durationSeconds": 0.6011111111111112,
+      "sampleRate": 44100,
+      "bytes": 53062,
+      "sha256": "fef6a91c5e4bb352bcc03fd9cab03e63656459b7891c5719ea230e1f62a6d495",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -23.58416471847018,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.6011111111111112
+      }
+    },
+    {
+      "id": "automatic-grenade-shot",
+      "durationSeconds": 0.196,
+      "sampleRate": 48000,
+      "bytes": 18860,
+      "sha256": "fecfc96ee957e39203f0af0a84e9237587171bdb81eb37b4c36831e082d640ee",
+      "peakDBFS": -7.707206972490702,
+      "rmsDBFS": -22.01456300667474,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0.676,
+        "durationSeconds": 0.196
+      }
+    },
+    {
+      "id": "heavy-mg-shot",
+      "durationSeconds": 0.102,
+      "sampleRate": 48000,
+      "bytes": 9836,
+      "sha256": "c7e07faf6cc0bae2188beeaee16dd45cc924e2b18dd206eb6703a0acb05c4d60",
+      "peakDBFS": -14.570867117607662,
+      "rmsDBFS": -22.034047785214838,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.102
+      }
+    },
+    {
+      "id": "machine-gun-shot",
+      "durationSeconds": 0.06420833333333334,
+      "sampleRate": 48000,
+      "bytes": 6208,
+      "sha256": "c057b211a2311e6d9c6a656e2eaa017426aee12b7430c0fa50fc0a32c487bd8d",
+      "peakDBFS": -9.612155309717243,
+      "rmsDBFS": -22.033132883548845,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.06420833333333334
+      }
+    },
+    {
+      "id": "sniper-shot",
+      "durationSeconds": 1.55,
+      "sampleRate": 48000,
+      "bytes": 148844,
+      "sha256": "15c2a9f218dedfdb6592f57dc45c8917482799ad8031754d8ed978f922e04e4c",
+      "peakDBFS": -6.020864997729863,
+      "rmsDBFS": -25.364510303909015,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 1.55
+      }
+    },
+    {
+      "id": "mp5-shot",
+      "durationSeconds": 0.9,
+      "sampleRate": 48000,
+      "bytes": 86444,
+      "sha256": "b4ba943ff7d6f97ee8395c823ca6ba63a67beeea09d49793106574b8ede99eb7",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -29.974151669508935,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 1.108,
+        "durationSeconds": 0.9
+      }
+    },
+    {
+      "id": "weapon-cycle",
+      "durationSeconds": 0.75,
+      "sampleRate": 48000,
+      "bytes": 72044,
+      "sha256": "9dba85b713f0e9f6be07cd3d2464337238f176f229e313e53db0d19d526ee23a",
+      "peakDBFS": -6.020864997729863,
+      "rmsDBFS": -26.291472464897154,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0.06,
+        "durationSeconds": 0.75
+      }
+    },
+    {
+      "id": "weapon-reload",
+      "durationSeconds": 1.5,
+      "sampleRate": 48000,
+      "bytes": 144044,
+      "sha256": "35d023e8b7beb4e9c8c1f127faf63fa56dee3753fc6ed428caefabbcf6bde4a2",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -37.58465151556959,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 1,
+      "sourceCrop": {
+        "startSeconds": 0.95,
+        "durationSeconds": 1.5
+      }
+    },
+    {
+      "id": "weapon-dryfire",
+      "durationSeconds": 0.45,
+      "sampleRate": 48000,
+      "bytes": 43244,
+      "sha256": "d86ca53a80dc8aae516dd3ee8e85ca2b7b2cb6b96996c96e5dc1746b1a4f4f93",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -28.16278949030017,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 0.3,
+        "durationSeconds": 0.45
+      }
+    },
+    {
+      "id": "ppsh-shot",
+      "durationSeconds": 0.9,
+      "sampleRate": 48000,
+      "bytes": 86444,
+      "sha256": "208dd6a17cb153b65665c21c7c08120326d1f48d5e435df9629888b224cb9f07",
+      "peakDBFS": -6.020334836919244,
+      "rmsDBFS": -29.28052301021485,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 0,
+      "sourceCrop": {
+        "startSeconds": 1.6,
+        "durationSeconds": 0.9
+      }
+    },
+    {
+      "id": "m16-single-shot",
+      "durationSeconds": 0.24,
+      "sampleRate": 48000,
+      "bytes": 23084,
+      "sha256": "c8fb2c1111b8a97e4bab6e02606decd4ecd6625600035a02892aadbbfc8a39b0",
+      "peakDBFS": -9.193524329079283,
+      "rmsDBFS": -22.00429492351192,
+      "clippedSamples": 0,
+      "sourceClippedSamples": 364,
+      "sourceCrop": {
+        "startSeconds": 0,
+        "durationSeconds": 0.24
+      }
+    }
+  ]
+}

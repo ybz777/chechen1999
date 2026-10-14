@@ -1,0 +1,62 @@
+{
+  "128160": {
+    "vehicle": "Diesel truck (exact model not supplied)",
+    "engine": "Heavy diesel",
+    "note": "Real idling heavy truck engine recording; looped engine bed suitable for diesel travel, not model-specific."
+  },
+  "135505": {
+    "vehicle": "1993 Rover 620Si petrol Honda engine",
+    "engine": "Petrol inline-four",
+    "note": "Real engine-bay recording of start and driving. Surrogate for inline-four petrol vehicles, not Russian model audio."
+  },
+  "203963": {
+    "vehicle": "Worn Range Rover V8",
+    "engine": "Petrol V8",
+    "note": "Real worn utility-vehicle engine rev/settling recording. Brief varying-RPM loop retains natural recording character; not a sustained-speed measurement."
+  },
+  "391671": {
+    "vehicle": "Chevrolet Caprice",
+    "engine": "Petrol V8 (creator tags)",
+    "note": "Real low engine-speed and drive-away recording. V8 engine surrogate for GAZ-66; source is a sedan, not the Russian truck."
+  },
+  "405322": {
+    "vehicle": "2004 Saturn Vue manual transmission",
+    "engine": "2.2-litre petrol inline-four for the manual-transmission model",
+    "note": "Real starting and idling SUV engine recording; quieter stationary engine bed looped as travel audio, not a claimed road recording."
+  },
+  "425158": {
+    "vehicle": "Fiat Punto Grande gasoline model",
+    "engine": "Petrol inline-four",
+    "note": "Real petrol start/idle/stop recording; petrol Grande Punto variants are inline-four. Loop is a recorded stationary engine bed, not a claimed Russian-vehicle recording."
+  },
+  "435656": {
+    "vehicle": "1980s Ford LTL 9000 diesel semi tractor",
+    "engine": "Heavy diesel; exact engine not supplied",
+    "note": "Real heavy-diesel start/idle recording. Loop is idle recorded engine bed, not a claimed BTR-80 field recording."
+  },
+  "478130": {
+    "vehicle": "2010 Dodge diesel truck",
+    "engine": "Diesel; exact engine not supplied",
+    "note": "Separate original recording of idling diesel truck; not a copy of the throttle clip."
+  },
+  "478134": {
+    "vehicle": "2010 Dodge diesel truck",
+    "engine": "Diesel; exact engine not supplied",
+    "note": "Real diesel truck throttle recording; surrogate for diesel acceleration."
+  },
+  "610773": {
+    "vehicle": "Ford F150 4.6 V8 pickup",
+    "engine": "4.6-litre petrol V8",
+    "note": "Real pickup start and idle recording; class-appropriate petrol V8 surrogate for GAZ-66, not an exact ZMZ-66 recording."
+  },
+  "808203": {
+    "vehicle": "2009 1-litre petrol compact car (model not supplied)",
+    "engine": "Small petrol four-stroke",
+    "note": "Real cabin driving recording. Selected early excerpts avoid the later horn and potholes; surrogate, not model-specific."
+  },
+  "847175": {
+    "vehicle": "Mercedes automatic petrol car (exact engine/model not supplied)",
+    "engine": "Petrol engine, cylinder count unverified",
+    "note": "Real start, acceleration and driving recording; category-level petrol sedan surrogate only."
+  }
+}

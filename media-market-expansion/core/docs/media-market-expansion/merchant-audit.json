@@ -1,0 +1,842 @@
+[
+  {
+    "id": "grozny-provisions",
+    "npc": "grozny-provisions",
+    "city": "grozny",
+    "name": "Grozny · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "grozny-medical",
+    "npc": "grozny-medical",
+    "city": "grozny",
+    "name": "Grozny · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "grozny-general",
+    "npc": "grozny-general",
+    "city": "grozny",
+    "name": "Grozny · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "grozny-clothing",
+    "npc": "grozny-clothing",
+    "city": "grozny",
+    "name": "Grozny · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "grozny-tools",
+    "npc": "grozny-tools",
+    "city": "grozny",
+    "name": "Grozny · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "grozny-valuables",
+    "npc": "grozny-valuables",
+    "city": "grozny",
+    "name": "Grozny · Barter desk",
+    "role": "valuables",
+    "type": "static"
+  },
+  {
+    "id": "grozny-surplus",
+    "npc": "grozny-surplus",
+    "city": "grozny",
+    "name": "Grozny · Surplus depot",
+    "role": "surplus",
+    "type": "static"
+  },
+  {
+    "id": "grozny-firearms",
+    "npc": "grozny-firearms",
+    "city": "grozny",
+    "name": "Grozny · Licensed arms contact",
+    "role": "firearms",
+    "type": "static"
+  },
+  {
+    "id": "argun-provisions",
+    "npc": "madina",
+    "city": "argun",
+    "name": "Madina · Argun provisions",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "argun-medical",
+    "npc": "argun-medical",
+    "city": "argun",
+    "name": "Argun · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "argun-tools",
+    "npc": "argun-tools",
+    "city": "argun",
+    "name": "Argun · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "argun-clothing",
+    "npc": "argun-clothing",
+    "city": "argun",
+    "name": "Argun · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "argun-surplus",
+    "npc": "argun-surplus",
+    "city": "argun",
+    "name": "Argun · Surplus depot",
+    "role": "surplus",
+    "type": "static"
+  },
+  {
+    "id": "argun-firearms",
+    "npc": "argun-firearms",
+    "city": "argun",
+    "name": "Argun · Licensed arms contact",
+    "role": "firearms",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-provisions",
+    "npc": "madina",
+    "city": "gudermes",
+    "name": "Madina · Gudermes provisions",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-medical",
+    "npc": "gudermes-medical",
+    "city": "gudermes",
+    "name": "Gudermes · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-tools",
+    "npc": "gudermes-tools",
+    "city": "gudermes",
+    "name": "Gudermes · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-clothing",
+    "npc": "gudermes-clothing",
+    "city": "gudermes",
+    "name": "Gudermes · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-surplus",
+    "npc": "gudermes-surplus",
+    "city": "gudermes",
+    "name": "Gudermes · Surplus depot",
+    "role": "surplus",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-firearms",
+    "npc": "gudermes-firearms",
+    "city": "gudermes",
+    "name": "Gudermes · Licensed arms contact",
+    "role": "firearms",
+    "type": "static"
+  },
+  {
+    "id": "shali-provisions",
+    "npc": "shali-provisions",
+    "city": "shali",
+    "name": "Shali · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "shali-medical",
+    "npc": "shali-medical",
+    "city": "shali",
+    "name": "Shali · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "shali-tools",
+    "npc": "shali-tools",
+    "city": "shali",
+    "name": "Shali · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "shali-clothing",
+    "npc": "shali-clothing",
+    "city": "shali",
+    "name": "Shali · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "shali-surplus",
+    "npc": "shali-surplus",
+    "city": "shali",
+    "name": "Shali · Surplus depot",
+    "role": "surplus",
+    "type": "static"
+  },
+  {
+    "id": "shali-firearms",
+    "npc": "shali-firearms",
+    "city": "shali",
+    "name": "Shali · Licensed arms contact",
+    "role": "firearms",
+    "type": "static"
+  },
+  {
+    "id": "urus-provisions",
+    "npc": "urus-provisions",
+    "city": "urus",
+    "name": "Urus-Martan · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "urus-medical",
+    "npc": "urus-medical",
+    "city": "urus",
+    "name": "Urus-Martan · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "urus-tools",
+    "npc": "urus-tools",
+    "city": "urus",
+    "name": "Urus-Martan · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "urus-clothing",
+    "npc": "urus-clothing",
+    "city": "urus",
+    "name": "Urus-Martan · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "urus-surplus",
+    "npc": "urus-surplus",
+    "city": "urus",
+    "name": "Urus-Martan · Surplus depot",
+    "role": "surplus",
+    "type": "static"
+  },
+  {
+    "id": "urus-firearms",
+    "npc": "urus-firearms",
+    "city": "urus",
+    "name": "Urus-Martan · Licensed arms contact",
+    "role": "firearms",
+    "type": "static"
+  },
+  {
+    "id": "achkhoy-provisions",
+    "npc": "achkhoy-provisions",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "achkhoy-general",
+    "npc": "achkhoy-general",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "samashki-general",
+    "npc": "samashki-general",
+    "city": "samashki",
+    "name": "Samashki · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "slep-provisions",
+    "npc": "slep-provisions",
+    "city": "slep",
+    "name": "Sleptsovsk · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "slep-general",
+    "npc": "slep-general",
+    "city": "slep",
+    "name": "Sleptsovsk · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "nazran-provisions",
+    "npc": "nazran-provisions",
+    "city": "nazran",
+    "name": "Nazran · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "nazran-medical",
+    "npc": "nazran-medical",
+    "city": "nazran",
+    "name": "Nazran · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "nazran-general",
+    "npc": "nazran-general",
+    "city": "nazran",
+    "name": "Nazran · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "nazran-clothing",
+    "npc": "nazran-clothing",
+    "city": "nazran",
+    "name": "Nazran · Clothing seller",
+    "role": "clothing",
+    "type": "static"
+  },
+  {
+    "id": "nazran-tools",
+    "npc": "nazran-tools",
+    "city": "nazran",
+    "name": "Nazran · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "nazran-valuables",
+    "npc": "nazran-valuables",
+    "city": "nazran",
+    "name": "Nazran · Barter desk",
+    "role": "valuables",
+    "type": "static"
+  },
+  {
+    "id": "tolstoy-provisions",
+    "npc": "tolstoy-provisions",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "tolstoy-general",
+    "npc": "tolstoy-general",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "chervlennaya-provisions",
+    "npc": "chervlennaya-provisions",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "chervlennaya-general",
+    "npc": "chervlennaya-general",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "shelkovskaya-provisions",
+    "npc": "shelkovskaya-provisions",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "shelkovskaya-general",
+    "npc": "shelkovskaya-general",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "kurchaloy-provisions",
+    "npc": "kurchaloy-provisions",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Provisions stall",
+    "role": "provisions",
+    "type": "static"
+  },
+  {
+    "id": "kurchaloy-general",
+    "npc": "kurchaloy-general",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "vedeno-general",
+    "npc": "vedeno-general",
+    "city": "vedeno",
+    "name": "Vedeno · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "nozhay-general",
+    "npc": "nozhay-general",
+    "city": "nozhay",
+    "name": "Nozhay-Yurt · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "shatoy-general",
+    "npc": "shatoy-general",
+    "city": "shatoy",
+    "name": "Shatoy · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "gorge-general",
+    "npc": "gorge-general",
+    "city": "gorge",
+    "name": "Argun gorge · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "itum-general",
+    "npc": "itum-general",
+    "city": "itum",
+    "name": "Itum-Kali · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "bamut-general",
+    "npc": "bamut-general",
+    "city": "bamut",
+    "name": "Bamut · Household counter",
+    "role": "general",
+    "type": "static"
+  },
+  {
+    "id": "vedeno-medical",
+    "npc": "vedeno-medical",
+    "city": "vedeno",
+    "name": "Vedeno · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "vedeno-tools",
+    "npc": "vedeno-tools",
+    "city": "vedeno",
+    "name": "Vedeno · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "nozhay-medical",
+    "npc": "nozhay-medical",
+    "city": "nozhay",
+    "name": "Nozhay-Yurt · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "nozhay-tools",
+    "npc": "nozhay-tools",
+    "city": "nozhay",
+    "name": "Nozhay-Yurt · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "shatoy-medical",
+    "npc": "shatoy-medical",
+    "city": "shatoy",
+    "name": "Shatoy · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "shatoy-tools",
+    "npc": "shatoy-tools",
+    "city": "shatoy",
+    "name": "Shatoy · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "gorge-medical",
+    "npc": "gorge-medical",
+    "city": "gorge",
+    "name": "Argun gorge · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "gorge-tools",
+    "npc": "gorge-tools",
+    "city": "gorge",
+    "name": "Argun gorge · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "itum-medical",
+    "npc": "itum-medical",
+    "city": "itum",
+    "name": "Itum-Kali · Clinic dispensary",
+    "role": "medical",
+    "type": "static"
+  },
+  {
+    "id": "itum-tools",
+    "npc": "itum-tools",
+    "city": "itum",
+    "name": "Itum-Kali · Repair workshop",
+    "role": "tools",
+    "type": "static"
+  },
+  {
+    "id": "grozny-rare",
+    "npc": "grozny-rare",
+    "city": "grozny",
+    "name": "Grozny · Private equipment contact",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "gudermes-rare",
+    "npc": "gudermes-rare",
+    "city": "gudermes",
+    "name": "Gudermes · Private equipment contact",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "shali-rare",
+    "npc": "shali-rare",
+    "city": "shali",
+    "name": "Shali · Private equipment contact",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "argun-rare",
+    "npc": "argun-rare",
+    "city": "argun",
+    "name": "Argun · Private equipment contact",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "vedeno-rare",
+    "npc": "vedeno-rare",
+    "city": "vedeno",
+    "name": "Vedeno · Private equipment contact",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "kheda",
+    "npc": "kheda",
+    "city": "cache",
+    "name": "Kheda · private specialist",
+    "role": "rare",
+    "type": "hidden"
+  },
+  {
+    "id": "grozny-fuel",
+    "npc": "grozny-fuel",
+    "city": "grozny",
+    "name": "Grozny · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "grozny-vehicles",
+    "npc": "grozny-vehicles",
+    "city": "grozny",
+    "name": "Grozny · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "argun-fuel",
+    "npc": "argun-fuel",
+    "city": "argun",
+    "name": "Argun · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "argun-vehicles",
+    "npc": "argun-vehicles",
+    "city": "argun",
+    "name": "Argun · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-fuel",
+    "npc": "gudermes-fuel",
+    "city": "gudermes",
+    "name": "Gudermes · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "gudermes-vehicles",
+    "npc": "gudermes-vehicles",
+    "city": "gudermes",
+    "name": "Gudermes · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "shali-fuel",
+    "npc": "shali-fuel",
+    "city": "shali",
+    "name": "Shali · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "shali-vehicles",
+    "npc": "shali-vehicles",
+    "city": "shali",
+    "name": "Shali · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "urus-fuel",
+    "npc": "urus-fuel",
+    "city": "urus",
+    "name": "Urus-Martan · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "urus-vehicles",
+    "npc": "urus-vehicles",
+    "city": "urus",
+    "name": "Urus-Martan · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "achkhoy-fuel",
+    "npc": "achkhoy-fuel",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "achkhoy-vehicles",
+    "npc": "achkhoy-vehicles",
+    "city": "achkhoy",
+    "name": "Achkhoy-Martan · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "slep-fuel",
+    "npc": "slep-fuel",
+    "city": "slep",
+    "name": "Sleptsovsk · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "slep-vehicles",
+    "npc": "slep-vehicles",
+    "city": "slep",
+    "name": "Sleptsovsk · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "nazran-fuel",
+    "npc": "nazran-fuel",
+    "city": "nazran",
+    "name": "Nazran · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "nazran-vehicles",
+    "npc": "nazran-vehicles",
+    "city": "nazran",
+    "name": "Nazran · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "tolstoy-fuel",
+    "npc": "tolstoy-fuel",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "tolstoy-vehicles",
+    "npc": "tolstoy-vehicles",
+    "city": "tolstoy",
+    "name": "Tolstoy-Yurt · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "chervlennaya-fuel",
+    "npc": "chervlennaya-fuel",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "chervlennaya-vehicles",
+    "npc": "chervlennaya-vehicles",
+    "city": "chervlennaya",
+    "name": "Chervlennaya · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "shelkovskaya-fuel",
+    "npc": "shelkovskaya-fuel",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "shelkovskaya-vehicles",
+    "npc": "shelkovskaya-vehicles",
+    "city": "shelkovskaya",
+    "name": "Shelkovskaya · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "kurchaloy-fuel",
+    "npc": "kurchaloy-fuel",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Fuel supply counter",
+    "role": "fuel",
+    "type": "static"
+  },
+  {
+    "id": "kurchaloy-vehicles",
+    "npc": "kurchaloy-vehicles",
+    "city": "kurchaloy",
+    "name": "Kurchaloy · Used-vehicle yard",
+    "role": "vehicles",
+    "type": "static"
+  },
+  {
+    "id": "boris-roaming",
+    "npc": "boris",
+    "city": "shali",
+    "name": "Boris · traveling parts seller",
+    "role": "tools",
+    "type": "roaming"
+  },
+  {
+    "id": "roaming-provisions",
+    "npc": "roaming-provisions",
+    "city": "grozny",
+    "name": "Zaira · traveling food seller",
+    "role": "provisions",
+    "type": "roaming"
+  },
+  {
+    "id": "roaming-clothing",
+    "npc": "roaming-clothing",
+    "city": "nazran",
+    "name": "Suleiman · clothing and barter",
+    "role": "clothing",
+    "type": "roaming"
+  },
+  {
+    "id": "city-food",
+    "npc": "city-food",
+    "city": "tolstoy",
+    "name": "Traveling food cart",
+    "role": "provisions",
+    "type": "roaming"
+  },
+  {
+    "id": "city-medical",
+    "npc": "city-medical",
+    "city": "grozny",
+    "name": "Traveling medical supplier",
+    "role": "medical",
+    "type": "roaming"
+  },
+  {
+    "id": "city-clothing",
+    "npc": "city-clothing",
+    "city": "nazran",
+    "name": "Secondhand clothing seller",
+    "role": "clothing",
+    "type": "roaming"
+  },
+  {
+    "id": "city-surplus",
+    "npc": "city-surplus",
+    "city": "tolstoy",
+    "name": "Northern surplus intermediary",
+    "role": "surplus",
+    "type": "roaming"
+  },
+  {
+    "id": "city-cargo",
+    "npc": "city-cargo",
+    "city": "gudermes",
+    "name": "Passing cargo merchant",
+    "role": "general",
+    "type": "roaming"
+  }
+]

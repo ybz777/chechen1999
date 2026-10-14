@@ -1,0 +1,2647 @@
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=0">
+    <meta name="theme-color" content="#000000">
+    <title>Freesound - military sounds by qubodup</title>
+    <meta name="description" content="Freesound: collaborative database of creative-commons licensed sound for musicians and sound lovers. Have you freed your sound today?">
+    <meta name="keywords" content="free, sound">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#fd5b65">
+    <meta name="theme-color" content="#fd5b65">
+    <meta name="msapplication-config" content="none" />
+    
+    
+    
+    
+    <link id="style" rel="stylesheet" href="/static/bw-frontend/dist/index.d2ba5ddf55c7.css">
+    
+    
+</head>
+<body>
+    <noscript>
+        You need to enable JavaScript to run this app.
+    </noscript>
+    
+
+<div class="modal " id="loginModal" tabindex="-1" role="dialog" aria-label="Login modal" aria-hidden="true">
+    <div class="modal-wrapper">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="close" data-dismiss="modal" aria-label="Close">
+                        <span class="bw-icon-close ">
+    
+</span>
+                    </span>
+                </div>
+                <div class="modal-body">
+                    
+<div class="col-12">
+    <div class="text-center">
+        <h4 class="v-spacing-5">Log in to Freesound</h4>
+        <form id="loginForm" class="bw-form bw-form-less-spacing" method="post" action="/home/login/"><input type="hidden" name="csrfmiddlewaretoken" value="VsNrJ0j5UWxYUpyNDiQBB0ahB2UiIO8OCMXxwb3wTOf0j9qVM1HM2FlScFCbEgVk">
+            <p>
+    <label for="id_username">Username:</label>
+    <input type="text" name="username" autofocus autocapitalize="none" autocomplete="username" maxlength="150" placeholder="Enter your email or username" required id="id_username">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_password">Password:</label>
+    <input type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required id="id_password">
+    
+    
+      
+    
+  </p>
+            <input type="hidden" name="next" value="/people/qubodup/packs/4366/" />
+            <button type="submit" class="btn-primary v-spacing-top-2">Log in</button>
+        </form>
+    </div>
+</div>
+
+                </div>
+                <div class="modal-footer">
+                    
+    <a class="v-spacing-top-3" data-toggle="problems-logging-in-modal">Problems logging in?</a>
+
+                </div>
+                <div class="modal-extra-info">
+                    
+    <a data-toggle="registration-modal">Don't have an account? Join now</a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+
+<div class="modal " id="problemsLoggingInModal" tabindex="-1" role="dialog" aria-label="Problems logging in modal" aria-hidden="true">
+    <div class="modal-wrapper">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="close" data-dismiss="modal" aria-label="Close">
+                        <span class="bw-icon-close ">
+    
+</span>
+                    </span>
+                </div>
+                <div class="modal-body">
+                    
+<div class="col-12">
+    <div class="text-center">
+        <h4 class="v-spacing-5">Problems logging in?</h4>
+        <div class="text-grey v-spacing-top-negative-1 v-spacing-4">
+            Enter your email or username below and we'll send you a link to help you login into your account.
+        </div>
+        <form id="problemsLoggingInModalForm" class="bw-form bw-form-less-spacing" method="post" action="/home/problems/"><input type="hidden" name="csrfmiddlewaretoken" value="VsNrJ0j5UWxYUpyNDiQBB0ahB2UiIO8OCMXxwb3wTOf0j9qVM1HM2FlScFCbEgVk">
+            <p>
+    
+    <input type="text" name="username_or_email" maxlength="254" placeholder="Your email or username" required id="id_username_or_email">
+    
+    
+      
+    
+  </p>
+            <button id="recovery-account" type="submit" class="btn-primary v-spacing-top-2">Send me a link</button>
+        </form>
+    </div>
+</div>
+
+                </div>
+                <div class="modal-footer">
+                    
+    <a class="v-spacing-top-3" data-link="loginModal"><span class="bw-icon-chevron bw-icon__chevron_left">
+    
+</span> Back to log in</a>
+
+                </div>
+                <div class="modal-extra-info">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+
+<div class="modal " id="feedbackRegistration" tabindex="-1" role="dialog" aria-label="Registration complete modal" aria-hidden="true">
+    <div class="modal-wrapper">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="close" data-dismiss="modal" aria-label="Close">
+                        <span class="bw-icon-close ">
+    
+</span>
+                    </span>
+                </div>
+                <div class="modal-body">
+                    
+<div class="col-12">
+    <div class="text-center">
+        <h4 class="v-spacing-5">Almost there!</h4>
+        <p class="main-text">We've sent a verification link by email</p>
+        <p class="secondary-text">Didn't receive the email? Check your Spam folder, it may have been caught by a filter. If you still don't see it, you can <a href="/home/reactivate/">resend the verification email</a>.</p>
+    </div>
+</div>
+
+                </div>
+                <div class="modal-footer">
+                    
+                </div>
+                <div class="modal-extra-info">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+
+<div class="modal zindex2000" id="confirmationModal" tabindex="-1" role="dialog" aria-label="Confirmation modal" aria-hidden="true">
+    <div class="modal-wrapper">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="close" data-dismiss="modal" aria-label="Close">
+                        <span class="bw-icon-close ">
+    
+</span>
+                    </span>
+                </div>
+                <div class="modal-body">
+                    
+    <div class="text-center">
+        <h4 id="confirmationModalTitle">Default title</h4>
+        <div id="confirmationModalHelpText" class="v-spacing-top-2"></div>
+        <div class="row v-spacing-top-4 v-spacing-3">
+            <div class="col-4 offset-2">
+                <form id="confirmationModalAcceptSubmitForm" method="post" action=""><input type="hidden" name="csrfmiddlewaretoken" value="VsNrJ0j5UWxYUpyNDiQBB0ahB2UiIO8OCMXxwb3wTOf0j9qVM1HM2FlScFCbEgVk">
+                    <button type="submit" class="btn-primary">Yes</button>
+                </form>
+            </div>
+            <div class="col-4">
+                <button class="btn-secondary" data-dismiss="modal">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+                </div>
+                <div class="modal-footer">
+                    
+                </div>
+                <div class="modal-extra-info">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div id="genericModalWrapper"></div>
+    <div class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-body"></div>
+</div>
+    <div class="notifications-wrapper"></div>
+    
+    <div class="bw-page" aria-hidden="false">
+        
+        
+        
+<nav class="bw-nav">
+    <div class="container bw-nav__container">
+        <form method="get" action="/search/">
+        <div class="bw-nav__logo-search-container">
+            <div class="bw-nav__logo">
+                <a href="/" class="no-hover"></a>
+            </div>
+            <div class="input-wrapper">
+                <input name="q" type="search" placeholder="Search sounds..." autocomplete="off" />
+            </div>
+        </div>
+        </form>
+        <ul class="bw-nav__actions" role="menu">
+            <li class="bw-nav__action d-none d-lg-flex">
+    <a class="bw-link--grey font-weight-bold" href="/browse/" role="menuitem">Sounds</a>
+</li>
+<li class="bw-nav__action d-none d-lg-flex">
+    <a class="bw-link--grey font-weight-bold" href="/browse/tags/" role="menuitem">Tags</a>
+</li>
+<li class="bw-nav__action d-none d-lg-flex">
+    <a class="bw-link--grey font-weight-bold" href="/forum/" role="menuitem">Forum</a>
+</li>
+<li class="bw-nav__action d-none d-lg-flex">
+    <a class="bw-link--grey font-weight-bold" href="/browse/geotags/" role="menuitem">Map</a>
+</li>
+<li class="bw-nav__action dropdown">
+    <a class="bw-link--grey bw-nav__menu dropdown-toggle no-hover bw-icon-ellipsis" id="three-dots-menu" aria-label="Menu"
+       data-toggle="dropdown" tabindex="0"></a>
+    <ul class="dropdown-menu" aria-labelledby="three-dots-menu">
+        <li class="bw-nav__action dropdown-item d-lg-none">
+            <a class="bw-link--black" href="/browse/">Sounds</a>
+        </li>
+        <li class="bw-nav__action dropdown-item">
+            <a class="bw-link--black" href="/browse/packs/">Packs</a>
+        </li>
+        
+        <li class="bw-nav__action dropdown-item">
+            <a class="bw-link--black" href="/collections/">Collections</a>
+        </li>
+        
+        <li class="bw-nav__action dropdown-item d-lg-none">
+            <a class="bw-link--black" href="/forum/">Forum</a>
+        </li>
+        <li class="bw-nav__action dropdown-item d-lg-none">
+            <a class="bw-link--black" href="/browse/geotags/">Map</a>
+        </li>
+        <li class="bw-nav__action dropdown-item d-lg-none">
+            <a class="bw-link--black" href="/browse/tags/">Tags</a>
+        </li>
+        <li class="bw-nav__action dropdown-item">
+            <a class="bw-link--black" href="/browse/random/">Random sound</a>
+        </li>
+        <li class="bw-nav__action dropdown-item">
+            <a class="bw-link--black" href="/charts/">Charts</a>
+        </li>
+        <li class="bw-nav__action dropdown-item d-lg-none">
+            <a class="bw-link--black" href="/donations/donate/">Donate</a>
+        </li>
+        <li class="bw-nav__action dropdown-item">
+            <a class="bw-link--grey" href="/help/faq/">Help</a>
+        </li>
+                
+    </ul>
+</li>
+
+            
+
+
+
+    <li class="bw-nav__action">
+        <button class="btn-secondary" data-toggle="login-modal" data-target="#loginModal" role="menuitem">Log in</button>
+    </li>
+    <li class="bw-nav__action d-none d-lg-flex">
+        <button class="btn-primary" data-toggle="registration-modal" data-target="#registerModal" role="menuitem">Join</button>
+    </li>
+
+
+        </ul>
+    </div>
+</nav>
+        
+        
+    <div class="container">
+        <div class="navbar-space-filler v-spacing-7 padding-bottom-7 v-spacing-top-5">
+            <div class="row no-gutters">
+                <div class="col-md-8">
+                    <div class="bw-sound-page__information word-wrap-break-word">
+                        <div class="row middle">
+                            <div class="col-10">
+                                <h1><span class="text-light-grey">Pack: </span>military sounds </h1>
+                            </div>
+                        </div>
+                        <div class="middle v-spacing-top-2">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of ">
+    
+        
+            <div class="bw-rating__star-no-editable" data-value="5">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </div>
+        
+    
+        
+            <div class="bw-rating__star-no-editable" data-value="4">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </div>
+        
+    
+        
+            <div class="bw-rating__star-no-editable" data-value="3">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </div>
+        
+    
+        
+            <div class="bw-rating__star-no-editable" data-value="2">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </div>
+        
+    
+        
+            <div class="bw-rating__star-no-editable" data-value="1">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </div>
+        
+    
+</div><span class="text-grey h-spacing-left-1">Pack sound's overall rating (129)</span></div>
+                        <div class="middle bw-sound-page__user v-spacing-top-5">
+                            <div class="h-spacing-1 ellipsis">
+                                
+    <div class="avatar" style="width:40px;height:40px;">
+        <img src="/data/avatars/71/71257_M.jpg"  class="avatar " style="width:40px;height:40px;" />
+    </div>
+
+                            </div>
+                            <div class="h-spacing-left-1">
+                                <a href="/people/qubodup/">qubodup</a>
+                                <p class="text-grey">February 17th, 2009</p>
+                            </div>
+                            
+                                <div class="h-spacing-left-3">
+                                    
+                                        <a class="no-hover btn-inverse" href="/follow/follow_user/qubodup/?next=/people/qubodup/packs/4366/">Follow</a>
+                                    
+                                </div>
+                            
+                        </div>
+                        <div class="v-spacing-top-3" >
+                            
+                                <div>
+                                    <p>Media created by the US Government is in the Public Domain. <a href="http://en.wikipedia.org/wiki/Wikipedia:Public_domain_resources#U.S._federal_government">Read more</a>.</p>
+                                </div>
+                            
+                            <div class="v-spacing-top-3">
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/military/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-100 tag-container ">
+    military
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/army/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-100 tag-container ">
+    army
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/shot/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-090 tag-container ">
+    shot
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/attack/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-090 tag-container ">
+    attack
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/war/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-080 tag-container ">
+    war
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/weapon/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-070 tag-container ">
+    weapon
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/rifle/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-060 tag-container ">
+    rifle
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/public-domain/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-050 tag-container ">
+    public-domain
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/explosion/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-040 tag-container ">
+    explosion
+</a></div>
+                                
+                                    <div class="display-inline-block"><a href="/browse/tags/gun/?pack_flt=&quot;4366_military%20sounds&quot;"  class="no-hover btn-inverse text-black font-weight-normal border-grey-light text-center no-border-radius padding-1 no-text-wrap h-spacing-1 line-height-38 no-letter-spacing opacity-030 tag-container ">
+    gun
+</a></div>
+                                
+                            </div>
+                        </div>
+                        <div class="v-spacing-top-5">
+                            <div class="text-center text-18 text-light-grey v-spacing-3">Latest sounds in this pack</div>
+                            
+                                <div class="row">
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Signal Jammer Sound Interference by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855899"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855899/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855899/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855899/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855899_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855899_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855899_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855899_71257_spec_bw_M.jpg"
+    data-title="Signal Jammer Sound Interference"
+    data-duration="11.6528"
+    data-samplerate="48000.0"
+    data-show-milliseconds="false"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="180" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of 4.8">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855899" data-rate-url="/people/qubodup/sounds/855899/rate/5/" id="rate-855899-5" value="5">
+            <label for="rate-855899-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-half-star text-red">
+    
+        <span class="path1"></span><span class="path2"></span>
+        
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855899" data-rate-url="/people/qubodup/sounds/855899/rate/4/" id="rate-855899-4" value="4">
+            <label for="rate-855899-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855899" data-rate-url="/people/qubodup/sounds/855899/rate/3/" id="rate-855899-3" value="3">
+            <label for="rate-855899-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855899" data-rate-url="/people/qubodup/sounds/855899/rate/2/" id="rate-855899-2" value="2">
+            <label for="rate-855899-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855899" data-rate-url="/people/qubodup/sounds/855899/rate/1/" id="rate-855899-1" value="1">
+            <label for="rate-855899-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855899/" title="Signal Jammer Sound Interference">Signal Jammer Sound Interference</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="180 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855899/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 180
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+    <div class="h-spacing-left-1" title="Overall rating (4 ratings)">
+        <span class="bw-icon-star"></span><span class="bw-rating__avg"> 4.8</span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sound clips from presumably video camera footage, the left audio channel of which possibly reacted to some kind of signals being emitted by some kind of unidentified device that looks like a missile. In my imagination it could be a signal jammer to counter target seeking anti-missile tech or the effect of some kind of sonar-like technology. Extracted from 3 or so scenes in EOD Broll package (Nov 18, 2020) by Seaman Kelly Meyer - AFN Okinawa - OKINAWA, JAPAN.">
+                    Sound clips from presumably video camera footage, the …
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Fire Explosion by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855898"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855898/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855898/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855898/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855898_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855898_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855898_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855898_71257_spec_bw_M.jpg"
+    data-title="Fire Explosion"
+    data-duration="1.23027"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="1" 
+    data-num-downloads="364" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of 4.4">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855898" data-rate-url="/people/qubodup/sounds/855898/rate/5/" id="rate-855898-5" value="5">
+            <label for="rate-855898-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855898" data-rate-url="/people/qubodup/sounds/855898/rate/4/" id="rate-855898-4" value="4">
+            <label for="rate-855898-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855898" data-rate-url="/people/qubodup/sounds/855898/rate/3/" id="rate-855898-3" value="3">
+            <label for="rate-855898-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855898" data-rate-url="/people/qubodup/sounds/855898/rate/2/" id="rate-855898-2" value="2">
+            <label for="rate-855898-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855898" data-rate-url="/people/qubodup/sounds/855898/rate/1/" id="rate-855898-1" value="1">
+            <label for="rate-855898-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855898/" title="Fire Explosion">Fire Explosion</a>
+                </h5>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="364 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855898/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 364
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="1 comments">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855898/comments/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-comments" style="font-size:90%;"></span> 1
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+    <div class="h-spacing-left-1" title="Overall rating (16 ratings)">
+        <span class="bw-icon-star"></span><span class="bw-rating__avg"> 4.4</span>
+    </div>
+    
+</div>
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="A flaming hot explosion extracted from EOD Broll package (Nov 18, 2020) by Seaman Kelly Meyer - AFN Okinawa - OKINAWA, JAPAN. RX Spectral De-noise applied.">
+                    A flaming hot explosion extracted from EOD Broll packa…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Confused Robot Mechanical Sounds by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855897"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855897/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855897/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855897/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855897_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855897_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855897_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855897_71257_spec_bw_M.jpg"
+    data-title="Confused Robot Mechanical Sounds"
+    data-duration="2.03721"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="29" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of 5.0">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855897" data-rate-url="/people/qubodup/sounds/855897/rate/5/" id="rate-855897-5" value="5">
+            <label for="rate-855897-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855897" data-rate-url="/people/qubodup/sounds/855897/rate/4/" id="rate-855897-4" value="4">
+            <label for="rate-855897-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855897" data-rate-url="/people/qubodup/sounds/855897/rate/3/" id="rate-855897-3" value="3">
+            <label for="rate-855897-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855897" data-rate-url="/people/qubodup/sounds/855897/rate/2/" id="rate-855897-2" value="2">
+            <label for="rate-855897-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855897" data-rate-url="/people/qubodup/sounds/855897/rate/1/" id="rate-855897-1" value="1">
+            <label for="rate-855897-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855897/" title="Confused Robot Mechanical Sounds">Confused Robot Mechanical Sounds</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="29 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855897/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 29
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+    <div class="h-spacing-left-1" title="Overall rating (3 ratings)">
+        <span class="bw-icon-star"></span><span class="bw-rating__avg"> 5.0</span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="A piece of technology that looks like a missile apparently reacting to external influence (heat?), moving its little wings (tail fins?) hectically. Sounds like a robot in distress. Extracted from EOD Broll package (Nov 18, 2020) by Seaman Kelly Meyer - AFN Okinawa - OKINAWA, JAPAN.">
+                    A piece of technology that looks like a missile appare…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Blow Up Sound by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855896"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855896/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855896/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855896/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855896_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855896_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855896_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855896_71257_spec_bw_M.jpg"
+    data-title="Blow Up Sound"
+    data-duration="3.0969"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="53" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of 5.0">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855896" data-rate-url="/people/qubodup/sounds/855896/rate/5/" id="rate-855896-5" value="5">
+            <label for="rate-855896-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855896" data-rate-url="/people/qubodup/sounds/855896/rate/4/" id="rate-855896-4" value="4">
+            <label for="rate-855896-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855896" data-rate-url="/people/qubodup/sounds/855896/rate/3/" id="rate-855896-3" value="3">
+            <label for="rate-855896-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855896" data-rate-url="/people/qubodup/sounds/855896/rate/2/" id="rate-855896-2" value="2">
+            <label for="rate-855896-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855896" data-rate-url="/people/qubodup/sounds/855896/rate/1/" id="rate-855896-1" value="1">
+            <label for="rate-855896-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855896/" title="Blow Up Sound">Blow Up Sound</a>
+                </h5>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="53 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855896/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 53
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+    <div class="h-spacing-left-1" title="Overall rating (3 ratings)">
+        <span class="bw-icon-star"></span><span class="bw-rating__avg"> 5.0</span>
+    </div>
+    
+</div>
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="A blast and a shock wave extracted from EOD Broll package (Nov 18, 2020) by Seaman Kelly Meyer - AFN Okinawa - OKINAWA, JAPAN. Audacity Limiter applied.">
+                    A blast and a shock wave extracted from EOD Broll pack…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Blast by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855893"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855893/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855893/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855893/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855893_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855893_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855893_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855893_71257_spec_bw_M.jpg"
+    data-title="Blast"
+    data-duration="1.7774"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="87" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855893" data-rate-url="/people/qubodup/sounds/855893/rate/5/" id="rate-855893-5" value="5">
+            <label for="rate-855893-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855893" data-rate-url="/people/qubodup/sounds/855893/rate/4/" id="rate-855893-4" value="4">
+            <label for="rate-855893-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855893" data-rate-url="/people/qubodup/sounds/855893/rate/3/" id="rate-855893-3" value="3">
+            <label for="rate-855893-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855893" data-rate-url="/people/qubodup/sounds/855893/rate/2/" id="rate-855893-2" value="2">
+            <label for="rate-855893-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855893" data-rate-url="/people/qubodup/sounds/855893/rate/1/" id="rate-855893-1" value="1">
+            <label for="rate-855893-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855893/" title="Blast">Blast</a>
+                </h5>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="87 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855893/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 87
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Exploding ordinance, extracted from MCIPAC EOD conduct unexploded ordinance exercise | B-Roll (Jun 16, 2025) by Lance Cpl. Logan Smith - Marine Corps Installations Pacific - CAMP HANSEN, OKINAWA, JAPAN.">
+                    Exploding ordinance, extracted from MCIPAC EOD conduct…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound EOD Explosion by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855798"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855798/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855798/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855798/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855798_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855798_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855798_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855798_71257_spec_bw_M.jpg"
+    data-title="EOD Explosion"
+    data-duration="1.70881"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="2" 
+    data-num-downloads="59" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    aria-label="Average rating of 3.2">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855798" data-rate-url="/people/qubodup/sounds/855798/rate/5/" id="rate-855798-5" value="5">
+            <label for="rate-855798-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855798" data-rate-url="/people/qubodup/sounds/855798/rate/4/" id="rate-855798-4" value="4">
+            <label for="rate-855798-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855798" data-rate-url="/people/qubodup/sounds/855798/rate/3/" id="rate-855798-3" value="3">
+            <label for="rate-855798-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855798" data-rate-url="/people/qubodup/sounds/855798/rate/2/" id="rate-855798-2" value="2">
+            <label for="rate-855798-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855798" data-rate-url="/people/qubodup/sounds/855798/rate/1/" id="rate-855798-1" value="1">
+            <label for="rate-855798-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-red">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855798/" title="EOD Explosion">EOD Explosion</a>
+                </h5>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="59 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855798/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 59
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="2 comments">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855798/comments/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-comments" style="font-size:90%;"></span> 2
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+    <div class="h-spacing-left-1" title="Overall rating (5 ratings)">
+        <span class="bw-icon-star"></span><span class="bw-rating__avg"> 3.2</span>
+    </div>
+    
+</div>
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 25th, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Short explosion extracted from B-roll: US, Kenya EOD teams train together during Justified Accord 2026 (Mar 11, 2026) by SETAF Africa - U.S. Army Southern European Task Force, Africa - U.S. Army Southern European Task Force, Africa. RX De-clip, Audacity Studio Fade Out applied.">
+                    Short explosion extracted from B-roll: US, Kenya EOD t…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot in Field 3 (M2010 Enhanced Sniper Rifle ESR) by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855608"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855608/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855608/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855608/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855608_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855608_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855608_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855608_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot in Field 3 (M2010 Enhanced Sniper Rifle ESR)"
+    data-duration="1.44483"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="89" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855608" data-rate-url="/people/qubodup/sounds/855608/rate/5/" id="rate-855608-5" value="5">
+            <label for="rate-855608-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855608" data-rate-url="/people/qubodup/sounds/855608/rate/4/" id="rate-855608-4" value="4">
+            <label for="rate-855608-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855608" data-rate-url="/people/qubodup/sounds/855608/rate/3/" id="rate-855608-3" value="3">
+            <label for="rate-855608-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855608" data-rate-url="/people/qubodup/sounds/855608/rate/2/" id="rate-855608-2" value="2">
+            <label for="rate-855608-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855608" data-rate-url="/people/qubodup/sounds/855608/rate/1/" id="rate-855608-1" value="1">
+            <label for="rate-855608-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855608/" title="Sniper Shot in Field 3 (M2010 Enhanced Sniper Rifle ESR)">Sniper Shot in Field 3 (M2010 Enhanced Sniper Rifle ESR)</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="89 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855608/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 89
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Extracted from Snipers Fire at 48th…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot in Field 2 (M2010 Enhanced Sniper Rifle ESR) by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855607"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855607/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855607/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855607/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855607_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855607_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855607_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855607_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot in Field 2 (M2010 Enhanced Sniper Rifle ESR)"
+    data-duration="1.5431"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="81" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855607" data-rate-url="/people/qubodup/sounds/855607/rate/5/" id="rate-855607-5" value="5">
+            <label for="rate-855607-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855607" data-rate-url="/people/qubodup/sounds/855607/rate/4/" id="rate-855607-4" value="4">
+            <label for="rate-855607-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855607" data-rate-url="/people/qubodup/sounds/855607/rate/3/" id="rate-855607-3" value="3">
+            <label for="rate-855607-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855607" data-rate-url="/people/qubodup/sounds/855607/rate/2/" id="rate-855607-2" value="2">
+            <label for="rate-855607-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855607" data-rate-url="/people/qubodup/sounds/855607/rate/1/" id="rate-855607-1" value="1">
+            <label for="rate-855607-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855607/" title="Sniper Shot in Field 2 (M2010 Enhanced Sniper Rifle ESR)">Sniper Shot in Field 2 (M2010 Enhanced Sniper Rifle ESR)</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="81 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855607/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 81
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Extracted from Snipers Fire at 48th…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot in Field 1 (M2010 Enhanced Sniper Rifle ESR) by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855606"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855606/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855606/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855606/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855606_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855606_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855606_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855606_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot in Field 1 (M2010 Enhanced Sniper Rifle ESR)"
+    data-duration="1.41965"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="16" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855606" data-rate-url="/people/qubodup/sounds/855606/rate/5/" id="rate-855606-5" value="5">
+            <label for="rate-855606-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855606" data-rate-url="/people/qubodup/sounds/855606/rate/4/" id="rate-855606-4" value="4">
+            <label for="rate-855606-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855606" data-rate-url="/people/qubodup/sounds/855606/rate/3/" id="rate-855606-3" value="3">
+            <label for="rate-855606-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855606" data-rate-url="/people/qubodup/sounds/855606/rate/2/" id="rate-855606-2" value="2">
+            <label for="rate-855606-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855606" data-rate-url="/people/qubodup/sounds/855606/rate/1/" id="rate-855606-1" value="1">
+            <label for="rate-855606-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855606/" title="Sniper Shot in Field 1 (M2010 Enhanced Sniper Rifle ESR)">Sniper Shot in Field 1 (M2010 Enhanced Sniper Rifle ESR)</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="16 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855606/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 16
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Extracted from Snipers Fire at 48th…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot from Wooden Building by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855605"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855605/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855605/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855605/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855605_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855605_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855605_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855605_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot from Wooden Building"
+    data-duration="1.90027"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="7" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855605" data-rate-url="/people/qubodup/sounds/855605/rate/5/" id="rate-855605-5" value="5">
+            <label for="rate-855605-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855605" data-rate-url="/people/qubodup/sounds/855605/rate/4/" id="rate-855605-4" value="4">
+            <label for="rate-855605-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855605" data-rate-url="/people/qubodup/sounds/855605/rate/3/" id="rate-855605-3" value="3">
+            <label for="rate-855605-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855605" data-rate-url="/people/qubodup/sounds/855605/rate/2/" id="rate-855605-2" value="2">
+            <label for="rate-855605-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855605" data-rate-url="/people/qubodup/sounds/855605/rate/1/" id="rate-855605-1" value="1">
+            <label for="rate-855605-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855605/" title="Sniper Shot from Wooden Building">Sniper Shot from Wooden Building</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="7 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855605/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 7
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Extracted from Snipers Fire at 48th…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot from Wood and Metal Post 3 by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855604"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855604/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855604/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855604/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855604_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855604_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855604_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855604_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot from Wood and Metal Post 3"
+    data-duration="1.52963"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="14" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855604" data-rate-url="/people/qubodup/sounds/855604/rate/5/" id="rate-855604-5" value="5">
+            <label for="rate-855604-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855604" data-rate-url="/people/qubodup/sounds/855604/rate/4/" id="rate-855604-4" value="4">
+            <label for="rate-855604-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855604" data-rate-url="/people/qubodup/sounds/855604/rate/3/" id="rate-855604-3" value="3">
+            <label for="rate-855604-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855604" data-rate-url="/people/qubodup/sounds/855604/rate/2/" id="rate-855604-2" value="2">
+            <label for="rate-855604-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855604" data-rate-url="/people/qubodup/sounds/855604/rate/1/" id="rate-855604-1" value="1">
+            <label for="rate-855604-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855604/" title="Sniper Shot from Wood and Metal Post 3">Sniper Shot from Wood and Metal Post 3</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="14 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855604/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 14
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Extracted from Snipers Fire at 48th…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                        <div class="col-6 col-sm-4">
+                                            
+
+
+
+
+    
+        
+        
+        <div class="v-spacing-3 overflow-hidden " aria-label="Sound Sniper Shot from Wood and Metal Post 2 (GA Precision M40A6) by qubodup">
+            <div
+    class="bw-player"
+    data-sound-id="855603"
+    data-username="qubodup"
+    data-user-id="71257"
+    data-size="small"
+    data-collection="true"
+    data-collection-modal-content-url="/collections/855603/add/?ajax=1"
+    data-bookmark="false"
+    data-bookmark-modal-url=""
+    data-add-bookmark-url=""
+    data-similar-sounds="true"
+    data-similar-sounds-modal-url="/people/qubodup/sounds/855603/similar/?ajax=1"
+    data-remix-group="false"
+    data-remix-group-modal-url="/people/qubodup/sounds/855603/remixes/?ajax=1"
+    data-mp3="https://cdn.freesound.org/previews/855/855603_71257-lq.mp3"
+    data-ogg="https://cdn.freesound.org/previews/855/855603_71257-lq.ogg"
+    data-waveform="https://cdn.freesound.org/displays/855/855603_71257_wave_bw_M.png"
+    data-spectrum="https://cdn.freesound.org/displays/855/855603_71257_spec_bw_M.jpg"
+    data-title="Sniper Shot from Wood and Metal Post 2 (GA Precision M40A6)"
+    data-duration="1.69808"
+    data-samplerate="48000.0"
+    data-show-milliseconds="true"
+    data-favorite="false"
+    data-num-comments="0" 
+    data-num-downloads="16" 
+    
+    tabindex="0">  
+</div>
+            <div class="display-none bw-player__rate__widget">
+<div class="bw-rating__container" 
+    data-show-added-rating-on-save="false" 
+    
+    title="Average rating not shown as there are not enough ratings" aria-label="Not enough ratings to show average">
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855603" data-rate-url="/people/qubodup/sounds/855603/rate/5/" id="rate-855603-5" value="5">
+            <label for="rate-855603-5" data-value="5" aria-label="Rate sound 5 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855603" data-rate-url="/people/qubodup/sounds/855603/rate/4/" id="rate-855603-4" value="4">
+            <label for="rate-855603-4" data-value="4" aria-label="Rate sound 4 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855603" data-rate-url="/people/qubodup/sounds/855603/rate/3/" id="rate-855603-3" value="3">
+            <label for="rate-855603-3" data-value="3" aria-label="Rate sound 3 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855603" data-rate-url="/people/qubodup/sounds/855603/rate/2/" id="rate-855603-2" value="2">
+            <label for="rate-855603-2" data-value="2" aria-label="Rate sound 2 stars">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+        
+            <input class="bw-rating__input" type="radio" name="rate-855603" data-rate-url="/people/qubodup/sounds/855603/rate/1/" id="rate-855603-1" value="1">
+            <label for="rate-855603-1" data-value="1" aria-label="Rate sound 1 star">
+        
+            
+                <span class="bw-icon-star text-light-grey">
+    
+</span>
+            
+        
+            </label>
+        
+    
+</div></div>
+            
+            <div class="between line-height-percentage-150 v-spacing-top-1">
+                <h5 class="ellipsis">
+                    <a class="bw-link--black" href="/people/qubodup/sounds/855603/" title="Sniper Shot from Wood and Metal Post 2 (GA Precision M40A6)">Sniper Shot from Wood and Metal Post 2 (GA Precision M40A6)</a>
+                </h5>
+                
+            </div>
+            <div class="between">
+                <div class="ellipsis">
+                    <a href="/people/qubodup/" title="Username: qubodup">qubodup</a>
+                </div>
+                
+
+<div class="right text-light-grey col-auto" style="max-height: 22px;overflow: hidden;padding-right:0px!important;padding-left:0px!important;">                    
+    
+    <div class="h-spacing-left-1" title="16 downloads">
+        <a href="javascript:void(0)" data-toggle="modal-default" data-modal-content-url="/people/qubodup/sounds/855603/downloaders/?ajax=1" class="bw-link--grey-light">
+            <span class="bw-icon-download" style="font-size:90%;"></span> 16
+        </a>
+    </div>
+    
+    
+    
+    <div class="h-spacing-left-1" title="Pack: military sounds">
+        <a href="/people/qubodup/packs/4366/" class="bw-link--grey-light">
+            <span class="bw-icon-stack"></span>
+        </a>
+    </div>
+    
+    
+    <div class="h-spacing-left-1" title="License: Creative Commons 0">
+        <span class="bw-icon-zero"></span>
+    </div>
+    
+</div>
+            </div>
+            <div>
+                <span class="text-grey timesince-target">May 23rd, 2026</span>
+            </div>
+            
+                
+                <div class="v-spacing-top-1 bw-player__description-height" title="Sniper rifle shot. Makes you realize how much the placement and area of a rifle can affect the sound. Extracted from Snipers Fire at 48th Winston P. Wilson and 28th Armed Forces Skill at Arms Meeting - Sniper Championships (Mar 31, 2019) by Spc. Stephen Wright - National Guard Marksmanship Training Center - BARLING, ARKANSAS, UNITED STATES.">
+                    Sniper rifle shot. Makes you realize how much the plac…
+                </div>
+                
+            
+            
+        </div>
+        
+        
+        
+        
+
+    
+
+                                        </div>
+                                    
+                                </div>
+                                <div class="v-spacing-top-4 text-center">
+                                    <a class="no-hover" href="/search/?f=pack_grouping:&quot;4366_military%20sounds&quot;&amp;s=Date+added+(newest+first)&amp;g=1"><button class="btn-primary">See all sounds in this pack</button></a>
+                                </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-extra-left-padding-large-md">
+                    <div class="divider-light v-spacing-top-6 v-spacing-5 d-md-none"></div>
+                    <div class="bw-sound__sidebar">
+                        <section class="bw-profile__section_stats v-spacing-top-4 async-section"
+                            data-async-section-content-url="/people/qubodup/packs/4366/section/stats/?ajax=1">
+                            <img width="12px" height="12px" src="/static/bw-frontend/public/bw_indicator.a51c5608d01a.gif">
+                        </section>
+                        
+                        
+                        <div class="v-spacing-top-6">
+                            
+                                <a class="no-hover btn-primary display-inline-block w-100 text-center" href="/people/qubodup/packs/4366/download/" title="Login to download">Login to download</a>
+                            
+                        </div>
+                        
+                        
+                        <div class="v-spacing-top-7">
+                            <ol class="center">
+                                <li><a class="no-hover" href="https://www.facebook.com/sharer/sharer.php?u=https://freesound.org/p/4366/" target="_blank"><div class="cleanIcon"><span class="bw-icon-facebook text-30">
+    
+        <span class="path1"></span><span class="path2"></span>
+        
+    
+</span></div></a></li>
+                                <li class="h-spacing-left-2"><a class="no-hover" href="https://twitter.com/share?url=https://freesound.org/p/4366/" target="_blank"><div class="cleanIcon"><span class="bw-icon-twitter text-30">
+    
+        <span class="path1"></span><span class="path2"></span>
+        
+    
+</span></div></a></li>
+                                <li class="h-spacing-left-2"><a id="toggle-share-link" class="cursor-pointer no-hover"><div class="cleanIcon"><span class="bw-icon-share2 bw-icon__inside_circle">
+    
+</span></div></a></li>
+                            </ol>
+                        </div>
+
+                        <div id="share-link" class="v-spacing-top-5">
+                             <span class="text-grey">Share url: </span><br><input class="w-100" type="text" readonly value="https://freesound.org/p/4366/" />
+                        </div>
+                        
+                            <div id="pack_geotags" class="v-spacing-top-6" data-map-loaded="false">
+                                <h5 class="padding-bottom-3">Geotags in this pack</h5>
+                                <div id="static_map_wrapper"  class="map sidebar-map w-100 middle center cursor-pointer" data-pins="[{&quot;lon&quot;: -74.31811094284058, &quot;lat&quot;: 40.0241474334972}, {&quot;lon&quot;: -114.60371017456055, &quot;lat&quot;: 32.663511957909556}, {&quot;lon&quot;: -114.60371017456055, &quot;lat&quot;: 32.663511957909556}, {&quot;lon&quot;: -114.60371017456055, &quot;lat&quot;: 32.663511957909556}]"></div>
+                                <div id="map_canvas" class="map sidebar-map display-none w-100" data-geotags-url="/geotags/sounds_barray/pack/4366/"></div>
+                                <div class="v-spacing-top-2 center">
+                                    <a class="no-hover" href="/people/qubodup/packs/4366/geotags/">See all geotags from this pack</a>
+                                </div>
+                            </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        
+
+<footer class="bw-footer padding-7 v-spacing-top-6">
+  <div class="center">
+    <div class="footer-logo-container">
+        <div class="row">
+            <div class="col-sm-8">
+                <a href="https://www.upf.edu/web/mtg" class="no-hover">
+                    <img class="w-100" src="/static/bw-frontend/public/upf_logo.06e9f326ce68.png" />
+                </a>
+            </div>
+            <div class="col-sm-4">
+                <a href="https://www.upf.edu/web/phonos/" class="no-hover">
+                    <img class="w-100" src="/static/bw-frontend/public/phonos_logo.7c586cfd83d2.png" />
+                </a>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="row v-spacing-top-3 center">
+    <a class="bw-link--grey h-spacing-1" href="/help/faq/#about-freesound">About Freesound</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/tos_web/">Terms of use</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/privacy/">Privacy</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/cookies_policy/">Cookies</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/developers/">Developers</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/faq/">Help</a>
+    <a class="bw-link--grey h-spacing-1" href="/donations/donors/">Donations</a>
+    <a class="bw-link--grey h-spacing-1" href="https://blog.freesound.org">Blog</a>
+    <a class="bw-link--grey h-spacing-1" href="https://labs.freesound.org">Freesound Labs</a>
+    <a class="bw-link--grey h-spacing-1" href="/help/tshirt/">Get your t-shirt!</a>
+  </div>
+  <div class="center v-spacing-top-3">
+    <span>© 2026 Universitat Pompeu Fabra</span>
+  </div>
+</footer>
+    </div>
+    
+<script defer data-domain="freesound.org" src="https://analytics.freesound.org/js/plausible.manual.js"></script>
+<script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+<script>
+    let redactedUrl = window.location.href.replace(/\/\d+\//g, "/_ID_/"); // Replace numberic IDs
+    redactedUrl = redactedUrl.replace(/people\/([^/]+)\//ig, "people/_USERNAME_/");  // Replace usernames
+    redactedUrl = redactedUrl.replace(/browse\/geotags\/(\w+)\//ig, "browse/geotags/_TAG_/");  // Replace tag from geotags
+    redactedUrl = redactedUrl.replace(/browse\/tags\/.*/ig, "browse/tags/_TAGS_/");  // Replace multiple tags from tags page
+    if (redactedUrl.includes("/forum/")){  // Replace forum names, be careful with some hard coded URLs
+        if (!(redactedUrl.includes("/moderate/") || redactedUrl.includes("/forums-search/") || redactedUrl.includes("/hot-treads/"))){
+            redactedUrl = redactedUrl.replace(/forum\/([^/]+)\//ig, "forum/_FORUM_NAME_/");  // Replace forum name
+        }
+    }
+    redactedUrl = redactedUrl.replace(/activate\/([^/]+)\/([^/]+)\//ig, "activate/_USERNAME_/_CODE_/");  // Replace activation urls
+    redactedUrl = redactedUrl.replace(/reset\/([^/]+)\//ig, "reset/_CODE_/");  // Replace password reset
+    redactedUrl = redactedUrl.replace(/tickets\/([^/]+)\//ig, "tickets/_ID_/");  // Replace moderation tickets
+    plausible('pageview', { u: redactedUrl });
+</script>
+
+    
+
+<script src='https://api.tiles.mapbox.com/mapbox-gl-js/v2.6.1/mapbox-gl.js'></script>
+<link href='https://api.tiles.mapbox.com/mapbox-gl-js/v2.6.1/mapbox-gl.css' rel='stylesheet' />
+<script src='https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.2/mapbox-gl-geocoder.min.js'></script>
+<link rel='stylesheet' href='https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.2/mapbox-gl-geocoder.css' type='text/css' />
+<script type="text/javascript">
+    mapboxgl.accessToken = 'pk.eyJ1IjoiZnJlZXNvdW5kIiwiYSI6ImNrd3E0Mm9lbjBqM2Qyb2wwdmwxaWI3a3oifQ.MZkgLSByRuk_Xql67CySAg';
+</script>
+    <script>
+        
+        document.cookie = "preferSpectrogram=no;path=/";
+        document.cookie = "disallowSimultaneousAudioPlayback=no;path=/"
+        
+        const userIsAuthenticated = false;
+    </script>
+    <script src="/static/bw-frontend/dist/index.4ec5b9f1fabe.js"></script>
+    
+    <script src="/static/bw-frontend/dist/pages/pack.e58dec0f2e65.js"></script>
+
+</body>
+</html>

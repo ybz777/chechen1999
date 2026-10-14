@@ -1,0 +1,7 @@
+$ErrorActionPreference='Stop'
+$stage='C:\Users\aaron\OneDrive\Desktop\chechenwar new\media-market-expansion\core'
+$dest='C:\Users\aaron\OneDrive\Desktop\1999-1'
+foreach($dir in @('game','scripts','docs','public')){Get-ChildItem -LiteralPath (Join-Path $stage $dir) -File -Recurse | ForEach-Object {$relative=$_.FullName.Substring($stage.Length+1);$target=Join-Path $dest $relative;$parent=Split-Path -Parent $target;New-Item -ItemType Directory -Path $parent -Force | Out-Null;Copy-Item -LiteralPath $_.FullName -Destination $target -Force}}
+foreach($package in @('equipment-assets','combat-audio','vehicle-audio')){ $p=Join-Path (Split-Path -Parent $stage) $package;Get-ChildItem -LiteralPath (Join-Path $p 'public') -File -Recurse | ForEach-Object {$relative=$_.FullName.Substring($p.Length+1);$target=Join-Path $dest $relative;New-Item -ItemType Directory -Path (Split-Path -Parent $target) -Force | Out-Null;Copy-Item -LiteralPath $_.FullName -Destination $target -Force};$doc=Join-Path $dest ('docs/media-market-expansion/'+$package);New-Item -ItemType Directory -Path $doc -Force | Out-Null;Get-ChildItem -LiteralPath $p -File | Where-Object {$_.Extension -in @('.json','.md')} | ForEach-Object {Copy-Item -LiteralPath $_.FullName -Destination $doc -Force};if(Test-Path -LiteralPath (Join-Path $p 'evidence')){Copy-Item -LiteralPath (Join-Path $p 'evidence') -Destination $doc -Recurse -Force}}
+
+Copy-Item -LiteralPath (Join-Path $stage 'package.json') -Destination (Join-Path $dest 'package.json') -Force

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "road-vehicle-obstruction",
+    "title": "A blocked road ahead",
+    "narrative": "A temporary barrier or damaged road surface stops your journey. The vehicle remains yours and its condition is checked separately from route access.",
+    "category": "Routes",
+    "terrain": [
+      "urban",
+      "plain",
+      "village",
+      "forest",
+      "mountain"
+    ],
+    "year": 1999,
+    "contexts": [
+      "checkpoint",
+      "outdoors",
+      "street"
+    ],
+    "activities": [
+      "travel"
+    ],
+    "roadKind": "obstruction",
+    "weight": 0.5,
+    "image": "/art/road-vehicle-obstruction.png",
+    "choices": [
+      {
+        "label": "Wait for the temporary roadblock to clear",
+        "effects": "vehicle:road-clear",
+        "requires": "vehicle:roadblock",
+        "minutes": 120
+      },
+      {
+        "label": "Negotiate passage",
+        "effects": "vehicle:road-negotiate",
+        "requires": "vehicle:payable",
+        "minutes": 15
+      },
+      {
+        "label": "Pay the local passage charge · ₽80",
+        "effects": "cash:-80,vehicle:road-clear",
+        "requires": "cash:80,vehicle:payable",
+        "minutes": 10
+      },
+      {
+        "label": "Review a detour or a deliberate walking fallback",
+        "effects": "",
+        "minutes": 0
+      }
+    ]
+  },
+  {
+    "id": "road-vehicle-breakdown",
+    "title": "A mechanical stop",
+    "narrative": "The vehicle develops a mechanical fault. A minor problem may allow cautious continuation; an immobilized vehicle needs assistance or may be left at its recorded roadside position.",
+    "category": "Routes",
+    "terrain": [
+      "urban",
+      "plain",
+      "village",
+      "forest",
+      "mountain"
+    ],
+    "year": 1999,
+    "contexts": [
+      "outdoors",
+      "street"
+    ],
+    "activities": [
+      "travel"
+    ],
+    "vehicleRequired": true,
+    "roadKind": "mechanical",
+    "weight": 0.25,
+    "image": "/art/road-vehicle-breakdown.png",
+    "choices": [
+      {
+        "label": "Check whether it can continue slowly",
+        "effects": "vehicle:slow",
+        "minutes": 15
+      },
+      {
+        "label": "Review repair, abandonment and walking options",
+        "effects": "",
+        "minutes": 0
+      }
+    ]
+  },
+  {
+    "id": "road-abandoned-vehicle",
+    "title": "An unclaimed utility vehicle",
+    "narrative": "A worn UAZ-469 stands near an old yard or roadside shelter. Its fuel, condition, locks and possible ownership complications must be checked before it can become yours.",
+    "category": "Routes",
+    "terrain": [
+      "urban",
+      "plain",
+      "village",
+      "forest"
+    ],
+    "year": 1999,
+    "contexts": [
+      "workshop",
+      "street",
+      "outdoors"
+    ],
+    "activities": [
+      "search",
+      "travel"
+    ],
+    "once": true,
+    "roadKind": "discovery",
+    "weight": 0.3,
+    "image": "/art/road-abandoned-vehicle.png",
+    "choices": [
+      {
+        "label": "Inspect the vehicle and record its location",
+        "effects": "vehicle:discovery",
+        "minutes": 20
+      },
+      {
+        "label": "Leave it undisturbed",
+        "effects": "",
+        "minutes": 3
+      }
+    ]
+  },
+  {
+    "id": "road-civilian-ride",
+    "title": "A driver heading to the next town",
+    "narrative": "A period UAZ passenger van slows near your route. The driver has a fixed destination and may hear a paid or free request. Agreeing to a ride gives passage, not ownership.",
+    "category": "Routes",
+    "terrain": [
+      "urban",
+      "plain",
+      "village",
+      "forest"
+    ],
+    "year": 1999,
+    "contexts": [
+      "street",
+      "outdoors"
+    ],
+    "activities": [
+      "travel"
+    ],
+    "roadKind": "ride",
+    "weight": 0.45,
+    "image": "/art/road-civilian-ride.png",
+    "choices": [
+      {
+        "label": "Ask where the driver is going",
+        "effects": "vehicle:ride",
+        "minutes": 5
+      },
+      {
+        "label": "Continue with your existing journey",
+        "effects": "",
+        "minutes": 3
+      }
+    ]
+  }
+]

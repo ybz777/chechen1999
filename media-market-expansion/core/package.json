@@ -1,0 +1,30 @@
+{
+  "name": "stranded-chechnya-1999",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node scripts/prepare-chechnya.mjs && node --test scripts/chechnya.test.mjs scripts/campaign.test.mjs scripts/urgent.test.mjs scripts/expansion.test.mjs scripts/city-trade.test.mjs scripts/coherent.test.mjs scripts/squad-expansion.test.mjs scripts/historical-expansion.test.mjs scripts/combat-audio.test.mjs scripts/historical-music.test.mjs scripts/intelligence-expansion.test.mjs scripts/vehicle-travel.test.mjs scripts/media-market.test.mjs",
+    "validate": "node scripts/prepare-chechnya.mjs && node scripts/validate-chechnya.mjs",
+    "assets:audio": "node scripts/create-chechnya-audio.mjs",
+    "assets:prepare": "node scripts/prepare-chechnya.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

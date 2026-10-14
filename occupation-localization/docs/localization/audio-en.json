@@ -1,0 +1,818 @@
+{
+  "phrase.62013256b45964": "Song of the Volga Boatmen",
+  "audio.volga-1902.displayTitle": {
+    "ref": "phrase.62013256b45964"
+  },
+  "audio.volga-1902.category": {
+    "ref": "phrase.598721d5364e5f"
+  },
+  "phrase.f5688b243119bd": "1902 archival recording",
+  "audio.volga-1902.recordingPeriod": {
+    "ref": "phrase.f5688b243119bd"
+  },
+  "phrase.46359b6ef83d3c": "1902 recording",
+  "audio.volga-1902.periodLabel": {
+    "ref": "phrase.46359b6ef83d3c"
+  },
+  "phrase.c9bd967f9d0ecf": "Public domain as documented by Commons PD-RusEmpire and pre-1931 United States publication notice. Traditional underlying song; historical recording predates 1923.",
+  "audio.volga-1902.rights": {
+    "ref": "phrase.c9bd967f9d0ecf"
+  },
+  "phrase.d59e92ac48180c": "Published 1902 sound recording: pre-1923 recording protection ended in the U.S. on 31 December 2021 under 17 USC 1401. Commons separately documents source-country PD-RusEmpire status.",
+  "audio.volga-1902.recordingRights": {
+    "ref": "phrase.d59e92ac48180c"
+  },
+  "phrase.99d8f049b5e4a6": "Traditional Russian work song with no known individual composer; the underlying traditional work is separately public domain.",
+  "audio.volga-1902.compositionRights": {
+    "ref": "phrase.99d8f049b5e4a6"
+  },
+  "phrase.83d7dcd8fe1fed": "Historical arrangement embodied in the 1902 published recording, not a modern cover.",
+  "audio.volga-1902.arrangementRights": {
+    "ref": "phrase.83d7dcd8fe1fed"
+  },
+  "phrase.a471cd17fd01bf": "No attribution required by stated public-domain status; retain Feodor Chaliapin and Commons / Sovmusic digitization attribution.",
+  "audio.volga-1902.attributionRequirements": {
+    "ref": "phrase.a471cd17fd01bf"
+  },
+  "phrase.f1e23d410238e8": "Existing bundled Ogg recording retained without alteration.",
+  "audio.volga-1902.changes": {
+    "ref": "phrase.f1e23d410238e8"
+  },
+  "phrase.ca87465053905b": "Traditional Russian work song",
+  "audio.volga-1902.composition": {
+    "ref": "phrase.ca87465053905b"
+  },
+  "phrase.94f2a87cb8047f": "Feodor Chaliapin",
+  "audio.volga-1902.performer": {
+    "ref": "phrase.94f2a87cb8047f"
+  },
+  "phrase.7be014b91e6b60": "Kalinka",
+  "audio.kalinka-1910.displayTitle": {
+    "ref": "phrase.7be014b91e6b60"
+  },
+  "audio.kalinka-1910.category": {
+    "ref": "phrase.598721d5364e5f"
+  },
+  "phrase.f7c7df8072dca5": "4 November 1910, Camden, New Jersey (LOC catalog)",
+  "audio.kalinka-1910.recordingPeriod": {
+    "ref": "phrase.f7c7df8072dca5"
+  },
+  "phrase.ae498b91fcdef4": "1910 recording",
+  "audio.kalinka-1910.periodLabel": {
+    "ref": "phrase.ae498b91fcdef4"
+  },
+  "phrase.084acf3d3bfe6c": "Commons identifies 1910 Victor recording and PD-US-record-expired. US-origin phonorecord published before 1926; Larionov composition is life+70 expired.",
+  "audio.kalinka-1910.rights": {
+    "ref": "phrase.084acf3d3bfe6c"
+  },
+  "phrase.50703dcc2b2730": "LOC identifies Victor 63152 / matrix B-2825 take 5, recorded 4 November 1910. This pre-1923 U.S. published recording entered the U.S. public domain on 1 January 2022 under 17 USC 1401. Existing Great 78 / Commons archival copy retained.",
+  "audio.kalinka-1910.recordingRights": {
+    "ref": "phrase.50703dcc2b2730"
+  },
+  "phrase.313e2fa47c99cc": "Ivan Larionov composed Kalinka in 1860 and died 1889; underlying composition expired separately in the U.S. and source country.",
+  "audio.kalinka-1910.compositionRights": {
+    "ref": "phrase.313e2fa47c99cc"
+  },
+  "phrase.f244f8d1377588": "Period Victor orchestral arrangement fixed and published in the 1910 disc; no modern copyrighted cover is introduced.",
+  "audio.kalinka-1910.arrangementRights": {
+    "ref": "phrase.f244f8d1377588"
+  },
+  "phrase.1fd4e1f0d97946": "No attribution required by stated public-domain status; retain Albert Janpolski, Victor Records and Great 78 / Commons digitization attribution.",
+  "audio.kalinka-1910.attributionRequirements": {
+    "ref": "phrase.1fd4e1f0d97946"
+  },
+  "phrase.187bd934c7230b": "Existing bundled Commons Ogg transcoding retained without alteration.",
+  "audio.kalinka-1910.changes": {
+    "ref": "phrase.187bd934c7230b"
+  },
+  "phrase.8ecde049582a71": "Albert Janpolski / Victor Records",
+  "audio.kalinka-1910.performer": {
+    "ref": "phrase.8ecde049582a71"
+  },
+  "phrase.353231ac6efc7b": "Creator explicitly offers CC0 on source page; retained locally with evidence.",
+  "audio.urban.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.0ae68fbc0f5d70": "cynthia_1968",
+  "audio.urban.performer": {
+    "ref": "phrase.0ae68fbc0f5d70"
+  },
+  "audio.forest.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.d9795aff2ecbb4": "deadrobotmusic",
+  "audio.forest.performer": {
+    "ref": "phrase.d9795aff2ecbb4"
+  },
+  "audio.rural.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.f4d0510b61f292": "nickmaysoundmusic",
+  "audio.rural.performer": {
+    "ref": "phrase.f4d0510b61f292"
+  },
+  "audio.mountain.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.2bef0e7cc44378": "kyles",
+  "audio.mountain.performer": {
+    "ref": "phrase.2bef0e7cc44378"
+  },
+  "audio.market.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.fb4f8024c2b674": "SamuelGremaud",
+  "audio.market.performer": {
+    "ref": "phrase.fb4f8024c2b674"
+  },
+  "audio.room.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.3a502bca35dfad": "Kinoton",
+  "audio.room.performer": {
+    "ref": "phrase.3a502bca35dfad"
+  },
+  "audio.vehicle.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.299f4d5312ff94": "TRP",
+  "audio.vehicle.performer": {
+    "ref": "phrase.299f4d5312ff94"
+  },
+  "audio.rain.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "audio.rain.performer": {
+    "ref": "phrase.fb4f8024c2b674"
+  },
+  "audio.click-1.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.9aaed8f0b6f7ed": "DeWildAshDev",
+  "audio.click-1.performer": {
+    "ref": "phrase.9aaed8f0b6f7ed"
+  },
+  "audio.click-2.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.6c2ab2d0478ae7": "FOSSarts",
+  "audio.click-2.performer": {
+    "ref": "phrase.6c2ab2d0478ae7"
+  },
+  "audio.click-3.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.d8b7bab0b20141": "Joao_Janz",
+  "audio.click-3.performer": {
+    "ref": "phrase.d8b7bab0b20141"
+  },
+  "audio.click-4.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.3a87d723a27398": "KieMae",
+  "audio.click-4.performer": {
+    "ref": "phrase.3a87d723a27398"
+  },
+  "audio.click-5.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.4b39929c4b4e04": "Coral_Island_Studios",
+  "audio.click-5.performer": {
+    "ref": "phrase.4b39929c4b4e04"
+  },
+  "audio.click-6.rights": {
+    "ref": "phrase.353231ac6efc7b"
+  },
+  "phrase.12865bdb838865": "WilliamRBX",
+  "audio.click-6.performer": {
+    "ref": "phrase.12865bdb838865"
+  },
+  "phrase.abe687e654bb82": "Russian anthems",
+  "audio.glinka-army-1994.category": {
+    "ref": "phrase.abe687e654bb82"
+  },
+  "phrase.4221b66c6b883a": "20 June 1994, Russia–Brazil World Cup match",
+  "audio.glinka-army-1994.recordingPeriod": {
+    "ref": "phrase.4221b66c6b883a"
+  },
+  "phrase.0fd51b0eb51046": "1994 recording · 1991–2000 anthem",
+  "audio.glinka-army-1994.periodLabel": {
+    "ref": "phrase.0fd51b0eb51046"
+  },
+  "phrase.3fcccef6730471": "Specific recording is identified and released by Commons as PD-USGov-Military-Army, an official-duty U.S. Army work. Glinka died in 1857; the 1833 composition is expired in Russia and the U.S. Commons documents PD-US-expired for the underlying composition.",
+  "audio.glinka-army-1994.rights": {
+    "ref": "phrase.3fcccef6730471"
+  },
+  "phrase.81a7122757d9c3": "Specific recording is identified and released by Commons as PD-USGov-Military-Army, an official-duty U.S. Army work.",
+  "audio.glinka-army-1994.recordingRights": {
+    "ref": "phrase.81a7122757d9c3"
+  },
+  "phrase.da52baa230c50c": "Glinka died in 1857; the 1833 composition is expired in Russia and the U.S. Commons documents PD-US-expired for the underlying composition.",
+  "audio.glinka-army-1994.compositionRights": {
+    "ref": "phrase.da52baa230c50c"
+  },
+  "phrase.b0a651e2cb8c08": "Complete U.S. Army performance, included under the file’s official-duty public-domain designation. The source does not identify a separate arranger; no claim is made that the copyrighted 1944 Bagrinovsky orchestral score is separately cleared.",
+  "audio.glinka-army-1994.arrangementRights": {
+    "ref": "phrase.b0a651e2cb8c08"
+  },
+  "phrase.2571aeec3f7d63": "Attribution not required by the stated public-domain status; preserve performer, source, performance date, and historical anthem period as provenance.",
+  "audio.glinka-army-1994.attributionRequirements": {
+    "ref": "phrase.2571aeec3f7d63"
+  },
+  "phrase.8ff50de7d285df": "Unmodified local copy of the supplied existing recording; no synthesis.",
+  "audio.glinka-army-1994.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.aff19a53122617": "Mikhail Glinka, Motif de chant national (1833)",
+  "audio.glinka-army-1994.composition": {
+    "ref": "phrase.aff19a53122617"
+  },
+  "phrase.2908ae03a959a7": "6th U.S. Army Band",
+  "audio.glinka-army-1994.performer": {
+    "ref": "phrase.2908ae03a959a7"
+  },
+  "audio.russia-current-vocal.category": {
+    "ref": "phrase.abe687e654bb82"
+  },
+  "phrase.279e7b7fb58334": "2000–2001; precise session date not stated",
+  "audio.russia-current-vocal.recordingPeriod": {
+    "ref": "phrase.279e7b7fb58334"
+  },
+  "phrase.544d0338061ae9": "2000–2001 recording · current anthem",
+  "audio.russia-current-vocal.periodLabel": {
+    "ref": "phrase.544d0338061ae9"
+  },
+  "phrase.38169a881cedb7": "Specific recording is attributed to the Presidential Orchestra and explicitly permitted for any purpose with attribution by Official Russia. Commons records a successful license review by Morning Sunshine on 19 September 2012, with source and permission URLs; this is an explicit redistribution grant, not an assumption from government association. The official Alexandrov/Mikhalkov anthem is a state symbol (PD-RU-exempt); the complete official work is retained. Exact source redistribution grant permits all uses with source attribution.",
+  "audio.russia-current-vocal.rights": {
+    "ref": "phrase.38169a881cedb7"
+  },
+  "phrase.f1a51b4603928f": "Specific recording is attributed to the Presidential Orchestra and explicitly permitted for any purpose with attribution by Official Russia. Commons records a successful license review by Morning Sunshine on 19 September 2012, with source and permission URLs; this is an explicit redistribution grant, not an assumption from government association.",
+  "audio.russia-current-vocal.recordingRights": {
+    "ref": "phrase.f1a51b4603928f"
+  },
+  "phrase.4053283ee0640d": "The official Alexandrov/Mikhalkov anthem is a state symbol (PD-RU-exempt); the complete official work is retained. Exact source redistribution grant permits all uses with source attribution.",
+  "audio.russia-current-vocal.compositionRights": {
+    "ref": "phrase.4053283ee0640d"
+  },
+  "phrase.0e27c2dd8271fc": "The complete official performance is supplied under the same Official Russia attribution-only grant. It is not relabeled as the 1990s anthem.",
+  "audio.russia-current-vocal.arrangementRights": {
+    "ref": "phrase.0e27c2dd8271fc"
+  },
+  "phrase.76fda404ff2e7d": "Credit Official Russia and the Presidential Orchestra of the Russian Federation, link the source and permission; retain description of any changes.",
+  "audio.russia-current-vocal.attributionRequirements": {
+    "ref": "phrase.76fda404ff2e7d"
+  },
+  "audio.russia-current-vocal.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.682aaf945d562b": "Alexander Alexandrov melody; Sergey Mikhalkov official 2000 lyrics",
+  "audio.russia-current-vocal.composition": {
+    "ref": "phrase.682aaf945d562b"
+  },
+  "phrase.8a719ff78ad7a3": "Presidential Orchestra of the Russian Federation",
+  "audio.russia-current-vocal.performer": {
+    "ref": "phrase.8a719ff78ad7a3"
+  },
+  "audio.russia-navy-2001.category": {
+    "ref": "phrase.abe687e654bb82"
+  },
+  "phrase.af14da6133ebc0": "circa September 2001",
+  "audio.russia-navy-2001.recordingPeriod": {
+    "ref": "phrase.af14da6133ebc0"
+  },
+  "phrase.a782123c5f2d09": "c. September 2001 · instrumental",
+  "audio.russia-navy-2001.periodLabel": {
+    "ref": "phrase.a782123c5f2d09"
+  },
+  "phrase.4f602de94c201e": "Specific recording is documented as PD-USGov-Military-Navy, produced by the U.S. Navy Band in official duties. Commons documents the anthem composition separately as PD-US-not-renewed and PD-RU-exempt; music by Alexander Alexandrov (died 1946). No vocal lyrics are in this instrumental file.",
+  "audio.russia-navy-2001.rights": {
+    "ref": "phrase.4f602de94c201e"
+  },
+  "phrase.0f595ecee5a047": "Specific recording is documented as PD-USGov-Military-Navy, produced by the U.S. Navy Band in official duties.",
+  "audio.russia-navy-2001.recordingRights": {
+    "ref": "phrase.0f595ecee5a047"
+  },
+  "phrase.382e64ee17604f": "Commons documents the anthem composition separately as PD-US-not-renewed and PD-RU-exempt; music by Alexander Alexandrov (died 1946). No vocal lyrics are in this instrumental file.",
+  "audio.russia-navy-2001.compositionRights": {
+    "ref": "phrase.382e64ee17604f"
+  },
+  "phrase.de167084bcd94e": "U.S. Navy Band official-duty instrumental rendition, preserved in full.",
+  "audio.russia-navy-2001.arrangementRights": {
+    "ref": "phrase.de167084bcd94e"
+  },
+  "phrase.e20f17bfe41829": "No attribution required by stated public-domain status; performer, source and approximate date retained as provenance.",
+  "audio.russia-navy-2001.attributionRequirements": {
+    "ref": "phrase.e20f17bfe41829"
+  },
+  "audio.russia-navy-2001.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.229943cac69081": "Alexander Alexandrov melody; instrumental, no sung lyrics",
+  "audio.russia-navy-2001.composition": {
+    "ref": "phrase.229943cac69081"
+  },
+  "phrase.11fd87161912db": "United States Navy Band",
+  "audio.russia-navy-2001.performer": {
+    "ref": "phrase.11fd87161912db"
+  },
+  "phrase.8be0d519d06d4b": "Soviet cultural songs",
+  "audio.internationale-1919.category": {
+    "ref": "phrase.8be0d519d06d4b"
+  },
+  "phrase.26d48734de4907": "31 May 1919",
+  "audio.internationale-1919.recordingPeriod": {
+    "ref": "phrase.26d48734de4907"
+  },
+  "phrase.c6f8f83d9fbd64": "31 May 1919 recording",
+  "audio.internationale-1919.periodLabel": {
+    "ref": "phrase.c6f8f83d9fbd64"
+  },
+  "phrase.9090d4bfb804f3": "Recorded and issued on disc 31 May 1919 according to the specific source. Pre-1923 published sound-recording protection ended in the United States on 31 December 2021 under 17 USC 1401; Russian recording rights have also expired. De Geyter died 1932; Commons documents expiration of the extended French term in October 2017 and pre-1931 U.S. publication. Kots (died 1943) early Russian translation is separately expired, including the Russian wartime extension.",
+  "audio.internationale-1919.rights": {
+    "ref": "phrase.9090d4bfb804f3"
+  },
+  "phrase.6e715c49bffe24": "Recorded and issued on disc 31 May 1919 according to the specific source. Pre-1923 published sound-recording protection ended in the United States on 31 December 2021 under 17 USC 1401; Russian recording rights have also expired.",
+  "audio.internationale-1919.recordingRights": {
+    "ref": "phrase.6e715c49bffe24"
+  },
+  "phrase.1aafb9855431ca": "De Geyter died 1932; Commons documents expiration of the extended French term in October 2017 and pre-1931 U.S. publication. Kots (died 1943) early Russian translation is separately expired, including the Russian wartime extension.",
+  "audio.internationale-1919.compositionRights": {
+    "ref": "phrase.1aafb9855431ca"
+  },
+  "phrase.5f61e04193993b": "Historical choir performance on the 1919 disc; digitization joins two historical source sides, as disclosed by Commons uploader.",
+  "audio.internationale-1919.arrangementRights": {
+    "ref": "phrase.5f61e04193993b"
+  },
+  "phrase.bf3dde30a804b9": "No attribution required by public-domain status; retain original choir, composer, translator, 1919 date, source collection and digitization provenance.",
+  "audio.internationale-1919.attributionRequirements": {
+    "ref": "phrase.bf3dde30a804b9"
+  },
+  "audio.internationale-1919.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.89a15f553ba636": "Pierre De Geyter melody (1888); early Russian translation by Arkady Kots",
+  "audio.internationale-1919.composition": {
+    "ref": "phrase.89a15f553ba636"
+  },
+  "phrase.8b70fce1d11da5": "Soviet Record choir (Хор «Советской пластинки»)",
+  "audio.internationale-1919.performer": {
+    "ref": "phrase.8b70fce1d11da5"
+  },
+  "phrase.3bc1953138b449": "Earlier Russian historical archive",
+  "audio.imperial-1915.category": {
+    "ref": "phrase.3bc1953138b449"
+  },
+  "phrase.9dc35a354994b7": "1915; precise session date not supplied",
+  "audio.imperial-1915.recordingPeriod": {
+    "ref": "phrase.9dc35a354994b7"
+  },
+  "phrase.db949e1bff0389": "1915 recording · imperial anthem",
+  "audio.imperial-1915.periodLabel": {
+    "ref": "phrase.db949e1bff0389"
+  },
+  "phrase.81b3def6a02ce5": "Specific 1915 recording is documented by Commons as PD-US-record-expired. Pre-1923 published-recording protection ended on 31 December 2021 under 17 USC 1401; source-country recording term expired. Alexei Lvov died 1870; Vasily Zhukovsky died 1852. The 1833 music and lyrics are expired separately from recording rights.",
+  "audio.imperial-1915.rights": {
+    "ref": "phrase.81b3def6a02ce5"
+  },
+  "phrase.f18cec80b1058a": "Specific 1915 recording is documented by Commons as PD-US-record-expired. Pre-1923 published-recording protection ended on 31 December 2021 under 17 USC 1401; source-country recording term expired.",
+  "audio.imperial-1915.recordingRights": {
+    "ref": "phrase.f18cec80b1058a"
+  },
+  "phrase.8ba3ba725a1263": "Alexei Lvov died 1870; Vasily Zhukovsky died 1852. The 1833 music and lyrics are expired separately from recording rights.",
+  "audio.imperial-1915.compositionRights": {
+    "ref": "phrase.8ba3ba725a1263"
+  },
+  "phrase.29ceb164317285": "Historical chorus/orchestra arrangement fixed in the 1915 published recording; supplied archive version retained in full.",
+  "audio.imperial-1915.arrangementRights": {
+    "ref": "phrase.29ceb164317285"
+  },
+  "phrase.3f879a85f3a3bb": "No attribution required by public-domain status; preserve archive and performer attribution.",
+  "audio.imperial-1915.attributionRequirements": {
+    "ref": "phrase.3f879a85f3a3bb"
+  },
+  "audio.imperial-1915.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.4f61e4f8722516": "Alexei Lvov melody (1833); Vasily Zhukovsky lyrics",
+  "audio.imperial-1915.composition": {
+    "ref": "phrase.4f61e4f8722516"
+  },
+  "phrase.d54bfc8655102f": "Chorus and orchestra of St. Petersburg Philharmonic Society",
+  "audio.imperial-1915.performer": {
+    "ref": "phrase.d54bfc8655102f"
+  },
+  "phrase.bfbf9751478869": "Russian military and cultural marches",
+  "audio.marche-slav-1912.category": {
+    "ref": "phrase.bfbf9751478869"
+  },
+  "phrase.92d729f3f57144": "2 December 1912, New York",
+  "audio.marche-slav-1912.recordingPeriod": {
+    "ref": "phrase.92d729f3f57144"
+  },
+  "phrase.32991361e0fa47": "2 December 1912 recording",
+  "audio.marche-slav-1912.periodLabel": {
+    "ref": "phrase.32991361e0fa47"
+  },
+  "phrase.788ecb78aa3b2e": "LOC identifies Columbia A5477, matrix 36500, take 1, recorded 2 December 1912. This published pre-1923 U.S. recording entered the U.S. public domain on 1 January 2022 under 17 USC 1401. MP3 obtained from the identified LOC mirror; photographed disc label independently matches title, performer, A5477 and matrix 36500. Tchaikovsky died 1893; the 1876 composition is expired in Russia and the U.S.",
+  "audio.marche-slav-1912.rights": {
+    "ref": "phrase.788ecb78aa3b2e"
+  },
+  "phrase.db783c6ed38461": "LOC identifies Columbia A5477, matrix 36500, take 1, recorded 2 December 1912. This published pre-1923 U.S. recording entered the U.S. public domain on 1 January 2022 under 17 USC 1401. MP3 obtained from the identified LOC mirror; photographed disc label independently matches title, performer, A5477 and matrix 36500.",
+  "audio.marche-slav-1912.recordingRights": {
+    "ref": "phrase.db783c6ed38461"
+  },
+  "phrase.47ab41ec1b59cd": "Tchaikovsky died 1893; the 1876 composition is expired in Russia and the U.S.",
+  "audio.marche-slav-1912.compositionRights": {
+    "ref": "phrase.47ab41ec1b59cd"
+  },
+  "phrase.aaec363ae59056": "Band arrangement is embodied in the 1912 U.S.-published disc; arranger not individually identified. The published arrangement is also expired by publication age.",
+  "audio.marche-slav-1912.arrangementRights": {
+    "ref": "phrase.aaec363ae59056"
+  },
+  "phrase.7c2c77c51d1c9e": "No attribution required by public-domain status; retain LOC National Jukebox credit and mirror provenance.",
+  "audio.marche-slav-1912.attributionRequirements": {
+    "ref": "phrase.7c2c77c51d1c9e"
+  },
+  "audio.marche-slav-1912.changes": {
+    "ref": "phrase.8ff50de7d285df"
+  },
+  "phrase.e743a00cadcf78": "Pyotr Ilyich Tchaikovsky, Marche slave, Op. 31 (1876)",
+  "audio.marche-slav-1912.composition": {
+    "ref": "phrase.e743a00cadcf78"
+  },
+  "phrase.1f11c7d5d812f6": "Prince’s Grand Concert Band",
+  "audio.marche-slav-1912.performer": {
+    "ref": "phrase.1f11c7d5d812f6"
+  },
+  "phrase.817116b36b925b": "Chechen traditional music",
+  "audio.chechen-nana.category": {
+    "ref": "phrase.817116b36b925b"
+  },
+  "phrase.ce82af7d23c45d": "Published 13 March 2015; exact recording session date unknown",
+  "audio.chechen-nana.recordingPeriod": {
+    "ref": "phrase.ce82af7d23c45d"
+  },
+  "phrase.0532ced0c722da": "released 2015 · modern traditional performance",
+  "audio.chechen-nana.periodLabel": {
+    "ref": "phrase.0532ced0c722da"
+  },
+  "phrase.f0aba1c00c5182": "Recording publisher Stowarzyszenie Dla Ziemi explicitly states CC BY 3.0 Polska in the original video description. Its primary project report repeats this license for the six recordings and identifies this exact Nana URL. Publisher identifies the song as traditional Chechen material in both the original recording and project history. The published musical recording/work and its arrangement are released under CC BY 3.0 PL; no modern commercial master or generic Caucasian substitute is used.",
+  "audio.chechen-nana.rights": {
+    "ref": "phrase.f0aba1c00c5182"
+  },
+  "phrase.6c0fce0da7e87f": "Recording publisher Stowarzyszenie Dla Ziemi explicitly states CC BY 3.0 Polska in the original video description. Its primary project report repeats this license for the six recordings and identifies this exact Nana URL.",
+  "audio.chechen-nana.recordingRights": {
+    "ref": "phrase.6c0fce0da7e87f"
+  },
+  "phrase.a137920b51af32": "Publisher identifies the song as traditional Chechen material in both the original recording and project history. The published musical recording/work and its arrangement are released under CC BY 3.0 PL; no modern commercial master or generic Caucasian substitute is used.",
+  "audio.chechen-nana.compositionRights": {
+    "ref": "phrase.a137920b51af32"
+  },
+  "phrase.0e143b3f3833ec": "Publisher’s arrangement and recorded performance are covered by its explicit CC BY 3.0 PL grant for this musical work.",
+  "audio.chechen-nana.arrangementRights": {
+    "ref": "phrase.0e143b3f3833ec"
+  },
+  "phrase.587b88ce8ec059": "Credit song title, publisher and all supplied performers/production credits; link original recording and CC BY 3.0 PL; identify audio-only extraction. No endorsement is implied. No additional restrictions or DRM applied.",
+  "audio.chechen-nana.attributionRequirements": {
+    "ref": "phrase.587b88ce8ec059"
+  },
+  "phrase.6148bed25540c9": "Audio-only extraction of the publisher’s existing encoded stream; no musical alteration or synthesis.",
+  "audio.chechen-nana.changes": {
+    "ref": "phrase.6148bed25540c9"
+  },
+  "phrase.86ddc00881e920": "Traditional Chechen song about love for one’s mother; arrangement in Dla Ziemi’s recording",
+  "audio.chechen-nana.composition": {
+    "ref": "phrase.86ddc00881e920"
+  },
+  "phrase.f45d3f8c1f992f": "Zhandar Zakaev, Masza and Jadzia Natanson, Tomasz Kozdraj and ensemble",
+  "audio.chechen-nana.performer": {
+    "ref": "phrase.f45d3f8c1f992f"
+  },
+  "audio.chechen-beloved.category": {
+    "ref": "phrase.817116b36b925b"
+  },
+  "phrase.69cf219999bbf0": "Published 22 August 2014; exact recording session date unknown",
+  "audio.chechen-beloved.recordingPeriod": {
+    "ref": "phrase.69cf219999bbf0"
+  },
+  "phrase.34e612ef779331": "released 2014 · modern traditional performance",
+  "audio.chechen-beloved.periodLabel": {
+    "ref": "phrase.34e612ef779331"
+  },
+  "phrase.7694fe5efb0208": "Recording publisher Stowarzyszenie Dla Ziemi explicitly states CC BY 3.0 Polska in the original video description. Its Polish primary project report identifies the exact video ID b-4WPNQ2ei0; the English report has a final-character transcription error, resolved against the publisher video and project history. Publisher’s original title/description and project history identify it as a traditional Chechen song. The published musical work, arrangement and recording are explicitly licensed CC BY 3.0 PL by the recording project.",
+  "audio.chechen-beloved.rights": {
+    "ref": "phrase.7694fe5efb0208"
+  },
+  "phrase.b15e5c69520e71": "Recording publisher Stowarzyszenie Dla Ziemi explicitly states CC BY 3.0 Polska in the original video description. Its Polish primary project report identifies the exact video ID b-4WPNQ2ei0; the English report has a final-character transcription error, resolved against the publisher video and project history.",
+  "audio.chechen-beloved.recordingRights": {
+    "ref": "phrase.b15e5c69520e71"
+  },
+  "phrase.505946f0d3776e": "Publisher’s original title/description and project history identify it as a traditional Chechen song. The published musical work, arrangement and recording are explicitly licensed CC BY 3.0 PL by the recording project.",
+  "audio.chechen-beloved.compositionRights": {
+    "ref": "phrase.505946f0d3776e"
+  },
+  "phrase.ccc459c242ddba": "Publisher’s arrangement and performance covered by the explicit CC BY 3.0 PL grant for this musical work.",
+  "audio.chechen-beloved.arrangementRights": {
+    "ref": "phrase.ccc459c242ddba"
+  },
+  "phrase.ae30f694fd0240": "Credit title, recording publisher, named performers and studio/realization; link original and CC BY 3.0 PL; indicate audio-only extraction. No endorsement is implied. No additional restrictions or DRM.",
+  "audio.chechen-beloved.attributionRequirements": {
+    "ref": "phrase.ae30f694fd0240"
+  },
+  "audio.chechen-beloved.changes": {
+    "ref": "phrase.6148bed25540c9"
+  },
+  "phrase.08881c741c6ffe": "Traditional Chechen song (publisher’s Polish title: Moja ukochana dziewczyna)",
+  "audio.chechen-beloved.composition": {
+    "ref": "phrase.08881c741c6ffe"
+  },
+  "phrase.53b407e73868b1": "Kemran Shakhidoov, Zhandar Zakaev, Tomasz Kozdraj and ensemble",
+  "audio.chechen-beloved.performer": {
+    "ref": "phrase.53b407e73868b1"
+  },
+  "phrase.a00f29548b406b": "pistol",
+  "audio.pistol-9mm.category": {
+    "ref": "phrase.a00f29548b406b"
+  },
+  "phrase.434fc40107be4b": "michorvath",
+  "audio.pistol-9mm.performer": {
+    "ref": "phrase.434fc40107be4b"
+  },
+  "audio.ppsh-burst.category": {
+    "ref": "phrase.018b3e2babc330"
+  },
+  "phrase.2c1e0edd9cdc13": "Lubini",
+  "audio.ppsh-burst.performer": {
+    "ref": "phrase.2c1e0edd9cdc13"
+  },
+  "audio.ak47-shot.category": {
+    "ref": "phrase.6dcdffaeac040a"
+  },
+  "phrase.2e770a4c92ef65": "Félix Blume (felix.blume)",
+  "audio.ak47-shot.performer": {
+    "ref": "phrase.2e770a4c92ef65"
+  },
+  "audio.m16-shot.category": {
+    "ref": "phrase.6dcdffaeac040a"
+  },
+  "phrase.d7ecc5f98a487e": "US government recording; excerpt prepared by qubodup / Iwan Gabovitch",
+  "audio.m16-shot.performer": {
+    "ref": "phrase.d7ecc5f98a487e"
+  },
+  "audio.heavy-mg-burst.category": {
+    "ref": "phrase.da858900700991"
+  },
+  "audio.heavy-mg-burst.performer": {
+    "ref": "phrase.d7ecc5f98a487e"
+  },
+  "audio.shotgun-shot.category": {
+    "ref": "phrase.330a3129c3fd08"
+  },
+  "phrase.38d2d6208f79b9": "Joseph SARDIN / BigSoundBank",
+  "audio.shotgun-shot.performer": {
+    "ref": "phrase.38d2d6208f79b9"
+  },
+  "phrase.781b6f720242ab": "petrol-sedan",
+  "audio.sedan-start-rover.category": {
+    "ref": "phrase.781b6f720242ab"
+  },
+  "phrase.58a1c74dc30ac2": "Syphon64",
+  "audio.sedan-start-rover.performer": {
+    "ref": "phrase.58a1c74dc30ac2"
+  },
+  "audio.sedan-accel-mercedes.category": {
+    "ref": "phrase.781b6f720242ab"
+  },
+  "phrase.809f4e3b07f041": "stewart.magrath",
+  "audio.sedan-accel-mercedes.performer": {
+    "ref": "phrase.809f4e3b07f041"
+  },
+  "audio.sedan-cruise-rover.category": {
+    "ref": "phrase.781b6f720242ab"
+  },
+  "audio.sedan-cruise-rover.performer": {
+    "ref": "phrase.58a1c74dc30ac2"
+  },
+  "audio.sedan-cruise-compact.category": {
+    "ref": "phrase.781b6f720242ab"
+  },
+  "phrase.5880638dc8977b": "IanGW",
+  "audio.sedan-cruise-compact.performer": {
+    "ref": "phrase.5880638dc8977b"
+  },
+  "audio.sedan-cruise-mercedes.category": {
+    "ref": "phrase.781b6f720242ab"
+  },
+  "audio.sedan-cruise-mercedes.performer": {
+    "ref": "phrase.809f4e3b07f041"
+  },
+  "phrase.537f7915bf7bb7": "petrol-utility",
+  "audio.utility-start-saturn.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "phrase.62d47a2a4df0f1": "tbsounddesigns",
+  "audio.utility-start-saturn.performer": {
+    "ref": "phrase.62d47a2a4df0f1"
+  },
+  "audio.utility-accel-rover.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "audio.utility-accel-rover.performer": {
+    "ref": "phrase.58a1c74dc30ac2"
+  },
+  "audio.utility-cruise-saturn.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "audio.utility-cruise-saturn.performer": {
+    "ref": "phrase.62d47a2a4df0f1"
+  },
+  "audio.utility-cruise-rover.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "audio.utility-cruise-rover.performer": {
+    "ref": "phrase.58a1c74dc30ac2"
+  },
+  "audio.utility-cruise-compact.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "phrase.1d814d723ce880": "sound_catcher99",
+  "audio.utility-cruise-compact.performer": {
+    "ref": "phrase.1d814d723ce880"
+  },
+  "audio.utility-v8-start-f150.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "phrase.1b7f05090f65c5": "Therancher01",
+  "audio.utility-v8-start-f150.performer": {
+    "ref": "phrase.1b7f05090f65c5"
+  },
+  "audio.utility-v8-accel-range.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "phrase.3c5a341d01cc3f": "Kevaaq",
+  "audio.utility-v8-accel-range.performer": {
+    "ref": "phrase.3c5a341d01cc3f"
+  },
+  "audio.utility-v8-cruise-f150.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "audio.utility-v8-cruise-f150.performer": {
+    "ref": "phrase.1b7f05090f65c5"
+  },
+  "audio.utility-v8-cruise-range.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "audio.utility-v8-cruise-range.performer": {
+    "ref": "phrase.3c5a341d01cc3f"
+  },
+  "audio.utility-v8-cruise-caprice.category": {
+    "ref": "phrase.537f7915bf7bb7"
+  },
+  "phrase.4320e5312306a0": "romanholtwick",
+  "audio.utility-v8-cruise-caprice.performer": {
+    "ref": "phrase.4320e5312306a0"
+  },
+  "phrase.287318f25a9586": "diesel-armored",
+  "audio.diesel-start-ford.category": {
+    "ref": "phrase.287318f25a9586"
+  },
+  "phrase.d71ac346f8740b": "YellowJacketStudios",
+  "audio.diesel-start-ford.performer": {
+    "ref": "phrase.d71ac346f8740b"
+  },
+  "audio.diesel-accel-dodge.category": {
+    "ref": "phrase.287318f25a9586"
+  },
+  "phrase.bb0fe37b8f523d": "canucklovingbrit",
+  "audio.diesel-accel-dodge.performer": {
+    "ref": "phrase.bb0fe37b8f523d"
+  },
+  "audio.diesel-cruise-ford.category": {
+    "ref": "phrase.287318f25a9586"
+  },
+  "audio.diesel-cruise-ford.performer": {
+    "ref": "phrase.d71ac346f8740b"
+  },
+  "audio.diesel-cruise-truck.category": {
+    "ref": "phrase.287318f25a9586"
+  },
+  "phrase.c2eb7acc05bad9": "ibirdfilm",
+  "audio.diesel-cruise-truck.performer": {
+    "ref": "phrase.c2eb7acc05bad9"
+  },
+  "audio.diesel-cruise-dodge.category": {
+    "ref": "phrase.287318f25a9586"
+  },
+  "audio.diesel-cruise-dodge.performer": {
+    "ref": "phrase.bb0fe37b8f523d"
+  },
+  "phrase.7a5b3be3caadc4": "hand-grenade",
+  "audio.grenade-detonation.category": {
+    "ref": "phrase.7a5b3be3caadc4"
+  },
+  "phrase.d3bcaa5f8dabaa": "US government recording; excerpt prepared by Iwan Gabovitch / qubodup",
+  "audio.grenade-detonation.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.rocket-launch.category": {
+    "ref": "phrase.c58dd0a3760008"
+  },
+  "audio.rocket-launch.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.rocket-impact.category": {
+    "ref": "phrase.c58dd0a3760008"
+  },
+  "audio.rocket-impact.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.mortar-launch.category": {
+    "ref": "phrase.a324f9f0aa0b7b"
+  },
+  "audio.mortar-launch.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.mortar-impact.category": {
+    "ref": "phrase.a324f9f0aa0b7b"
+  },
+  "phrase.2d7a3b80900fc4": "Nanashi",
+  "audio.mortar-impact.performer": {
+    "ref": "phrase.2d7a3b80900fc4"
+  },
+  "audio.grenade-launch.category": {
+    "ref": "phrase.49b06ac0493880"
+  },
+  "audio.grenade-launch.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.grenade-impact.category": {
+    "ref": "phrase.49b06ac0493880"
+  },
+  "audio.grenade-impact.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.automatic-grenade-shot.category": {
+    "ref": "phrase.f827c80cfe029d"
+  },
+  "audio.automatic-grenade-shot.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.heavy-mg-shot.category": {
+    "ref": "phrase.7fd56bff13e90b"
+  },
+  "audio.heavy-mg-shot.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.machine-gun-shot.category": {
+    "ref": "phrase.da858900700991"
+  },
+  "audio.machine-gun-shot.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "phrase.d1a4be19b3cfc2": "sniper",
+  "audio.sniper-shot.category": {
+    "ref": "phrase.d1a4be19b3cfc2"
+  },
+  "audio.sniper-shot.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.mp5-shot.category": {
+    "ref": "phrase.018b3e2babc330"
+  },
+  "phrase.4e737103818f2b": "Franki-01234",
+  "audio.mp5-shot.performer": {
+    "ref": "phrase.4e737103818f2b"
+  },
+  "audio.weapon-cycle.category": {
+    "ref": "phrase.96ae0f875bd906"
+  },
+  "audio.weapon-cycle.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  },
+  "audio.weapon-reload.category": {
+    "ref": "phrase.96ae0f875bd906"
+  },
+  "phrase.fc17b24cd3bbfd": "Fr3yr",
+  "audio.weapon-reload.performer": {
+    "ref": "phrase.fc17b24cd3bbfd"
+  },
+  "audio.weapon-dryfire.category": {
+    "ref": "phrase.96ae0f875bd906"
+  },
+  "phrase.ea424bf2d85c47": "NASTYUSHKA",
+  "audio.weapon-dryfire.performer": {
+    "ref": "phrase.ea424bf2d85c47"
+  },
+  "audio.ppsh-shot.category": {
+    "ref": "phrase.018b3e2babc330"
+  },
+  "audio.ppsh-shot.performer": {
+    "ref": "phrase.2c1e0edd9cdc13"
+  },
+  "audio.m16-single-shot.category": {
+    "ref": "phrase.6dcdffaeac040a"
+  },
+  "audio.m16-single-shot.performer": {
+    "ref": "phrase.d3bcaa5f8dabaa"
+  }
+}
