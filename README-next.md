@@ -1,7 +1,7 @@
 # STRANDED: CHECHNYA 1999
 
 An original single-player survival RPG in React 19, TypeScript and Vite. The active implementation is in `game/`; the earlier `src/` implementation is retained but is not imported by the application.
-
+https://chechenwar1999.onrender.com/
 ## Run and verify
 
 ```powershell
